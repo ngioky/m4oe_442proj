@@ -1,0 +1,16 @@
+numpy
+pandas
+openpyxl>=3.1.5
+Pillow
+torch==2.80
+torchvision>=0.25
+timm>=1.0,<2
+transformers>=4.57,<6
+scikit-learn
+opencv-python-headless
+pydicom
+tqdm
+wandb
+datasets
+huggingface_hub
+segmentation_models_pytorch
