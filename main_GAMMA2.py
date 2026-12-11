@@ -41,7 +41,7 @@ class Logger(object):
             filename (str): File path to save the log.
         """
         self.terminal = sys.stdout  # Save the original standard output.
-        self.log = open(filename, "w", encoding="utf-8")  # Open log file for writing.
+        self.log = open(filename, "a", encoding="utf-8")  # Open log file for writing.
 
     def write(self, message):
         """
@@ -194,8 +194,8 @@ def train(model, train_loader, test_loader,
 
             # Combine losses (optionally include tc_loss if needed)
             # loss = loss1 + loss2 + loss3 + 0.05 * tc_loss  # UNCOMMENT WHEN NEEDED
-            loss = loss1 + loss2  # UNCOMMENT WHEN NEEDED
-            
+            loss = loss1 + loss2 + 1 * tc_loss  # UNCOMMENT WHEN NEEDED
+            print(f"Step {global_step}: loss1={loss1.item()}, loss2={loss2.item()}, tc_loss={1*tc_loss.item()}, total_loss={loss.item()}")
             # TODO CODE CLEANING FOR NEXT RELEASE : 
             # RELEASE ADAPTED AUTO MULTI-LOSS REWEIGHTING MECHANISM 
             # FROM Mod-Squad: Designing Mixtures of Experts As Modular Multi-Task Learners
@@ -394,7 +394,7 @@ def cross_validate(dataset, labels, args, save_path, num_classes):
         weights2 = 1 - np.array(distribution) / sum(distribution)
 
         criterion_1 = FocalLoss(gamma=2, alpha=torch.tensor(weights).float())
-        criterion_2 = DiceFocalLoss(gamma=2, alpha=torch.tensor(weights2).float())
+        criterion_2 = DiceFocalLoss(gamma=4, alpha=torch.tensor(weights2).float())
         optimizer = optim.AdamW(model.parameters(), lr=args.lr, weight_decay=args.weight_decay)
         scheduler = StepLR(optimizer, step_size=5, gamma=0.1)
 
@@ -453,7 +453,7 @@ def main():
     args = parser.parse_args()
 
     # Redirect standard output to both console and a log file.
-    sys.stdout = Logger(f"ICLR_log_{args.lr}_{args.weight_decay}_{args.batch_size}_{args.seed}.txt")
+    sys.stdout = Logger(f"GAMMA2_log_{args.lr}_{args.weight_decay}_{args.batch_size}_{args.seed}.txt")
     
     # Initialize wandb if enabled.
     if args.use_wandb:
@@ -471,7 +471,7 @@ def main():
         )
 
     # Create the directory to save checkpoints if it does not exist.
-    save_path = os.path.join(args.save_dir, f"ICLR_{args.batch_size}_{args.lr}_{args.seed}")
+    save_path = os.path.join(args.save_dir, f"GAMMA2_{args.batch_size}_{args.lr}_{args.seed}")
     os.makedirs(save_path, exist_ok=True)
 
     # Set random seeds for reproducibility.

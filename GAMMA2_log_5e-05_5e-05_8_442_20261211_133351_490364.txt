@@ -1,0 +1,413 @@
+
+=== Trial 1: a=1.0, b=1.0 ===
+Memory allocated:  0.0
+
+--- Fold 1/5 ---
+Focal loss: tensor(0.0103, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 1: loss1=0.3442702889442444, loss2=0.010320807807147503, tc_loss=-3.168467173964018e-06, total_loss=0.35458794236183167
+[Epoch 1, Batch 1] loss: 0.355
+Focal loss: tensor(0.0086, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 2: loss1=1.7914416790008545, loss2=0.008592803962528706, tc_loss=-2.6752495614346117e-06, total_loss=1.8000319004058838
+[Epoch 1, Batch 2] loss: 1.800
+Focal loss: tensor(0.0061, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 3: loss1=0.09986989200115204, loss2=0.006111757829785347, tc_loss=-9.912092764352565e-07, total_loss=0.10598065704107285
+[Epoch 1, Batch 3] loss: 0.106
+Focal loss: tensor(0.0061, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 4: loss1=0.8039766550064087, loss2=0.006112480070441961, tc_loss=-7.91083778040047e-07, total_loss=0.8100883364677429
+[Epoch 1, Batch 4] loss: 0.810
+Focal loss: tensor(0.0054, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 5: loss1=0.45184963941574097, loss2=0.005375208333134651, tc_loss=-6.454387175836018e-07, total_loss=0.45722419023513794
+[Epoch 1, Batch 5] loss: 0.457
+Focal loss: tensor(0.0049, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 6: loss1=0.3584270477294922, loss2=0.0049324496649205685, tc_loss=-6.315668770184857e-07, total_loss=0.36335888504981995
+[Epoch 1, Batch 6] loss: 0.363
+Focal loss: tensor(0.0043, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 7: loss1=0.06151720881462097, loss2=0.004284339491277933, tc_loss=-8.96779852155305e-07, total_loss=0.06580065190792084
+[Epoch 1, Batch 7] loss: 0.066
+Focal loss: tensor(0.0042, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 8: loss1=0.4148750305175781, loss2=0.004188172984868288, tc_loss=-6.435516297642607e-07, total_loss=0.4190625548362732
+[Epoch 1, Batch 8] loss: 0.419
+Focal loss: tensor(0.0045, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 9: loss1=0.2973119616508484, loss2=0.0045453947968780994, tc_loss=-5.787834993498109e-07, total_loss=0.30185678601264954
+[Epoch 1, Batch 9] loss: 0.302
+Focal loss: tensor(0.0041, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 10: loss1=0.08666501939296722, loss2=0.004075595177710056, tc_loss=-9.91684828477446e-07, total_loss=0.09073962271213531
+[Epoch 1, Batch 10] loss: 0.091
+Focal loss: tensor(0.0046, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 11: loss1=0.42932868003845215, loss2=0.004563551861792803, tc_loss=-5.869552524018218e-07, total_loss=0.433891624212265
+[Epoch 2, Batch 1] loss: 0.434
+Focal loss: tensor(0.0053, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 12: loss1=0.16665789484977722, loss2=0.005296512506902218, tc_loss=-3.6855590224149637e-07, total_loss=0.17195403575897217
+[Epoch 2, Batch 2] loss: 0.172
+Focal loss: tensor(0.0045, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 13: loss1=0.30501118302345276, loss2=0.004521934315562248, tc_loss=-4.776137529916014e-07, total_loss=0.30953264236450195
+[Epoch 2, Batch 3] loss: 0.310
+Focal loss: tensor(0.0039, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 14: loss1=0.10814222693443298, loss2=0.0038609320763498545, tc_loss=-9.841783139563631e-07, total_loss=0.1120021790266037
+[Epoch 2, Batch 4] loss: 0.112
+Focal loss: tensor(0.0044, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 15: loss1=0.06563308835029602, loss2=0.00442721089348197, tc_loss=-5.692642162102857e-07, total_loss=0.07005973160266876
+[Epoch 2, Batch 5] loss: 0.070
+Focal loss: tensor(0.0042, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 16: loss1=0.5200690031051636, loss2=0.004233248066157103, tc_loss=-7.277702707142453e-07, total_loss=0.5243015289306641
+[Epoch 2, Batch 6] loss: 0.524
+Focal loss: tensor(0.0035, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 17: loss1=0.19897904992103577, loss2=0.0035299276933073997, tc_loss=-6.296991728049761e-07, total_loss=0.202508345246315
+[Epoch 2, Batch 7] loss: 0.203
+Focal loss: tensor(0.0034, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 18: loss1=0.1277281641960144, loss2=0.0034464369527995586, tc_loss=-1.0456408290338004e-06, total_loss=0.13117355108261108
+[Epoch 2, Batch 8] loss: 0.131
+Focal loss: tensor(0.0034, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 19: loss1=0.14895173907279968, loss2=0.003413768718019128, tc_loss=-7.218454811663833e-07, total_loss=0.1523647904396057
+[Epoch 2, Batch 9] loss: 0.152
+Focal loss: tensor(0.0038, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 20: loss1=0.22597754001617432, loss2=0.003827120177447796, tc_loss=-6.998224648668838e-07, total_loss=0.22980396449565887
+[Epoch 2, Batch 10] loss: 0.230
+Focal loss: tensor(0.0036, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 21: loss1=0.11726988852024078, loss2=0.0035581011325120926, tc_loss=-7.293382395801018e-07, total_loss=0.12082725763320923
+[Epoch 3, Batch 1] loss: 0.121
+Focal loss: tensor(0.0039, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 22: loss1=0.2899866998195648, loss2=0.003908935934305191, tc_loss=-7.055614332784899e-07, total_loss=0.2938949167728424
+[Epoch 3, Batch 2] loss: 0.294
+Focal loss: tensor(0.0035, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 23: loss1=0.0673760399222374, loss2=0.003517323173582554, tc_loss=-9.377998821946676e-07, total_loss=0.07089242339134216
+[Epoch 3, Batch 3] loss: 0.071
+Focal loss: tensor(0.0038, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 24: loss1=0.03981020674109459, loss2=0.003839741228148341, tc_loss=-5.765656965195376e-07, total_loss=0.04364937171339989
+[Epoch 3, Batch 4] loss: 0.044
+Focal loss: tensor(0.0044, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 25: loss1=0.03401210904121399, loss2=0.004424471408128738, tc_loss=-6.106445198383881e-07, total_loss=0.03843596950173378
+[Epoch 3, Batch 5] loss: 0.038
+Focal loss: tensor(0.0038, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 26: loss1=0.13876232504844666, loss2=0.0038470635190606117, tc_loss=-6.620272188229137e-07, total_loss=0.14260873198509216
+[Epoch 3, Batch 6] loss: 0.143
+Focal loss: tensor(0.0041, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 27: loss1=0.04527778550982475, loss2=0.0040591745637357235, tc_loss=-7.222440103760164e-07, total_loss=0.04933623597025871
+[Epoch 3, Batch 7] loss: 0.049
+Focal loss: tensor(0.0044, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 28: loss1=0.10761746019124985, loss2=0.004373636562377214, tc_loss=-8.187886919586163e-07, total_loss=0.11199028044939041
+[Epoch 3, Batch 8] loss: 0.112
+Focal loss: tensor(0.0039, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 29: loss1=0.24762772023677826, loss2=0.003916969057172537, tc_loss=-7.695265935581119e-07, total_loss=0.25154390931129456
+[Epoch 3, Batch 9] loss: 0.252
+Focal loss: tensor(0.0038, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 30: loss1=0.1153947040438652, loss2=0.0037652438040822744, tc_loss=-9.011964152705332e-07, total_loss=0.1191590428352356
+[Epoch 3, Batch 10] loss: 0.119
+Focal loss: tensor(0.0038, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 31: loss1=0.04000641405582428, loss2=0.003757287049666047, tc_loss=-5.968933010080946e-07, total_loss=0.04376310482621193
+[Epoch 4, Batch 1] loss: 0.044
+Focal loss: tensor(0.0041, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 32: loss1=0.03618403151631355, loss2=0.0040623899549245834, tc_loss=-5.780309493275126e-07, total_loss=0.040245842188596725
+[Epoch 4, Batch 2] loss: 0.040
+Focal loss: tensor(0.0040, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 33: loss1=0.015110570937395096, loss2=0.003962535411119461, tc_loss=-1.5557327515125507e-07, total_loss=0.01907294988632202
+[Epoch 4, Batch 3] loss: 0.019
+Focal loss: tensor(0.0037, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 34: loss1=0.013691119849681854, loss2=0.0037071879487484694, tc_loss=-1.2876751043222612e-07, total_loss=0.017398178577423096
+[Epoch 4, Batch 4] loss: 0.017
+Focal loss: tensor(0.0040, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 35: loss1=0.020109929144382477, loss2=0.003964183386415243, tc_loss=-1.8833571857612696e-07, total_loss=0.024073924869298935
+[Epoch 4, Batch 5] loss: 0.024
+Focal loss: tensor(0.0036, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 36: loss1=0.27251502871513367, loss2=0.0035853565204888582, tc_loss=-2.675922416983667e-07, total_loss=0.27610012888908386
+[Epoch 4, Batch 6] loss: 0.276
+Focal loss: tensor(0.0037, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 37: loss1=0.12704432010650635, loss2=0.0036664819344878197, tc_loss=-7.436919986503199e-07, total_loss=0.13071005046367645
+[Epoch 4, Batch 7] loss: 0.131
+Focal loss: tensor(0.0038, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 38: loss1=0.07513070851564407, loss2=0.0037942577619105577, tc_loss=-2.9596378681162605e-07, total_loss=0.07892467081546783
+[Epoch 4, Batch 8] loss: 0.079
+Focal loss: tensor(0.0041, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 39: loss1=0.009664435870945454, loss2=0.0041068377904593945, tc_loss=-3.1443218517779314e-07, total_loss=0.01377095840871334
+[Epoch 4, Batch 9] loss: 0.014
+Focal loss: tensor(0.0041, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 40: loss1=0.04072297364473343, loss2=0.004059263970702887, tc_loss=-3.0899246894477983e-07, total_loss=0.04478192701935768
+[Epoch 4, Batch 10] loss: 0.045
+Focal loss: tensor(0.0042, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 41: loss1=0.03028351441025734, loss2=0.004188093356788158, tc_loss=-5.341439077710675e-07, total_loss=0.03447107598185539
+[Epoch 5, Batch 1] loss: 0.034
+Focal loss: tensor(0.0036, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 42: loss1=0.01404788438230753, loss2=0.003612157190218568, tc_loss=-2.889634060920798e-07, total_loss=0.017659753561019897
+[Epoch 5, Batch 2] loss: 0.018
+Focal loss: tensor(0.0037, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 43: loss1=0.06486373394727707, loss2=0.0037034354172647, tc_loss=-6.16508486928069e-07, total_loss=0.06856655329465866
+[Epoch 5, Batch 3] loss: 0.069
+Focal loss: tensor(0.0037, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 44: loss1=0.21434076130390167, loss2=0.003662984585389495, tc_loss=-5.350705123419175e-07, total_loss=0.21800321340560913
+[Epoch 5, Batch 4] loss: 0.218
+Focal loss: tensor(0.0036, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 45: loss1=0.12229178845882416, loss2=0.003642807714641094, tc_loss=-7.690243251090578e-07, total_loss=0.12593382596969604
+[Epoch 5, Batch 5] loss: 0.126
+Focal loss: tensor(0.0044, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 46: loss1=0.02738972194492817, loss2=0.0043937028385698795, tc_loss=-3.080458839122002e-07, total_loss=0.03178311511874199
+[Epoch 5, Batch 6] loss: 0.032
+Focal loss: tensor(0.0035, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 47: loss1=0.015215140767395496, loss2=0.0035414660815149546, tc_loss=-8.117002607832546e-07, total_loss=0.018755795434117317
+[Epoch 5, Batch 7] loss: 0.019
+Focal loss: tensor(0.0035, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 48: loss1=0.030476005747914314, loss2=0.003500649705529213, tc_loss=-7.133298254302645e-07, total_loss=0.03397594392299652
+[Epoch 5, Batch 8] loss: 0.034
+Focal loss: tensor(0.0039, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 49: loss1=0.24113568663597107, loss2=0.0038909136783331633, tc_loss=-5.680370804839185e-07, total_loss=0.24502603709697723
+[Epoch 5, Batch 9] loss: 0.245
+Focal loss: tensor(0.0039, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 50: loss1=0.02178753726184368, loss2=0.003850294044241309, tc_loss=-1.0445602356412564e-06, total_loss=0.025636786594986916
+[Epoch 5, Batch 10] loss: 0.026
+Focal loss: tensor(0.0039, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 51: loss1=0.013343350030481815, loss2=0.00392723036929965, tc_loss=-7.93846083979588e-07, total_loss=0.017269786447286606
+[Epoch 6, Batch 1] loss: 0.017
+Focal loss: tensor(0.0042, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 52: loss1=0.01913299784064293, loss2=0.004244712647050619, tc_loss=-7.011192337813554e-07, total_loss=0.023377010598778725
+[Epoch 6, Batch 2] loss: 0.023
+Focal loss: tensor(0.0031, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 53: loss1=0.07236254960298538, loss2=0.003135582199320197, tc_loss=-7.349865427386248e-07, total_loss=0.07549739629030228
+[Epoch 6, Batch 3] loss: 0.075
+Focal loss: tensor(0.0035, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 54: loss1=0.0038147256709635258, loss2=0.0035491688176989555, tc_loss=-1.0086312158819055e-06, total_loss=0.007362885866314173
+[Epoch 6, Batch 4] loss: 0.007
+Focal loss: tensor(0.0043, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 55: loss1=0.05143579840660095, loss2=0.004281971603631973, tc_loss=-8.603974492871203e-07, total_loss=0.05571690946817398
+[Epoch 6, Batch 5] loss: 0.056
+Focal loss: tensor(0.0037, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 56: loss1=0.054633837193250656, loss2=0.0036927196197211742, tc_loss=-1.0930632470262935e-06, total_loss=0.05832546576857567
+[Epoch 6, Batch 6] loss: 0.058
+Focal loss: tensor(0.0040, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 57: loss1=0.02412750944495201, loss2=0.0040064468048512936, tc_loss=-8.498985266669479e-07, total_loss=0.028133107349276543
+[Epoch 6, Batch 7] loss: 0.028
+Focal loss: tensor(0.0036, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 58: loss1=0.08420490473508835, loss2=0.00364055298268795, tc_loss=-9.736841093399562e-07, total_loss=0.08784448355436325
+[Epoch 6, Batch 8] loss: 0.088
+Focal loss: tensor(0.0039, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 59: loss1=0.023435741662979126, loss2=0.0038515946362167597, tc_loss=-9.632519777369453e-07, total_loss=0.02728637307882309
+[Epoch 6, Batch 9] loss: 0.027
+Focal loss: tensor(0.0039, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 60: loss1=0.0017636186676099896, loss2=0.00392654724419117, tc_loss=-9.56233634497039e-07, total_loss=0.005689209792762995
+[Epoch 6, Batch 10] loss: 0.006
+Focal loss: tensor(0.0039, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 61: loss1=0.01742490939795971, loss2=0.003947088029235601, tc_loss=-5.935037847848434e-07, total_loss=0.021371403709053993
+[Epoch 7, Batch 1] loss: 0.021
+Focal loss: tensor(0.0036, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 62: loss1=0.021466154605150223, loss2=0.0035778353922069073, tc_loss=-8.162783160514664e-07, total_loss=0.025043174624443054
+[Epoch 7, Batch 2] loss: 0.025
+Focal loss: tensor(0.0034, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 63: loss1=0.019472328945994377, loss2=0.0033887908793985844, tc_loss=-1.3063011010672199e-06, total_loss=0.022859813645482063
+[Epoch 7, Batch 3] loss: 0.023
+Focal loss: tensor(0.0041, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 64: loss1=0.012887939810752869, loss2=0.004104981664568186, tc_loss=-5.869231927135843e-07, total_loss=0.01699233427643776
+[Epoch 7, Batch 4] loss: 0.017
+Focal loss: tensor(0.0039, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 65: loss1=0.0017657836433500051, loss2=0.0038875453174114227, tc_loss=-8.229346235566481e-07, total_loss=0.005652506370097399
+[Epoch 7, Batch 5] loss: 0.006
+Focal loss: tensor(0.0035, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 66: loss1=0.00046527181984856725, loss2=0.0034946512896567583, tc_loss=-6.250789397199696e-07, total_loss=0.003959298133850098
+[Epoch 7, Batch 6] loss: 0.004
+Focal loss: tensor(0.0040, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 67: loss1=0.05114953592419624, loss2=0.003966445103287697, tc_loss=-8.538693236914696e-07, total_loss=0.05511512979865074
+[Epoch 7, Batch 7] loss: 0.055
+Focal loss: tensor(0.0037, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 68: loss1=0.03793700784444809, loss2=0.0036970172077417374, tc_loss=-1.217632870975649e-06, total_loss=0.04163280501961708
+[Epoch 7, Batch 8] loss: 0.042
+Focal loss: tensor(0.0043, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 69: loss1=0.02359173074364662, loss2=0.0042962017469108105, tc_loss=-6.635330009885365e-07, total_loss=0.027887269854545593
+[Epoch 7, Batch 9] loss: 0.028
+Focal loss: tensor(0.0037, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 70: loss1=0.05007457733154297, loss2=0.003734020981937647, tc_loss=-8.929628165788017e-07, total_loss=0.05380770564079285
+[Epoch 7, Batch 10] loss: 0.054
+Focal loss: tensor(0.0036, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 71: loss1=0.0026349499821662903, loss2=0.003599596908316016, tc_loss=-1.615846827007772e-06, total_loss=0.006232931278645992
+[Epoch 8, Batch 1] loss: 0.006
+Focal loss: tensor(0.0044, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 72: loss1=0.0015053566312417388, loss2=0.0043858871795237064, tc_loss=-5.31642740497773e-07, total_loss=0.005890712141990662
+[Epoch 8, Batch 2] loss: 0.006
+Focal loss: tensor(0.0036, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 73: loss1=0.0023565306328237057, loss2=0.003589425003156066, tc_loss=-9.357265753351385e-07, total_loss=0.005945019889622927
+[Epoch 8, Batch 3] loss: 0.006
+Focal loss: tensor(0.0038, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 74: loss1=0.022609954699873924, loss2=0.0038084331899881363, tc_loss=-7.496663556594285e-07, total_loss=0.02641763910651207
+[Epoch 8, Batch 4] loss: 0.026
+Focal loss: tensor(0.0037, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 75: loss1=0.034298915416002274, loss2=0.003685364732518792, tc_loss=-1.0383801054558717e-06, total_loss=0.0379832424223423
+[Epoch 8, Batch 5] loss: 0.038
+Focal loss: tensor(0.0036, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 76: loss1=0.000622809340711683, loss2=0.0036240334156900644, tc_loss=-8.623648000138928e-07, total_loss=0.004245980177074671
+[Epoch 8, Batch 6] loss: 0.004
+Focal loss: tensor(0.0037, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 77: loss1=0.05205189809203148, loss2=0.0037101865746080875, tc_loss=-3.307720248812984e-07, total_loss=0.055761754512786865
+[Epoch 8, Batch 7] loss: 0.056
+Focal loss: tensor(0.0037, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 78: loss1=0.006763392128050327, loss2=0.003696976462379098, tc_loss=-7.380677971013938e-07, total_loss=0.010459630750119686
+[Epoch 8, Batch 8] loss: 0.010
+Focal loss: tensor(0.0041, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 79: loss1=0.05724482238292694, loss2=0.004088262561708689, tc_loss=-9.315170359514013e-07, total_loss=0.061332155019044876
+[Epoch 8, Batch 9] loss: 0.061
+Focal loss: tensor(0.0036, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 80: loss1=0.016011131927371025, loss2=0.00364966900087893, tc_loss=-7.553057344011904e-07, total_loss=0.019660044461488724
+[Epoch 8, Batch 10] loss: 0.020
+Focal loss: tensor(0.0035, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 81: loss1=0.023731928318738937, loss2=0.0035286506172269583, tc_loss=-7.531867822763161e-07, total_loss=0.02725982666015625
+[Epoch 9, Batch 1] loss: 0.027
+Focal loss: tensor(0.0036, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 82: loss1=0.014905497431755066, loss2=0.0036435946822166443, tc_loss=-1.5354186189142638e-06, total_loss=0.018547557294368744
+[Epoch 9, Batch 2] loss: 0.019
+Focal loss: tensor(0.0036, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 83: loss1=0.01219006534665823, loss2=0.0035862994845956564, tc_loss=-7.583806791444658e-07, total_loss=0.015775606036186218
+[Epoch 9, Batch 3] loss: 0.016
+Focal loss: tensor(0.0041, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 84: loss1=0.007890155538916588, loss2=0.0040798126719892025, tc_loss=-9.711304755910533e-07, total_loss=0.011968997307121754
+[Epoch 9, Batch 4] loss: 0.012
+Focal loss: tensor(0.0038, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 85: loss1=0.002553722355514765, loss2=0.0037643888499587774, tc_loss=-9.028601652971702e-07, total_loss=0.006317208055406809
+[Epoch 9, Batch 5] loss: 0.006
+Focal loss: tensor(0.0039, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 86: loss1=0.028836267068982124, loss2=0.0038558372762054205, tc_loss=-7.703566211603174e-07, total_loss=0.03269133344292641
+[Epoch 9, Batch 6] loss: 0.033
+Focal loss: tensor(0.0038, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 87: loss1=0.018348243087530136, loss2=0.003769463626667857, tc_loss=-1.0655021469574422e-06, total_loss=0.022116640582680702
+[Epoch 9, Batch 7] loss: 0.022
+Focal loss: tensor(0.0037, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 88: loss1=0.029289472848176956, loss2=0.0037117162719368935, tc_loss=-6.874787459310028e-07, total_loss=0.03300049901008606
+[Epoch 9, Batch 8] loss: 0.033
+Focal loss: tensor(0.0041, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 89: loss1=0.009206172078847885, loss2=0.004058461170643568, tc_loss=-9.028566978486197e-07, total_loss=0.013263731263577938
+[Epoch 9, Batch 9] loss: 0.013
+Focal loss: tensor(0.0036, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 90: loss1=0.000936289899982512, loss2=0.0036361445672810078, tc_loss=-1.3153270401744521e-06, total_loss=0.004571118857711554
+[Epoch 9, Batch 10] loss: 0.005
+Focal loss: tensor(0.0035, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 91: loss1=0.006708437576889992, loss2=0.0034510863479226828, tc_loss=-1.0266155641147634e-06, total_loss=0.010158497840166092
+[Epoch 10, Batch 1] loss: 0.010
+Focal loss: tensor(0.0036, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 92: loss1=0.021375324577093124, loss2=0.003620203584432602, tc_loss=-1.118827412938117e-06, total_loss=0.02499440871179104
+[Epoch 10, Batch 2] loss: 0.025
+Focal loss: tensor(0.0040, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 93: loss1=0.014660550281405449, loss2=0.004045038018375635, tc_loss=-7.922275813143642e-07, total_loss=0.018704796209931374
+[Epoch 10, Batch 3] loss: 0.019
+Focal loss: tensor(0.0036, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 94: loss1=0.026036392897367477, loss2=0.003592071356251836, tc_loss=-1.6672421452312847e-06, total_loss=0.029626797884702682
+[Epoch 10, Batch 4] loss: 0.030
+Focal loss: tensor(0.0037, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 95: loss1=0.009422474540770054, loss2=0.003689910052344203, tc_loss=-7.670046215935145e-07, total_loss=0.013111617416143417
+[Epoch 10, Batch 5] loss: 0.013
+Focal loss: tensor(0.0041, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 96: loss1=0.006102151703089476, loss2=0.004102678969502449, tc_loss=-8.100366812868742e-07, total_loss=0.010204020887613297
+[Epoch 10, Batch 6] loss: 0.010
+Focal loss: tensor(0.0036, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 97: loss1=0.0195305272936821, loss2=0.0036386216524988413, tc_loss=-1.4477099057330634e-06, total_loss=0.023167701438069344
+[Epoch 10, Batch 7] loss: 0.023
+Focal loss: tensor(0.0036, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 98: loss1=0.007906351238489151, loss2=0.00357068981975317, tc_loss=-1.6260825077552e-06, total_loss=0.011475414969027042
+[Epoch 10, Batch 8] loss: 0.011
+Focal loss: tensor(0.0039, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 99: loss1=0.010267827659845352, loss2=0.003869827603921294, tc_loss=-8.958153898674936e-07, total_loss=0.01413675956428051
+[Epoch 10, Batch 9] loss: 0.014
+Focal loss: tensor(0.0040, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 100: loss1=0.001302656950429082, loss2=0.003975679166615009, tc_loss=-5.640995368594304e-07, total_loss=0.005277771968394518
+[Epoch 10, Batch 10] loss: 0.005
+Test Accuracy for Label1: 75.00%
+Test F1 for Label1: 0.698
+Confusion Matrix for Label1:
+[[9 1 0]
+ [1 4 0]
+ [1 2 2]]
+Segmentation pixel accuracy: 79.63%
+Segmentation Dice for class 0: 0.000
+Segmentation Dice for class 1: 0.015
+Segmentation Dice for class 2: 0.887
+Segmentation macro Dice/F1: 0.301
+Segmentation confusion matrix:
+[[     0    621   2537]
+ [     0   1557   4879]
+ [     0 196350 797576]]
+Memory allocated:  24.891068935394287
+
+--- Fold 2/5 ---
+Focal loss: tensor(0.0052, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 1: loss1=0.49243849515914917, loss2=0.005226492881774902, tc_loss=-1.2321661415626295e-06, total_loss=0.4976637661457062
+[Epoch 1, Batch 1] loss: 0.498
+Focal loss: tensor(0.0049, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 2: loss1=2.1973800659179688, loss2=0.004885814152657986, tc_loss=-1.0455423762323335e-06, total_loss=2.2022650241851807
+[Epoch 1, Batch 2] loss: 2.202
+Focal loss: tensor(0.0041, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 3: loss1=0.589910626411438, loss2=0.004106537438929081, tc_loss=-2.423969817755278e-06, total_loss=0.5940147042274475
+[Epoch 1, Batch 3] loss: 0.594
+Focal loss: tensor(0.0042, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 4: loss1=0.26825621724128723, loss2=0.004215691238641739, tc_loss=-9.611009090804146e-07, total_loss=0.27247095108032227
+[Epoch 1, Batch 4] loss: 0.272
+Focal loss: tensor(0.0037, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 5: loss1=0.3171006441116333, loss2=0.003714815014973283, tc_loss=-1.3154628959455295e-06, total_loss=0.3208141624927521
+[Epoch 1, Batch 5] loss: 0.321
+Focal loss: tensor(0.0042, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 6: loss1=0.3007558286190033, loss2=0.004233659710735083, tc_loss=-1.0770918379421346e-06, total_loss=0.30498841404914856
+[Epoch 1, Batch 6] loss: 0.305
+Focal loss: tensor(0.0038, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 7: loss1=0.48594385385513306, loss2=0.003763378830626607, tc_loss=-1.1228546554775676e-06, total_loss=0.4897060990333557
+[Epoch 1, Batch 7] loss: 0.490
+Focal loss: tensor(0.0041, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 8: loss1=0.22229507565498352, loss2=0.004055500961840153, tc_loss=-1.1006578688466107e-06, total_loss=0.22634947299957275
+[Epoch 1, Batch 8] loss: 0.226
+Focal loss: tensor(0.0042, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 9: loss1=0.4108498692512512, loss2=0.0042427885346114635, tc_loss=-1.170075620393618e-06, total_loss=0.41509148478507996
+[Epoch 1, Batch 9] loss: 0.415
+Focal loss: tensor(0.0041, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 10: loss1=0.48047080636024475, loss2=0.0041313786059618, tc_loss=-1.16229591640149e-06, total_loss=0.4846010208129883
+[Epoch 1, Batch 10] loss: 0.485
+Focal loss: tensor(0.0043, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 11: loss1=0.4051583707332611, loss2=0.004272060468792915, tc_loss=-6.630963298448478e-07, total_loss=0.40942978858947754
+[Epoch 2, Batch 1] loss: 0.409
+Focal loss: tensor(0.0038, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 12: loss1=0.1604163646697998, loss2=0.0038182446733117104, tc_loss=-1.1997542515018722e-06, total_loss=0.16423340141773224
+[Epoch 2, Batch 2] loss: 0.164
+Focal loss: tensor(0.0040, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 13: loss1=0.26786017417907715, loss2=0.004009154625236988, tc_loss=-9.958104101315257e-07, total_loss=0.27186834812164307
+[Epoch 2, Batch 3] loss: 0.272
+Focal loss: tensor(0.0045, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 14: loss1=0.37017878890037537, loss2=0.004489889368414879, tc_loss=-1.1134643500554375e-06, total_loss=0.37466758489608765
+[Epoch 2, Batch 4] loss: 0.375
+Focal loss: tensor(0.0041, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 15: loss1=0.27027973532676697, loss2=0.0040913112461566925, tc_loss=-1.1383099263184704e-06, total_loss=0.2743699252605438
+[Epoch 2, Batch 5] loss: 0.274
+Focal loss: tensor(0.0042, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 16: loss1=0.06212516129016876, loss2=0.004216075874865055, tc_loss=-1.7491455537310685e-06, total_loss=0.06633948534727097
+[Epoch 2, Batch 6] loss: 0.066
+Focal loss: tensor(0.0039, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 17: loss1=0.23338401317596436, loss2=0.003931125625967979, tc_loss=-1.463772946408426e-06, total_loss=0.2373136729001999
+[Epoch 2, Batch 7] loss: 0.237
+Focal loss: tensor(0.0036, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 18: loss1=0.17404019832611084, loss2=0.0036076013930141926, tc_loss=-9.372725457978959e-07, total_loss=0.17764686048030853
+[Epoch 2, Batch 8] loss: 0.178
+Focal loss: tensor(0.0034, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 19: loss1=0.3035128116607666, loss2=0.0033666114322841167, tc_loss=-5.125656912241539e-07, total_loss=0.306878924369812
+[Epoch 2, Batch 9] loss: 0.307
+Focal loss: tensor(0.0038, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 20: loss1=0.15161073207855225, loss2=0.003753446973860264, tc_loss=-1.266752178707975e-06, total_loss=0.15536291897296906
+[Epoch 2, Batch 10] loss: 0.155
+Focal loss: tensor(0.0036, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 21: loss1=0.3088006377220154, loss2=0.003576237941160798, tc_loss=-9.54863935476169e-07, total_loss=0.3123759329319
+[Epoch 3, Batch 1] loss: 0.312
+Focal loss: tensor(0.0041, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 22: loss1=0.1480695903301239, loss2=0.0040697939693927765, tc_loss=-5.588925091615238e-07, total_loss=0.152138814330101
+[Epoch 3, Batch 2] loss: 0.152
+Focal loss: tensor(0.0041, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 23: loss1=0.07937592267990112, loss2=0.004112845752388239, tc_loss=-7.239215165100177e-07, total_loss=0.08348804712295532
+[Epoch 3, Batch 3] loss: 0.083
+Focal loss: tensor(0.0040, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 24: loss1=0.10241612792015076, loss2=0.00399406161159277, tc_loss=-7.920237976577482e-07, total_loss=0.10640940070152283
+[Epoch 3, Batch 4] loss: 0.106
+Focal loss: tensor(0.0040, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 25: loss1=0.20056599378585815, loss2=0.003977308981120586, tc_loss=-1.0467728088769945e-06, total_loss=0.20454226434230804
+[Epoch 3, Batch 5] loss: 0.205
+Focal loss: tensor(0.0040, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 26: loss1=0.1335480809211731, loss2=0.0039680940099060535, tc_loss=-1.3149037840776145e-06, total_loss=0.1375148594379425
+[Epoch 3, Batch 6] loss: 0.138
+Focal loss: tensor(0.0038, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 27: loss1=0.09646055102348328, loss2=0.00384129979647696, tc_loss=-2.0992665668018162e-06, total_loss=0.10029975324869156
+[Epoch 3, Batch 7] loss: 0.100
+Focal loss: tensor(0.0036, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 28: loss1=0.17159368097782135, loss2=0.003586508333683014, tc_loss=-1.6173183894352405e-06, total_loss=0.17517857253551483
+[Epoch 3, Batch 8] loss: 0.175
+Focal loss: tensor(0.0040, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 29: loss1=0.037788111716508865, loss2=0.003968419041484594, tc_loss=-2.189467068092199e-06, total_loss=0.0417543388903141
+[Epoch 3, Batch 9] loss: 0.042
+Focal loss: tensor(0.0034, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 30: loss1=0.06883242726325989, loss2=0.003428286872804165, tc_loss=-2.2816484488430433e-06, total_loss=0.07225843518972397
+[Epoch 3, Batch 10] loss: 0.072
