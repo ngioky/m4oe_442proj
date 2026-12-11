@@ -1,5 +1,8 @@
 numpy
 pandas
+matplotlib
+pylibjpeg
+pylibjpeg-libjpeg<2.5
 openpyxl>=3.1.5
 Pillow
 torch==2.80

@@ -128,11 +128,13 @@ class DiceFocalLoss(nn.Module):
 
     def __init__(self, gamma=2, alpha=None):
         super().__init__()
-        self.dice = DiceLoss(mode='multiclass')
+        #self.dice = DiceLoss(mode='multiclass')
         self.focal = FocalLoss(gamma=gamma, alpha=alpha)
 
     def forward(self, logits, target):
-        return self.dice(logits, target) + self.focal(logits, target)
+        #print("Dice loss:", self.dice(logits, target))
+        print("Focal loss:", self.focal(logits, target))
+        return self.focal(logits, target)
 
 
 def train(model, train_loader, test_loader, 
@@ -248,8 +250,8 @@ def train(model, train_loader, test_loader,
                     all_preds2, all_labels2 = [], []
 
             # Log average loss every 10 batches.
-            if i % 10 == 9:
-                avg_loss = running_loss / 10
+            if i % 1 == 0:
+                avg_loss = running_loss / 1
                 print(f'[Epoch {epoch+1}, Batch {i+1}] loss: {avg_loss:.3f}')
                 if use_wandb:
                     wandb.log({"train_loss": avg_loss})
@@ -371,10 +373,10 @@ def cross_validate(dataset, labels, args, save_path, num_classes):
         torch.cuda.manual_seed(args.seed + fold)
 
         train_loader = DataLoader(
-            Subset(dataset, train_idx), batch_size=args.batch_size, shuffle=True, num_workers=8
+            Subset(dataset, train_idx), batch_size=args.batch_size, shuffle=True, num_workers=4
         )
         val_loader = DataLoader(
-            Subset(dataset, val_idx), batch_size=args.batch_size, shuffle=False, num_workers=8
+            Subset(dataset, val_idx), batch_size=args.batch_size, shuffle=False, num_workers=4
         )
 
         model = SoftMoEVisionTransformer_gammafull(
@@ -383,14 +385,14 @@ def cross_validate(dataset, labels, args, save_path, num_classes):
             num_classes_1=num_classes, num_classes_2=3,
             embed_dim=768, depth=2, num_heads=8, mlp_ratio=4,
         ).to('cuda')
-        model.set_grad_checkpointing(True)
+        #model.set_grad_checkpointing(True)
 
         counts = np.bincount(labels[train_idx], minlength=num_classes)
         weights = 1 - counts / counts.sum()
 
         distribution = [3124, 7170, 993226]
         weights2 = 1 - np.array(distribution) / sum(distribution)
-        weights2[-1] = 0.0
+
         criterion_1 = FocalLoss(gamma=2, alpha=torch.tensor(weights).float())
         criterion_2 = DiceFocalLoss(gamma=2, alpha=torch.tensor(weights2).float())
         optimizer = optim.AdamW(model.parameters(), lr=args.lr, weight_decay=args.weight_decay)

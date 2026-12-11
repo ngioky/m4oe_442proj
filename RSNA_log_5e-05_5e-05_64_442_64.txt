@@ -1,0 +1,1260 @@
+RSNA cache ready: 18668 images in RSNA/v1/04c0fb9f50f9b175
+
+Fold 1/5: 7457 training and 1877 validation samples
+Allocated: 4.65 GB | Reserved: 5.18 GB | Peak: 4.65 GB
+[Epoch 1, Batch 10] loss: 0.857
+[Epoch 1, Batch 20] loss: 0.458
+[Epoch 1, Batch 30] loss: 0.401
+[Epoch 1, Batch 40] loss: 0.376
+[Epoch 1, Batch 50] loss: 0.367
+[Epoch 1, Batch 60] loss: 0.343
+[Epoch 1, Batch 70] loss: 0.326
+[Epoch 1, Batch 80] loss: 0.323
+[Epoch 1, Batch 90] loss: 0.334
+[Epoch 1, Batch 100] loss: 0.340
+[Epoch 1, Batch 110] loss: 0.362
+Epoch 1 validation:
+Validation Accuracy for Label1 (Density): 67.39%
+Validation F1 for Label1 (Density): 0.652
+Confusion Matrix for Label1 (Density):
+[[198  17   0   0]
+ [225 509  39   1]
+ [  3 222 478  78]
+ [  0   2  25  80]]
+Validation Accuracy for Label2 (BIRADS): 42.89%
+Validation F1 for Label2 (BIRADS): 0.321
+Confusion Matrix for Label2 (BIRADS):
+[[329 114   7]
+ [793 469  19]
+ [ 89  50   7]]
+Allocated: 18.81 GB | Reserved: 34.74 GB | Peak: 32.69 GB
+[Epoch 2, Batch 10] loss: 0.307
+[Epoch 2, Batch 20] loss: 0.303
+[Epoch 2, Batch 30] loss: 0.293
+[Epoch 2, Batch 40] loss: 0.291
+[Epoch 2, Batch 50] loss: 0.286
+[Epoch 2, Batch 60] loss: 0.298
+[Epoch 2, Batch 70] loss: 0.315
+[Epoch 2, Batch 80] loss: 0.292
+[Epoch 2, Batch 90] loss: 0.312
+[Epoch 2, Batch 100] loss: 0.280
+[Epoch 2, Batch 110] loss: 0.272
+Epoch 2 validation:
+Validation Accuracy for Label1 (Density): 73.42%
+Validation F1 for Label1 (Density): 0.651
+Confusion Matrix for Label1 (Density):
+[[108 107   0   0]
+ [ 30 509 235   0]
+ [  0  48 724   9]
+ [  0   0  70  37]]
+Validation Accuracy for Label2 (BIRADS): 66.54%
+Validation F1 for Label2 (BIRADS): 0.433
+Confusion Matrix for Label2 (BIRADS):
+[[ 195  254    1]
+ [ 233 1047    1]
+ [  26  113    7]]
+Allocated: 18.81 GB | Reserved: 34.74 GB | Peak: 32.69 GB
+[Epoch 3, Batch 10] loss: 0.265
+[Epoch 3, Batch 20] loss: 0.218
+[Epoch 3, Batch 30] loss: 0.220
+[Epoch 3, Batch 40] loss: 0.264
+[Epoch 3, Batch 50] loss: 0.259
+[Epoch 3, Batch 60] loss: 0.222
+[Epoch 3, Batch 70] loss: 0.255
+[Epoch 3, Batch 80] loss: 0.247
+[Epoch 3, Batch 90] loss: 0.257
+[Epoch 3, Batch 100] loss: 0.265
+[Epoch 3, Batch 110] loss: 0.236
+Epoch 3 validation:
+Validation Accuracy for Label1 (Density): 75.39%
+Validation F1 for Label1 (Density): 0.722
+Confusion Matrix for Label1 (Density):
+[[158  57   0   0]
+ [ 57 556 160   1]
+ [  0  89 621  71]
+ [  0   0  27  80]]
+Validation Accuracy for Label2 (BIRADS): 63.24%
+Validation F1 for Label2 (BIRADS): 0.447
+Confusion Matrix for Label2 (BIRADS):
+[[209 231  10]
+ [293 961  27]
+ [ 36  93  17]]
+Allocated: 18.81 GB | Reserved: 34.74 GB | Peak: 32.69 GB
+[Epoch 4, Batch 10] loss: 0.193
+[Epoch 4, Batch 20] loss: 0.167
+[Epoch 4, Batch 30] loss: 0.140
+[Epoch 4, Batch 40] loss: 0.154
+[Epoch 4, Batch 50] loss: 0.142
+[Epoch 4, Batch 60] loss: 0.169
+[Epoch 4, Batch 70] loss: 0.166
+[Epoch 4, Batch 80] loss: 0.192
+[Epoch 4, Batch 90] loss: 0.179
+[Epoch 4, Batch 100] loss: 0.187
+[Epoch 4, Batch 110] loss: 0.184
+Epoch 4 validation:
+Validation Accuracy for Label1 (Density): 74.80%
+Validation F1 for Label1 (Density): 0.696
+Confusion Matrix for Label1 (Density):
+[[134  81   0   0]
+ [ 53 603 118   0]
+ [  0 133 607  41]
+ [  0   0  47  60]]
+Validation Accuracy for Label2 (BIRADS): 62.44%
+Validation F1 for Label2 (BIRADS): 0.480
+Confusion Matrix for Label2 (BIRADS):
+[[218 204  28]
+ [310 919  52]
+ [ 28  83  35]]
+Allocated: 18.81 GB | Reserved: 34.74 GB | Peak: 32.69 GB
+[Epoch 5, Batch 10] loss: 0.102
+[Epoch 5, Batch 20] loss: 0.099
+[Epoch 5, Batch 30] loss: 0.081
+[Epoch 5, Batch 40] loss: 0.092
+[Epoch 5, Batch 50] loss: 0.089
+[Epoch 5, Batch 60] loss: 0.098
+[Epoch 5, Batch 70] loss: 0.111
+[Epoch 5, Batch 80] loss: 0.130
+[Epoch 5, Batch 90] loss: 0.121
+[Epoch 5, Batch 100] loss: 0.157
+[Epoch 5, Batch 110] loss: 0.141
+Epoch 5 validation:
+Validation Accuracy for Label1 (Density): 73.31%
+Validation F1 for Label1 (Density): 0.647
+Confusion Matrix for Label1 (Density):
+[[ 86 129   0   0]
+ [ 23 660  91   0]
+ [  2 167 580  32]
+ [  0   1  56  50]]
+Validation Accuracy for Label2 (BIRADS): 63.19%
+Validation F1 for Label2 (BIRADS): 0.416
+Confusion Matrix for Label2 (BIRADS):
+[[  71  329   50]
+ [  76 1069  136]
+ [  10   90   46]]
+Allocated: 18.81 GB | Reserved: 34.74 GB | Peak: 32.69 GB
+[Epoch 6, Batch 10] loss: 0.089
+[Epoch 6, Batch 20] loss: 0.068
+[Epoch 6, Batch 30] loss: 0.063
+[Epoch 6, Batch 40] loss: 0.058
+[Epoch 6, Batch 50] loss: 0.052
+[Epoch 6, Batch 60] loss: 0.056
+[Epoch 6, Batch 70] loss: 0.053
+[Epoch 6, Batch 80] loss: 0.054
+[Epoch 6, Batch 90] loss: 0.047
+[Epoch 6, Batch 100] loss: 0.051
+[Epoch 6, Batch 110] loss: 0.049
+Epoch 6 validation:
+Validation Accuracy for Label1 (Density): 74.91%
+Validation F1 for Label1 (Density): 0.709
+Confusion Matrix for Label1 (Density):
+[[138  77   0   0]
+ [ 54 591 129   0]
+ [  2 130 611  38]
+ [  0   0  41  66]]
+Validation Accuracy for Label2 (BIRADS): 62.65%
+Validation F1 for Label2 (BIRADS): 0.485
+Confusion Matrix for Label2 (BIRADS):
+[[232 195  23]
+ [319 910  52]
+ [ 33  79  34]]
+Allocated: 18.81 GB | Reserved: 34.74 GB | Peak: 32.69 GB
+[Epoch 7, Batch 10] loss: 0.038
+[Epoch 7, Batch 20] loss: 0.034
+[Epoch 7, Batch 30] loss: 0.037
+[Epoch 7, Batch 40] loss: 0.036
+[Epoch 7, Batch 50] loss: 0.037
+[Epoch 7, Batch 60] loss: 0.031
+[Epoch 7, Batch 70] loss: 0.031
+[Epoch 7, Batch 80] loss: 0.031
+[Epoch 7, Batch 90] loss: 0.037
+[Epoch 7, Batch 100] loss: 0.032
+[Epoch 7, Batch 110] loss: 0.033
+Epoch 7 validation:
+Validation Accuracy for Label1 (Density): 74.85%
+Validation F1 for Label1 (Density): 0.701
+Confusion Matrix for Label1 (Density):
+[[142  73   0   0]
+ [ 57 596 121   0]
+ [  2 137 609  33]
+ [  0   0  49  58]]
+Validation Accuracy for Label2 (BIRADS): 64.09%
+Validation F1 for Label2 (BIRADS): 0.475
+Confusion Matrix for Label2 (BIRADS):
+[[206 228  16]
+ [275 970  36]
+ [ 25  94  27]]
+Allocated: 18.81 GB | Reserved: 34.74 GB | Peak: 32.69 GB
+[Epoch 8, Batch 10] loss: 0.025
+[Epoch 8, Batch 20] loss: 0.025
+[Epoch 8, Batch 30] loss: 0.025
+[Epoch 8, Batch 40] loss: 0.024
+[Epoch 8, Batch 50] loss: 0.020
+[Epoch 8, Batch 60] loss: 0.024
+[Epoch 8, Batch 70] loss: 0.022
+[Epoch 8, Batch 80] loss: 0.023
+[Epoch 8, Batch 90] loss: 0.024
+[Epoch 8, Batch 100] loss: 0.025
+[Epoch 8, Batch 110] loss: 0.022
+Epoch 8 validation:
+Validation Accuracy for Label1 (Density): 74.43%
+Validation F1 for Label1 (Density): 0.685
+Confusion Matrix for Label1 (Density):
+[[136  79   0   0]
+ [ 56 595 123   0]
+ [  2 135 616  28]
+ [  0   0  57  50]]
+Validation Accuracy for Label2 (BIRADS): 63.19%
+Validation F1 for Label2 (BIRADS): 0.475
+Confusion Matrix for Label2 (BIRADS):
+[[220 212  18]
+ [304 938  39]
+ [ 30  88  28]]
+Allocated: 18.81 GB | Reserved: 34.74 GB | Peak: 32.69 GB
+[Epoch 9, Batch 10] loss: 0.018
+[Epoch 9, Batch 20] loss: 0.017
+[Epoch 9, Batch 30] loss: 0.017
+[Epoch 9, Batch 40] loss: 0.015
+[Epoch 9, Batch 50] loss: 0.017
+[Epoch 9, Batch 60] loss: 0.016
+[Epoch 9, Batch 70] loss: 0.016
+[Epoch 9, Batch 80] loss: 0.013
+[Epoch 9, Batch 90] loss: 0.013
+[Epoch 9, Batch 100] loss: 0.013
+[Epoch 9, Batch 110] loss: 0.013
+Epoch 9 validation:
+Validation Accuracy for Label1 (Density): 74.48%
+Validation F1 for Label1 (Density): 0.691
+Confusion Matrix for Label1 (Density):
+[[133  82   0   0]
+ [ 53 594 127   0]
+ [  2 130 614  35]
+ [  0   0  50  57]]
+Validation Accuracy for Label2 (BIRADS): 64.14%
+Validation F1 for Label2 (BIRADS): 0.460
+Confusion Matrix for Label2 (BIRADS):
+[[ 168  260   22]
+ [ 228 1008   45]
+ [  25   93   28]]
+Allocated: 18.81 GB | Reserved: 34.74 GB | Peak: 32.69 GB
+[Epoch 10, Batch 10] loss: 0.008
+[Epoch 10, Batch 20] loss: 0.010
+[Epoch 10, Batch 30] loss: 0.010
+[Epoch 10, Batch 40] loss: 0.010
+[Epoch 10, Batch 50] loss: 0.009
+[Epoch 10, Batch 60] loss: 0.009
+[Epoch 10, Batch 70] loss: 0.008
+[Epoch 10, Batch 80] loss: 0.011
+[Epoch 10, Batch 90] loss: 0.010
+[Epoch 10, Batch 100] loss: 0.009
+[Epoch 10, Batch 110] loss: 0.008
+Epoch 10 validation:
+Validation Accuracy for Label1 (Density): 74.64%
+Validation F1 for Label1 (Density): 0.695
+Confusion Matrix for Label1 (Density):
+[[137  78   0   0]
+ [ 59 596 119   0]
+ [  3 134 610  34]
+ [  0   0  49  58]]
+Validation Accuracy for Label2 (BIRADS): 63.56%
+Validation F1 for Label2 (BIRADS): 0.463
+Confusion Matrix for Label2 (BIRADS):
+[[173 252  25]
+ [246 990  45]
+ [ 24  92  30]]
+
+Fold 2/5: 7460 training and 1874 validation samples
+Allocated: 4.67 GB | Reserved: 34.74 GB | Peak: 32.69 GB
+[Epoch 1, Batch 10] loss: 0.887
+[Epoch 1, Batch 20] loss: 0.454
+[Epoch 1, Batch 30] loss: 0.390
+[Epoch 1, Batch 40] loss: 0.393
+[Epoch 1, Batch 50] loss: 0.357
+[Epoch 1, Batch 60] loss: 0.343
+[Epoch 1, Batch 70] loss: 0.374
+[Epoch 1, Batch 80] loss: 0.352
+[Epoch 1, Batch 90] loss: 0.317
+[Epoch 1, Batch 100] loss: 0.337
+[Epoch 1, Batch 110] loss: 0.335
+Epoch 1 validation:
+Validation Accuracy for Label1 (Density): 73.00%
+Validation F1 for Label1 (Density): 0.603
+Confusion Matrix for Label1 (Density):
+[[167  18   0   0]
+ [154 621  41   0]
+ [  2 189 565   2]
+ [  0   0 100  15]]
+Validation Accuracy for Label2 (BIRADS): 59.07%
+Validation F1 for Label2 (BIRADS): 0.406
+Confusion Matrix for Label2 (BIRADS):
+[[216 214   2]
+ [393 881  11]
+ [ 63  84  10]]
+Allocated: 18.72 GB | Reserved: 34.74 GB | Peak: 32.70 GB
+[Epoch 2, Batch 10] loss: 0.280
+[Epoch 2, Batch 20] loss: 0.303
+[Epoch 2, Batch 30] loss: 0.310
+[Epoch 2, Batch 40] loss: 0.321
+[Epoch 2, Batch 50] loss: 0.281
+[Epoch 2, Batch 60] loss: 0.268
+[Epoch 2, Batch 70] loss: 0.295
+[Epoch 2, Batch 80] loss: 0.272
+[Epoch 2, Batch 90] loss: 0.305
+[Epoch 2, Batch 100] loss: 0.296
+[Epoch 2, Batch 110] loss: 0.254
+Epoch 2 validation:
+Validation Accuracy for Label1 (Density): 76.95%
+Validation F1 for Label1 (Density): 0.660
+Confusion Matrix for Label1 (Density):
+[[ 54 130   1   0]
+ [  7 747  62   0]
+ [  0 144 577  37]
+ [  0   0  51  64]]
+Validation Accuracy for Label2 (BIRADS): 54.11%
+Validation F1 for Label2 (BIRADS): 0.448
+Confusion Matrix for Label2 (BIRADS):
+[[175 170  87]
+ [253 754 278]
+ [ 21  51  85]]
+Allocated: 18.72 GB | Reserved: 34.74 GB | Peak: 32.70 GB
+[Epoch 3, Batch 10] loss: 0.233
+[Epoch 3, Batch 20] loss: 0.233
+[Epoch 3, Batch 30] loss: 0.226
+[Epoch 3, Batch 40] loss: 0.228
+[Epoch 3, Batch 50] loss: 0.212
+[Epoch 3, Batch 60] loss: 0.206
+[Epoch 3, Batch 70] loss: 0.242
+[Epoch 3, Batch 80] loss: 0.254
+[Epoch 3, Batch 90] loss: 0.233
+[Epoch 3, Batch 100] loss: 0.238
+[Epoch 3, Batch 110] loss: 0.225
+Epoch 3 validation:
+Validation Accuracy for Label1 (Density): 78.34%
+Validation F1 for Label1 (Density): 0.663
+Confusion Matrix for Label1 (Density):
+[[ 89  96   0   0]
+ [ 30 666 120   0]
+ [  0  72 680   6]
+ [  0   0  82  33]]
+Validation Accuracy for Label2 (BIRADS): 55.28%
+Validation F1 for Label2 (BIRADS): 0.463
+Confusion Matrix for Label2 (BIRADS):
+[[269 121  42]
+ [472 717  96]
+ [ 50  57  50]]
+Allocated: 18.72 GB | Reserved: 34.74 GB | Peak: 32.70 GB
+[Epoch 4, Batch 10] loss: 0.164
+[Epoch 4, Batch 20] loss: 0.155
+[Epoch 4, Batch 30] loss: 0.154
+[Epoch 4, Batch 40] loss: 0.137
+[Epoch 4, Batch 50] loss: 0.142
+[Epoch 4, Batch 60] loss: 0.146
+[Epoch 4, Batch 70] loss: 0.140
+[Epoch 4, Batch 80] loss: 0.155
+[Epoch 4, Batch 90] loss: 0.144
+[Epoch 4, Batch 100] loss: 0.160
+[Epoch 4, Batch 110] loss: 0.169
+Epoch 4 validation:
+Validation Accuracy for Label1 (Density): 72.15%
+Validation F1 for Label1 (Density): 0.656
+Confusion Matrix for Label1 (Density):
+[[ 81 100   4   0]
+ [ 39 579 198   0]
+ [  0  43 595 120]
+ [  0   0  18  97]]
+Validation Accuracy for Label2 (BIRADS): 51.49%
+Validation F1 for Label2 (BIRADS): 0.436
+Confusion Matrix for Label2 (BIRADS):
+[[264 104  64]
+ [485 645 155]
+ [ 43  58  56]]
+Allocated: 18.72 GB | Reserved: 34.74 GB | Peak: 32.70 GB
+[Epoch 5, Batch 10] loss: 0.106
+[Epoch 5, Batch 20] loss: 0.086
+[Epoch 5, Batch 30] loss: 0.099
+[Epoch 5, Batch 40] loss: 0.087
+[Epoch 5, Batch 50] loss: 0.091
+[Epoch 5, Batch 60] loss: 0.077
+[Epoch 5, Batch 70] loss: 0.077
+[Epoch 5, Batch 80] loss: 0.095
+[Epoch 5, Batch 90] loss: 0.100
+[Epoch 5, Batch 100] loss: 0.097
+[Epoch 5, Batch 110] loss: 0.116
+Epoch 5 validation:
+Validation Accuracy for Label1 (Density): 75.03%
+Validation F1 for Label1 (Density): 0.695
+Confusion Matrix for Label1 (Density):
+[[110  73   2   0]
+ [ 58 606 152   0]
+ [  0  76 609  73]
+ [  0   0  34  81]]
+Validation Accuracy for Label2 (BIRADS): 54.43%
+Validation F1 for Label2 (BIRADS): 0.429
+Confusion Matrix for Label2 (BIRADS):
+[[274 138  20]
+ [509 719  57]
+ [ 67  63  27]]
+Allocated: 18.72 GB | Reserved: 34.74 GB | Peak: 32.70 GB
+[Epoch 6, Batch 10] loss: 0.060
+[Epoch 6, Batch 20] loss: 0.047
+[Epoch 6, Batch 30] loss: 0.045
+[Epoch 6, Batch 40] loss: 0.036
+[Epoch 6, Batch 50] loss: 0.041
+[Epoch 6, Batch 60] loss: 0.035
+[Epoch 6, Batch 70] loss: 0.031
+[Epoch 6, Batch 80] loss: 0.031
+[Epoch 6, Batch 90] loss: 0.030
+[Epoch 6, Batch 100] loss: 0.030
+[Epoch 6, Batch 110] loss: 0.032
+Epoch 6 validation:
+Validation Accuracy for Label1 (Density): 75.45%
+Validation F1 for Label1 (Density): 0.691
+Confusion Matrix for Label1 (Density):
+[[110  75   0   0]
+ [ 65 640 111   0]
+ [  0 102 589  67]
+ [  0   0  40  75]]
+Validation Accuracy for Label2 (BIRADS): 63.87%
+Validation F1 for Label2 (BIRADS): 0.470
+Confusion Matrix for Label2 (BIRADS):
+[[169 244  19]
+ [241 994  50]
+ [ 32  91  34]]
+Allocated: 18.72 GB | Reserved: 34.74 GB | Peak: 32.70 GB
+[Epoch 7, Batch 10] loss: 0.021
+[Epoch 7, Batch 20] loss: 0.021
+[Epoch 7, Batch 30] loss: 0.019
+[Epoch 7, Batch 40] loss: 0.018
+[Epoch 7, Batch 50] loss: 0.019
+[Epoch 7, Batch 60] loss: 0.021
+[Epoch 7, Batch 70] loss: 0.019
+[Epoch 7, Batch 80] loss: 0.018
+[Epoch 7, Batch 90] loss: 0.018
+[Epoch 7, Batch 100] loss: 0.016
+[Epoch 7, Batch 110] loss: 0.015
+Epoch 7 validation:
+Validation Accuracy for Label1 (Density): 75.72%
+Validation F1 for Label1 (Density): 0.695
+Confusion Matrix for Label1 (Density):
+[[112  73   0   0]
+ [ 73 639 104   0]
+ [  1 111 598  48]
+ [  0   0  45  70]]
+Validation Accuracy for Label2 (BIRADS): 65.10%
+Validation F1 for Label2 (BIRADS): 0.466
+Confusion Matrix for Label2 (BIRADS):
+[[ 155  263   14]
+ [ 211 1035   39]
+ [  30   97   30]]
+Allocated: 18.72 GB | Reserved: 34.74 GB | Peak: 32.70 GB
+[Epoch 8, Batch 10] loss: 0.012
+[Epoch 8, Batch 20] loss: 0.012
+[Epoch 8, Batch 30] loss: 0.012
+[Epoch 8, Batch 40] loss: 0.012
+[Epoch 8, Batch 50] loss: 0.010
+[Epoch 8, Batch 60] loss: 0.011
+[Epoch 8, Batch 70] loss: 0.011
+[Epoch 8, Batch 80] loss: 0.011
+[Epoch 8, Batch 90] loss: 0.011
+[Epoch 8, Batch 100] loss: 0.009
+[Epoch 8, Batch 110] loss: 0.009
+Epoch 8 validation:
+Validation Accuracy for Label1 (Density): 75.08%
+Validation F1 for Label1 (Density): 0.690
+Confusion Matrix for Label1 (Density):
+[[114  71   0   0]
+ [ 76 636 104   0]
+ [  1 119 587  51]
+ [  0   0  45  70]]
+Validation Accuracy for Label2 (BIRADS): 64.14%
+Validation F1 for Label2 (BIRADS): 0.462
+Confusion Matrix for Label2 (BIRADS):
+[[ 154  261   17]
+ [ 225 1016   44]
+ [  30   95   32]]
+Allocated: 18.72 GB | Reserved: 34.74 GB | Peak: 32.70 GB
+[Epoch 9, Batch 10] loss: 0.007
+[Epoch 9, Batch 20] loss: 0.007
+[Epoch 9, Batch 30] loss: 0.006
+[Epoch 9, Batch 40] loss: 0.007
+[Epoch 9, Batch 50] loss: 0.007
+[Epoch 9, Batch 60] loss: 0.006
+[Epoch 9, Batch 70] loss: 0.006
+[Epoch 9, Batch 80] loss: 0.006
+[Epoch 9, Batch 90] loss: 0.006
+[Epoch 9, Batch 100] loss: 0.005
+[Epoch 9, Batch 110] loss: 0.006
+Epoch 9 validation:
+Validation Accuracy for Label1 (Density): 75.24%
+Validation F1 for Label1 (Density): 0.687
+Confusion Matrix for Label1 (Density):
+[[109  75   1   0]
+ [ 71 634 110   1]
+ [  1 105 596  56]
+ [  0   0  44  71]]
+Validation Accuracy for Label2 (BIRADS): 65.74%
+Validation F1 for Label2 (BIRADS): 0.462
+Confusion Matrix for Label2 (BIRADS):
+[[ 132  284   16]
+ [ 177 1068   40]
+ [  28   97   32]]
+Allocated: 18.72 GB | Reserved: 34.74 GB | Peak: 32.70 GB
+[Epoch 10, Batch 10] loss: 0.004
+[Epoch 10, Batch 20] loss: 0.004
+[Epoch 10, Batch 30] loss: 0.004
+[Epoch 10, Batch 40] loss: 0.004
+[Epoch 10, Batch 50] loss: 0.004
+[Epoch 10, Batch 60] loss: 0.004
+[Epoch 10, Batch 70] loss: 0.003
+[Epoch 10, Batch 80] loss: 0.004
+[Epoch 10, Batch 90] loss: 0.003
+[Epoch 10, Batch 100] loss: 0.003
+[Epoch 10, Batch 110] loss: 0.003
+Epoch 10 validation:
+Validation Accuracy for Label1 (Density): 75.51%
+Validation F1 for Label1 (Density): 0.690
+Confusion Matrix for Label1 (Density):
+[[111  73   1   0]
+ [ 69 636 110   1]
+ [  1 104 598  55]
+ [  0   0  45  70]]
+Validation Accuracy for Label2 (BIRADS): 65.05%
+Validation F1 for Label2 (BIRADS): 0.461
+Confusion Matrix for Label2 (BIRADS):
+[[ 136  277   19]
+ [ 190 1050   45]
+ [  26   98   33]]
+
+Fold 3/5: 7462 training and 1872 validation samples
+Allocated: 4.67 GB | Reserved: 34.74 GB | Peak: 32.70 GB
+[Epoch 1, Batch 10] loss: 0.906
+[Epoch 1, Batch 20] loss: 0.495
+[Epoch 1, Batch 30] loss: 0.396
+[Epoch 1, Batch 40] loss: 0.374
+[Epoch 1, Batch 50] loss: 0.382
+[Epoch 1, Batch 60] loss: 0.371
+[Epoch 1, Batch 70] loss: 0.334
+[Epoch 1, Batch 80] loss: 0.376
+[Epoch 1, Batch 90] loss: 0.359
+[Epoch 1, Batch 100] loss: 0.358
+[Epoch 1, Batch 110] loss: 0.339
+Epoch 1 validation:
+Validation Accuracy for Label1 (Density): 70.09%
+Validation F1 for Label1 (Density): 0.585
+Confusion Matrix for Label1 (Density):
+[[180  15   1   0]
+ [163 404 273   0]
+ [  0  26 714   2]
+ [  0   0  80  14]]
+Validation Accuracy for Label2 (BIRADS): 57.48%
+Validation F1 for Label2 (BIRADS): 0.379
+Confusion Matrix for Label2 (BIRADS):
+[[274 163   0]
+ [435 802   0]
+ [ 91 107   0]]
+Allocated: 18.67 GB | Reserved: 34.74 GB | Peak: 32.70 GB
+[Epoch 2, Batch 10] loss: 0.341
+[Epoch 2, Batch 20] loss: 0.294
+[Epoch 2, Batch 30] loss: 0.300
+[Epoch 2, Batch 40] loss: 0.308
+[Epoch 2, Batch 50] loss: 0.294
+[Epoch 2, Batch 60] loss: 0.316
+[Epoch 2, Batch 70] loss: 0.279
+[Epoch 2, Batch 80] loss: 0.298
+[Epoch 2, Batch 90] loss: 0.279
+[Epoch 2, Batch 100] loss: 0.290
+[Epoch 2, Batch 110] loss: 0.293
+Epoch 2 validation:
+Validation Accuracy for Label1 (Density): 74.84%
+Validation F1 for Label1 (Density): 0.704
+Confusion Matrix for Label1 (Density):
+[[148  48   0   0]
+ [ 93 536 211   0]
+ [  0  53 665  24]
+ [  0   0  42  52]]
+Validation Accuracy for Label2 (BIRADS): 56.46%
+Validation F1 for Label2 (BIRADS): 0.466
+Confusion Matrix for Label2 (BIRADS):
+[[173 214  50]
+ [251 799 187]
+ [ 36  77  85]]
+Allocated: 18.67 GB | Reserved: 34.74 GB | Peak: 32.70 GB
+[Epoch 3, Batch 10] loss: 0.242
+[Epoch 3, Batch 20] loss: 0.240
+[Epoch 3, Batch 30] loss: 0.238
+[Epoch 3, Batch 40] loss: 0.249
+[Epoch 3, Batch 50] loss: 0.235
+[Epoch 3, Batch 60] loss: 0.266
+[Epoch 3, Batch 70] loss: 0.263
+[Epoch 3, Batch 80] loss: 0.272
+[Epoch 3, Batch 90] loss: 0.256
+[Epoch 3, Batch 100] loss: 0.250
+[Epoch 3, Batch 110] loss: 0.249
+Epoch 3 validation:
+Validation Accuracy for Label1 (Density): 78.10%
+Validation F1 for Label1 (Density): 0.725
+Confusion Matrix for Label1 (Density):
+[[116  80   0   0]
+ [ 38 695 107   0]
+ [  0 121 596  25]
+ [  0   0  39  55]]
+Validation Accuracy for Label2 (BIRADS): 49.04%
+Validation F1 for Label2 (BIRADS): 0.417
+Confusion Matrix for Label2 (BIRADS):
+[[341  90   6]
+ [670 545  22]
+ [123  43  32]]
+Allocated: 18.67 GB | Reserved: 34.74 GB | Peak: 32.70 GB
+[Epoch 4, Batch 10] loss: 0.201
+[Epoch 4, Batch 20] loss: 0.183
+[Epoch 4, Batch 30] loss: 0.170
+[Epoch 4, Batch 40] loss: 0.166
+[Epoch 4, Batch 50] loss: 0.191
+[Epoch 4, Batch 60] loss: 0.178
+[Epoch 4, Batch 70] loss: 0.181
+[Epoch 4, Batch 80] loss: 0.217
+[Epoch 4, Batch 90] loss: 0.192
+[Epoch 4, Batch 100] loss: 0.197
+[Epoch 4, Batch 110] loss: 0.179
+Epoch 4 validation:
+Validation Accuracy for Label1 (Density): 74.41%
+Validation F1 for Label1 (Density): 0.706
+Confusion Matrix for Label1 (Density):
+[[124  72   0   0]
+ [ 43 588 209   0]
+ [  0  70 611  61]
+ [  0   0  24  70]]
+Validation Accuracy for Label2 (BIRADS): 54.22%
+Validation F1 for Label2 (BIRADS): 0.467
+Confusion Matrix for Label2 (BIRADS):
+[[185 178  74]
+ [284 724 229]
+ [ 45  47 106]]
+Allocated: 18.67 GB | Reserved: 34.74 GB | Peak: 32.70 GB
+[Epoch 5, Batch 10] loss: 0.139
+[Epoch 5, Batch 20] loss: 0.123
+[Epoch 5, Batch 30] loss: 0.106
+[Epoch 5, Batch 40] loss: 0.119
+[Epoch 5, Batch 50] loss: 0.109
+[Epoch 5, Batch 60] loss: 0.109
+[Epoch 5, Batch 70] loss: 0.123
+[Epoch 5, Batch 80] loss: 0.145
+[Epoch 5, Batch 90] loss: 0.131
+[Epoch 5, Batch 100] loss: 0.142
+[Epoch 5, Batch 110] loss: 0.123
+Epoch 5 validation:
+Validation Accuracy for Label1 (Density): 72.22%
+Validation F1 for Label1 (Density): 0.691
+Confusion Matrix for Label1 (Density):
+[[174  22   0   0]
+ [167 523 150   0]
+ [  0  96 582  64]
+ [  0   0  21  73]]
+Validation Accuracy for Label2 (BIRADS): 59.62%
+Validation F1 for Label2 (BIRADS): 0.495
+Confusion Matrix for Label2 (BIRADS):
+[[201 210  26]
+ [322 848  67]
+ [ 55  76  67]]
+Allocated: 18.67 GB | Reserved: 34.74 GB | Peak: 32.70 GB
+[Epoch 6, Batch 10] loss: 0.079
+[Epoch 6, Batch 20] loss: 0.061
+[Epoch 6, Batch 30] loss: 0.058
+[Epoch 6, Batch 40] loss: 0.062
+[Epoch 6, Batch 50] loss: 0.056
+[Epoch 6, Batch 60] loss: 0.054
+[Epoch 6, Batch 70] loss: 0.050
+[Epoch 6, Batch 80] loss: 0.048
+[Epoch 6, Batch 90] loss: 0.049
+[Epoch 6, Batch 100] loss: 0.044
+[Epoch 6, Batch 110] loss: 0.047
+Epoch 6 validation:
+Validation Accuracy for Label1 (Density): 76.12%
+Validation F1 for Label1 (Density): 0.709
+Confusion Matrix for Label1 (Density):
+[[140  56   0   0]
+ [ 67 636 137   0]
+ [  0 115 599  28]
+ [  0   0  44  50]]
+Validation Accuracy for Label2 (BIRADS): 62.13%
+Validation F1 for Label2 (BIRADS): 0.494
+Confusion Matrix for Label2 (BIRADS):
+[[199 222  16]
+ [286 914  37]
+ [ 56  92  50]]
+Allocated: 18.67 GB | Reserved: 34.74 GB | Peak: 32.70 GB
+[Epoch 7, Batch 10] loss: 0.033
+[Epoch 7, Batch 20] loss: 0.035
+[Epoch 7, Batch 30] loss: 0.032
+[Epoch 7, Batch 40] loss: 0.033
+[Epoch 7, Batch 50] loss: 0.034
+[Epoch 7, Batch 60] loss: 0.037
+[Epoch 7, Batch 70] loss: 0.031
+[Epoch 7, Batch 80] loss: 0.029
+[Epoch 7, Batch 90] loss: 0.033
+[Epoch 7, Batch 100] loss: 0.031
+[Epoch 7, Batch 110] loss: 0.027
+Epoch 7 validation:
+Validation Accuracy for Label1 (Density): 76.98%
+Validation F1 for Label1 (Density): 0.717
+Confusion Matrix for Label1 (Density):
+[[130  66   0   0]
+ [ 50 654 136   0]
+ [  0 108 604  30]
+ [  0   0  41  53]]
+Validation Accuracy for Label2 (BIRADS): 62.93%
+Validation F1 for Label2 (BIRADS): 0.488
+Confusion Matrix for Label2 (BIRADS):
+[[179 245  13]
+ [250 952  35]
+ [ 50 101  47]]
+Allocated: 18.67 GB | Reserved: 34.74 GB | Peak: 32.70 GB
+[Epoch 8, Batch 10] loss: 0.023
+[Epoch 8, Batch 20] loss: 0.020
+[Epoch 8, Batch 30] loss: 0.024
+[Epoch 8, Batch 40] loss: 0.020
+[Epoch 8, Batch 50] loss: 0.020
+[Epoch 8, Batch 60] loss: 0.019
+[Epoch 8, Batch 70] loss: 0.022
+[Epoch 8, Batch 80] loss: 0.021
+[Epoch 8, Batch 90] loss: 0.020
+[Epoch 8, Batch 100] loss: 0.022
+[Epoch 8, Batch 110] loss: 0.020
+Epoch 8 validation:
+Validation Accuracy for Label1 (Density): 76.28%
+Validation F1 for Label1 (Density): 0.715
+Confusion Matrix for Label1 (Density):
+[[137  58   0   1]
+ [ 58 641 141   0]
+ [  0 112 594  36]
+ [  0   0  38  56]]
+Validation Accuracy for Label2 (BIRADS): 63.62%
+Validation F1 for Label2 (BIRADS): 0.480
+Confusion Matrix for Label2 (BIRADS):
+[[148 273  16]
+ [207 995  35]
+ [ 45 105  48]]
+Allocated: 18.67 GB | Reserved: 34.74 GB | Peak: 32.70 GB
+[Epoch 9, Batch 10] loss: 0.014
+[Epoch 9, Batch 20] loss: 0.014
+[Epoch 9, Batch 30] loss: 0.014
+[Epoch 9, Batch 40] loss: 0.012
+[Epoch 9, Batch 50] loss: 0.013
+[Epoch 9, Batch 60] loss: 0.012
+[Epoch 9, Batch 70] loss: 0.011
+[Epoch 9, Batch 80] loss: 0.011
+[Epoch 9, Batch 90] loss: 0.012
+[Epoch 9, Batch 100] loss: 0.011
+[Epoch 9, Batch 110] loss: 0.012
+Epoch 9 validation:
+Validation Accuracy for Label1 (Density): 76.07%
+Validation F1 for Label1 (Density): 0.710
+Confusion Matrix for Label1 (Density):
+[[138  57   0   1]
+ [ 62 639 139   0]
+ [  0 115 594  33]
+ [  0   0  41  53]]
+Validation Accuracy for Label2 (BIRADS): 63.41%
+Validation F1 for Label2 (BIRADS): 0.476
+Confusion Matrix for Label2 (BIRADS):
+[[145 275  17]
+ [206 994  37]
+ [ 48 102  48]]
+Allocated: 18.67 GB | Reserved: 34.74 GB | Peak: 32.70 GB
+[Epoch 10, Batch 10] loss: 0.007
+[Epoch 10, Batch 20] loss: 0.007
+[Epoch 10, Batch 30] loss: 0.008
+[Epoch 10, Batch 40] loss: 0.007
+[Epoch 10, Batch 50] loss: 0.007
+[Epoch 10, Batch 60] loss: 0.007
+[Epoch 10, Batch 70] loss: 0.006
+[Epoch 10, Batch 80] loss: 0.006
+[Epoch 10, Batch 90] loss: 0.007
+[Epoch 10, Batch 100] loss: 0.006
+[Epoch 10, Batch 110] loss: 0.006
+Epoch 10 validation:
+Validation Accuracy for Label1 (Density): 75.91%
+Validation F1 for Label1 (Density): 0.711
+Confusion Matrix for Label1 (Density):
+[[141  54   0   1]
+ [ 65 639 136   0]
+ [  0 121 587  34]
+ [  0   0  40  54]]
+Validation Accuracy for Label2 (BIRADS): 63.73%
+Validation F1 for Label2 (BIRADS): 0.472
+Confusion Matrix for Label2 (BIRADS):
+[[ 128  286   23]
+ [ 178 1014   45]
+ [  41  106   51]]
+
+Fold 4/5: 7480 training and 1854 validation samples
+Allocated: 4.67 GB | Reserved: 34.74 GB | Peak: 32.70 GB
+[Epoch 1, Batch 10] loss: 0.840
+[Epoch 1, Batch 20] loss: 0.474
+[Epoch 1, Batch 30] loss: 0.399
+[Epoch 1, Batch 40] loss: 0.374
+[Epoch 1, Batch 50] loss: 0.347
+[Epoch 1, Batch 60] loss: 0.358
+[Epoch 1, Batch 70] loss: 0.338
+[Epoch 1, Batch 80] loss: 0.340
+[Epoch 1, Batch 90] loss: 0.319
+[Epoch 1, Batch 100] loss: 0.343
+[Epoch 1, Batch 110] loss: 0.387
+Epoch 1 validation:
+Validation Accuracy for Label1 (Density): 77.29%
+Validation F1 for Label1 (Density): 0.681
+Confusion Matrix for Label1 (Density):
+[[ 66 102   2   0]
+ [ 18 728  85   0]
+ [  0 149 590  16]
+ [  0   0  49  49]]
+Validation Accuracy for Label2 (BIRADS): 60.63%
+Validation F1 for Label2 (BIRADS): 0.426
+Confusion Matrix for Label2 (BIRADS):
+[[122 309  29]
+ [185 967  77]
+ [ 22 108  35]]
+Allocated: 18.75 GB | Reserved: 34.74 GB | Peak: 32.70 GB
+[Epoch 2, Batch 10] loss: 0.282
+[Epoch 2, Batch 20] loss: 0.254
+[Epoch 2, Batch 30] loss: 0.275
+[Epoch 2, Batch 40] loss: 0.273
+[Epoch 2, Batch 50] loss: 0.257
+[Epoch 2, Batch 60] loss: 0.285
+[Epoch 2, Batch 70] loss: 0.311
+[Epoch 2, Batch 80] loss: 0.314
+[Epoch 2, Batch 90] loss: 0.283
+[Epoch 2, Batch 100] loss: 0.276
+[Epoch 2, Batch 110] loss: 0.298
+Epoch 2 validation:
+Validation Accuracy for Label1 (Density): 76.11%
+Validation F1 for Label1 (Density): 0.690
+Confusion Matrix for Label1 (Density):
+[[ 84  83   3   0]
+ [ 27 594 210   0]
+ [  0  57 686  12]
+ [  0   0  51  47]]
+Validation Accuracy for Label2 (BIRADS): 63.43%
+Validation F1 for Label2 (BIRADS): 0.503
+Confusion Matrix for Label2 (BIRADS):
+[[214 222  24]
+ [243 914  72]
+ [ 25  92  48]]
+Allocated: 18.75 GB | Reserved: 34.74 GB | Peak: 32.70 GB
+[Epoch 3, Batch 10] loss: 0.223
+[Epoch 3, Batch 20] loss: 0.225
+[Epoch 3, Batch 30] loss: 0.241
+[Epoch 3, Batch 40] loss: 0.238
+[Epoch 3, Batch 50] loss: 0.228
+[Epoch 3, Batch 60] loss: 0.243
+[Epoch 3, Batch 70] loss: 0.230
+[Epoch 3, Batch 80] loss: 0.242
+[Epoch 3, Batch 90] loss: 0.248
+[Epoch 3, Batch 100] loss: 0.200
+[Epoch 3, Batch 110] loss: 0.236
+Epoch 3 validation:
+Validation Accuracy for Label1 (Density): 76.70%
+Validation F1 for Label1 (Density): 0.647
+Confusion Matrix for Label1 (Density):
+[[ 69  99   2   0]
+ [ 23 732  76   0]
+ [  0 159 589   7]
+ [  0   1  65  32]]
+Validation Accuracy for Label2 (BIRADS): 57.44%
+Validation F1 for Label2 (BIRADS): 0.450
+Confusion Matrix for Label2 (BIRADS):
+[[270 181   9]
+ [438 770  21]
+ [ 56  84  25]]
+Allocated: 18.75 GB | Reserved: 34.74 GB | Peak: 32.70 GB
+[Epoch 4, Batch 10] loss: 0.185
+[Epoch 4, Batch 20] loss: 0.151
+[Epoch 4, Batch 30] loss: 0.134
+[Epoch 4, Batch 40] loss: 0.155
+[Epoch 4, Batch 50] loss: 0.152
+[Epoch 4, Batch 60] loss: 0.156
+[Epoch 4, Batch 70] loss: 0.189
+[Epoch 4, Batch 80] loss: 0.206
+[Epoch 4, Batch 90] loss: 0.164
+[Epoch 4, Batch 100] loss: 0.184
+[Epoch 4, Batch 110] loss: 0.175
+Epoch 4 validation:
+Validation Accuracy for Label1 (Density): 76.21%
+Validation F1 for Label1 (Density): 0.695
+Confusion Matrix for Label1 (Density):
+[[119  49   2   0]
+ [ 85 612 134   0]
+ [  0  98 634  23]
+ [  0   0  50  48]]
+Validation Accuracy for Label2 (BIRADS): 61.92%
+Validation F1 for Label2 (BIRADS): 0.467
+Confusion Matrix for Label2 (BIRADS):
+[[189 242  29]
+ [241 922  66]
+ [ 34  94  37]]
+Allocated: 18.75 GB | Reserved: 34.74 GB | Peak: 32.70 GB
+[Epoch 5, Batch 10] loss: 0.105
+[Epoch 5, Batch 20] loss: 0.101
+[Epoch 5, Batch 30] loss: 0.090
+[Epoch 5, Batch 40] loss: 0.086
+[Epoch 5, Batch 50] loss: 0.095
+[Epoch 5, Batch 60] loss: 0.107
+[Epoch 5, Batch 70] loss: 0.122
+[Epoch 5, Batch 80] loss: 0.096
+[Epoch 5, Batch 90] loss: 0.094
+[Epoch 5, Batch 100] loss: 0.100
+[Epoch 5, Batch 110] loss: 0.096
+Epoch 5 validation:
+Validation Accuracy for Label1 (Density): 74.16%
+Validation F1 for Label1 (Density): 0.678
+Confusion Matrix for Label1 (Density):
+[[101  66   3   0]
+ [ 78 610 143   0]
+ [  0  89 592  74]
+ [  0   0  26  72]]
+Validation Accuracy for Label2 (BIRADS): 58.31%
+Validation F1 for Label2 (BIRADS): 0.466
+Confusion Matrix for Label2 (BIRADS):
+[[208 194  58]
+ [261 817 151]
+ [ 34  75  56]]
+Allocated: 18.75 GB | Reserved: 34.74 GB | Peak: 32.70 GB
+[Epoch 6, Batch 10] loss: 0.058
+[Epoch 6, Batch 20] loss: 0.046
+[Epoch 6, Batch 30] loss: 0.046
+[Epoch 6, Batch 40] loss: 0.039
+[Epoch 6, Batch 50] loss: 0.035
+[Epoch 6, Batch 60] loss: 0.031
+[Epoch 6, Batch 70] loss: 0.033
+[Epoch 6, Batch 80] loss: 0.031
+[Epoch 6, Batch 90] loss: 0.029
+[Epoch 6, Batch 100] loss: 0.029
+[Epoch 6, Batch 110] loss: 0.027
+Epoch 6 validation:
+Validation Accuracy for Label1 (Density): 76.43%
+Validation F1 for Label1 (Density): 0.704
+Confusion Matrix for Label1 (Density):
+[[ 94  73   3   0]
+ [ 53 664 114   0]
+ [  0 120 592  43]
+ [  0   1  30  67]]
+Validation Accuracy for Label2 (BIRADS): 61.87%
+Validation F1 for Label2 (BIRADS): 0.464
+Confusion Matrix for Label2 (BIRADS):
+[[200 233  27]
+ [261 914  54]
+ [ 44  88  33]]
+Allocated: 18.75 GB | Reserved: 34.74 GB | Peak: 32.70 GB
+[Epoch 7, Batch 10] loss: 0.020
+[Epoch 7, Batch 20] loss: 0.017
+[Epoch 7, Batch 30] loss: 0.018
+[Epoch 7, Batch 40] loss: 0.016
+[Epoch 7, Batch 50] loss: 0.017
+[Epoch 7, Batch 60] loss: 0.016
+[Epoch 7, Batch 70] loss: 0.017
+[Epoch 7, Batch 80] loss: 0.016
+[Epoch 7, Batch 90] loss: 0.014
+[Epoch 7, Batch 100] loss: 0.015
+[Epoch 7, Batch 110] loss: 0.016
+Epoch 7 validation:
+Validation Accuracy for Label1 (Density): 76.21%
+Validation F1 for Label1 (Density): 0.698
+Confusion Matrix for Label1 (Density):
+[[ 99  68   3   0]
+ [ 63 655 113   0]
+ [  0 118 598  39]
+ [  0   1  36  61]]
+Validation Accuracy for Label2 (BIRADS): 62.24%
+Validation F1 for Label2 (BIRADS): 0.465
+Confusion Matrix for Label2 (BIRADS):
+[[198 241  21]
+ [261 925  43]
+ [ 39  95  31]]
+Allocated: 18.75 GB | Reserved: 34.74 GB | Peak: 32.70 GB
+[Epoch 8, Batch 10] loss: 0.012
+[Epoch 8, Batch 20] loss: 0.009
+[Epoch 8, Batch 30] loss: 0.010
+[Epoch 8, Batch 40] loss: 0.011
+[Epoch 8, Batch 50] loss: 0.010
+[Epoch 8, Batch 60] loss: 0.009
+[Epoch 8, Batch 70] loss: 0.009
+[Epoch 8, Batch 80] loss: 0.008
+[Epoch 8, Batch 90] loss: 0.008
+[Epoch 8, Batch 100] loss: 0.009
+[Epoch 8, Batch 110] loss: 0.010
+Epoch 8 validation:
+Validation Accuracy for Label1 (Density): 76.05%
+Validation F1 for Label1 (Density): 0.698
+Confusion Matrix for Label1 (Density):
+[[ 96  71   3   0]
+ [ 60 649 122   0]
+ [  0 113 601  41]
+ [  0   1  33  64]]
+Validation Accuracy for Label2 (BIRADS): 63.32%
+Validation F1 for Label2 (BIRADS): 0.462
+Confusion Matrix for Label2 (BIRADS):
+[[175 262  23]
+ [213 968  48]
+ [ 34 100  31]]
+Allocated: 18.75 GB | Reserved: 34.74 GB | Peak: 32.70 GB
+[Epoch 9, Batch 10] loss: 0.006
+[Epoch 9, Batch 20] loss: 0.006
+[Epoch 9, Batch 30] loss: 0.006
+[Epoch 9, Batch 40] loss: 0.006
+[Epoch 9, Batch 50] loss: 0.005
+[Epoch 9, Batch 60] loss: 0.005
+[Epoch 9, Batch 70] loss: 0.005
+[Epoch 9, Batch 80] loss: 0.005
+[Epoch 9, Batch 90] loss: 0.005
+[Epoch 9, Batch 100] loss: 0.005
+[Epoch 9, Batch 110] loss: 0.006
+Epoch 9 validation:
+Validation Accuracy for Label1 (Density): 75.84%
+Validation F1 for Label1 (Density): 0.694
+Confusion Matrix for Label1 (Density):
+[[ 95  72   3   0]
+ [ 61 653 117   0]
+ [  0 118 595  42]
+ [  0   1  34  63]]
+Validation Accuracy for Label2 (BIRADS): 62.62%
+Validation F1 for Label2 (BIRADS): 0.465
+Confusion Matrix for Label2 (BIRADS):
+[[190 245  25]
+ [234 938  57]
+ [ 41  91  33]]
+Allocated: 18.75 GB | Reserved: 34.74 GB | Peak: 32.70 GB
+[Epoch 10, Batch 10] loss: 0.003
+[Epoch 10, Batch 20] loss: 0.004
+[Epoch 10, Batch 30] loss: 0.003
+[Epoch 10, Batch 40] loss: 0.003
+[Epoch 10, Batch 50] loss: 0.003
+[Epoch 10, Batch 60] loss: 0.003
+[Epoch 10, Batch 70] loss: 0.003
+[Epoch 10, Batch 80] loss: 0.003
+[Epoch 10, Batch 90] loss: 0.003
+[Epoch 10, Batch 100] loss: 0.003
+[Epoch 10, Batch 110] loss: 0.003
+Epoch 10 validation:
+Validation Accuracy for Label1 (Density): 75.78%
+Validation F1 for Label1 (Density): 0.692
+Confusion Matrix for Label1 (Density):
+[[ 93  74   3   0]
+ [ 60 652 119   0]
+ [  0 118 598  39]
+ [  0   1  35  62]]
+Validation Accuracy for Label2 (BIRADS): 64.08%
+Validation F1 for Label2 (BIRADS): 0.464
+Confusion Matrix for Label2 (BIRADS):
+[[166 270  24]
+ [186 990  53]
+ [ 33 100  32]]
+
+Fold 5/5: 7477 training and 1857 validation samples
+Allocated: 4.67 GB | Reserved: 34.74 GB | Peak: 32.70 GB
+[Epoch 1, Batch 10] loss: 0.821
+[Epoch 1, Batch 20] loss: 0.476
+[Epoch 1, Batch 30] loss: 0.418
+[Epoch 1, Batch 40] loss: 0.392
+[Epoch 1, Batch 50] loss: 0.354
+[Epoch 1, Batch 60] loss: 0.363
+[Epoch 1, Batch 70] loss: 0.351
+[Epoch 1, Batch 80] loss: 0.359
+[Epoch 1, Batch 90] loss: 0.345
+[Epoch 1, Batch 100] loss: 0.339
+[Epoch 1, Batch 110] loss: 0.346
+Epoch 1 validation:
+Validation Accuracy for Label1 (Density): 76.47%
+Validation F1 for Label1 (Density): 0.693
+Confusion Matrix for Label1 (Density):
+[[117  46   1   0]
+ [ 91 530 171   0]
+ [  0  70 734   3]
+ [  0   0  55  39]]
+Validation Accuracy for Label2 (BIRADS): 62.79%
+Validation F1 for Label2 (BIRADS): 0.390
+Confusion Matrix for Label2 (BIRADS):
+[[ 101  326    9]
+ [ 170 1050   22]
+ [  31  133   15]]
+Allocated: 18.69 GB | Reserved: 34.74 GB | Peak: 32.70 GB
+[Epoch 2, Batch 10] loss: 0.301
+[Epoch 2, Batch 20] loss: 0.280
+[Epoch 2, Batch 30] loss: 0.286
+[Epoch 2, Batch 40] loss: 0.279
+[Epoch 2, Batch 50] loss: 0.286
+[Epoch 2, Batch 60] loss: 0.293
+[Epoch 2, Batch 70] loss: 0.300
+[Epoch 2, Batch 80] loss: 0.300
+[Epoch 2, Batch 90] loss: 0.295
+[Epoch 2, Batch 100] loss: 0.308
+[Epoch 2, Batch 110] loss: 0.305
+Epoch 2 validation:
+Validation Accuracy for Label1 (Density): 75.50%
+Validation F1 for Label1 (Density): 0.702
+Confusion Matrix for Label1 (Density):
+[[117  46   1   0]
+ [100 521 171   0]
+ [  0  67 701  39]
+ [  0   0  31  63]]
+Validation Accuracy for Label2 (BIRADS): 55.95%
+Validation F1 for Label2 (BIRADS): 0.447
+Confusion Matrix for Label2 (BIRADS):
+[[249 161  26]
+ [430 753  59]
+ [ 73  69  37]]
+Allocated: 18.69 GB | Reserved: 34.74 GB | Peak: 32.70 GB
+[Epoch 3, Batch 10] loss: 0.237
+[Epoch 3, Batch 20] loss: 0.232
+[Epoch 3, Batch 30] loss: 0.229
+[Epoch 3, Batch 40] loss: 0.221
+[Epoch 3, Batch 50] loss: 0.236
+[Epoch 3, Batch 60] loss: 0.257
+[Epoch 3, Batch 70] loss: 0.281
+[Epoch 3, Batch 80] loss: 0.265
+[Epoch 3, Batch 90] loss: 0.248
+[Epoch 3, Batch 100] loss: 0.210
+[Epoch 3, Batch 110] loss: 0.262
+Epoch 3 validation:
+Validation Accuracy for Label1 (Density): 75.07%
+Validation F1 for Label1 (Density): 0.708
+Confusion Matrix for Label1 (Density):
+[[126  37   1   0]
+ [115 558 119   0]
+ [  0 130 649  28]
+ [  0   0  33  61]]
+Validation Accuracy for Label2 (BIRADS): 65.81%
+Validation F1 for Label2 (BIRADS): 0.460
+Confusion Matrix for Label2 (BIRADS):
+[[ 121  296   19]
+ [ 147 1066   29]
+ [  30  114   35]]
+Allocated: 18.69 GB | Reserved: 34.74 GB | Peak: 32.70 GB
+[Epoch 4, Batch 10] loss: 0.162
+[Epoch 4, Batch 20] loss: 0.143
+[Epoch 4, Batch 30] loss: 0.165
+[Epoch 4, Batch 40] loss: 0.175
+[Epoch 4, Batch 50] loss: 0.183
+[Epoch 4, Batch 60] loss: 0.160
+[Epoch 4, Batch 70] loss: 0.179
+[Epoch 4, Batch 80] loss: 0.178
+[Epoch 4, Batch 90] loss: 0.196
+[Epoch 4, Batch 100] loss: 0.207
+[Epoch 4, Batch 110] loss: 0.179
+Epoch 4 validation:
+Validation Accuracy for Label1 (Density): 76.63%
+Validation F1 for Label1 (Density): 0.690
+Confusion Matrix for Label1 (Density):
+[[108  55   1   0]
+ [ 77 579 136   0]
+ [  0  99 694  14]
+ [  0   0  52  42]]
+Validation Accuracy for Label2 (BIRADS): 62.20%
+Validation F1 for Label2 (BIRADS): 0.452
+Confusion Matrix for Label2 (BIRADS):
+[[191 230  15]
+ [275 938  29]
+ [ 54  99  26]]
+Allocated: 18.69 GB | Reserved: 34.74 GB | Peak: 32.70 GB
+[Epoch 5, Batch 10] loss: 0.130
+[Epoch 5, Batch 20] loss: 0.103
+[Epoch 5, Batch 30] loss: 0.132
+[Epoch 5, Batch 40] loss: 0.097
+[Epoch 5, Batch 50] loss: 0.106
+[Epoch 5, Batch 60] loss: 0.108
+[Epoch 5, Batch 70] loss: 0.108
+[Epoch 5, Batch 80] loss: 0.098
+[Epoch 5, Batch 90] loss: 0.092
+[Epoch 5, Batch 100] loss: 0.104
+[Epoch 5, Batch 110] loss: 0.101
+Epoch 5 validation:
+Validation Accuracy for Label1 (Density): 76.47%
+Validation F1 for Label1 (Density): 0.678
+Confusion Matrix for Label1 (Density):
+[[ 88  75   1   0]
+ [ 39 581 172   0]
+ [  0  85 714   8]
+ [  0   0  57  37]]
+Validation Accuracy for Label2 (BIRADS): 58.54%
+Validation F1 for Label2 (BIRADS): 0.410
+Confusion Matrix for Label2 (BIRADS):
+[[204 225   7]
+ [363 869  10]
+ [ 59 106  14]]
+Allocated: 18.69 GB | Reserved: 34.74 GB | Peak: 32.70 GB
+[Epoch 6, Batch 10] loss: 0.078
+[Epoch 6, Batch 20] loss: 0.049
+[Epoch 6, Batch 30] loss: 0.051
+[Epoch 6, Batch 40] loss: 0.045
+[Epoch 6, Batch 50] loss: 0.045
+[Epoch 6, Batch 60] loss: 0.033
+[Epoch 6, Batch 70] loss: 0.034
+[Epoch 6, Batch 80] loss: 0.034
+[Epoch 6, Batch 90] loss: 0.034
+[Epoch 6, Batch 100] loss: 0.034
+[Epoch 6, Batch 110] loss: 0.036
+Epoch 6 validation:
+Validation Accuracy for Label1 (Density): 75.55%
+Validation F1 for Label1 (Density): 0.702
+Confusion Matrix for Label1 (Density):
+[[109  54   1   0]
+ [ 74 593 125   0]
+ [  0 132 644  31]
+ [  0   1  36  57]]
+Validation Accuracy for Label2 (BIRADS): 64.35%
+Validation F1 for Label2 (BIRADS): 0.475
+Confusion Matrix for Label2 (BIRADS):
+[[ 154  259   23]
+ [ 211 1002   29]
+ [  36  104   39]]
+Allocated: 18.69 GB | Reserved: 34.74 GB | Peak: 32.70 GB
+[Epoch 7, Batch 10] loss: 0.024
+[Epoch 7, Batch 20] loss: 0.027
+[Epoch 7, Batch 30] loss: 0.021
+[Epoch 7, Batch 40] loss: 0.021
+[Epoch 7, Batch 50] loss: 0.025
+[Epoch 7, Batch 60] loss: 0.021
+[Epoch 7, Batch 70] loss: 0.022
+[Epoch 7, Batch 80] loss: 0.022
+[Epoch 7, Batch 90] loss: 0.020
+[Epoch 7, Batch 100] loss: 0.019
+[Epoch 7, Batch 110] loss: 0.019
+Epoch 7 validation:
+Validation Accuracy for Label1 (Density): 75.93%
+Validation F1 for Label1 (Density): 0.705
+Confusion Matrix for Label1 (Density):
+[[111  52   1   0]
+ [ 76 598 118   0]
+ [  0 132 644  31]
+ [  0   1  36  57]]
+Validation Accuracy for Label2 (BIRADS): 64.57%
+Validation F1 for Label2 (BIRADS): 0.468
+Confusion Matrix for Label2 (BIRADS):
+[[ 148  268   20]
+ [ 202 1016   24]
+ [  37  107   35]]
+Allocated: 18.69 GB | Reserved: 34.74 GB | Peak: 32.70 GB
+[Epoch 8, Batch 10] loss: 0.015
+[Epoch 8, Batch 20] loss: 0.016
+[Epoch 8, Batch 30] loss: 0.015
+[Epoch 8, Batch 40] loss: 0.013
+[Epoch 8, Batch 50] loss: 0.014
+[Epoch 8, Batch 60] loss: 0.013
+[Epoch 8, Batch 70] loss: 0.012
+[Epoch 8, Batch 80] loss: 0.012
+[Epoch 8, Batch 90] loss: 0.013
+[Epoch 8, Batch 100] loss: 0.011
+[Epoch 8, Batch 110] loss: 0.012
+Epoch 8 validation:
+Validation Accuracy for Label1 (Density): 75.71%
+Validation F1 for Label1 (Density): 0.700
+Confusion Matrix for Label1 (Density):
+[[112  51   1   0]
+ [ 80 571 141   0]
+ [  0 107 667  33]
+ [  0   0  38  56]]
+Validation Accuracy for Label2 (BIRADS): 64.19%
+Validation F1 for Label2 (BIRADS): 0.467
+Confusion Matrix for Label2 (BIRADS):
+[[ 149  265   22]
+ [ 211 1007   24]
+ [  39  104   36]]
+Allocated: 18.69 GB | Reserved: 34.74 GB | Peak: 32.70 GB
