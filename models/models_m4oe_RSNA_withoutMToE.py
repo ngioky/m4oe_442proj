@@ -697,12 +697,13 @@ class SoftMoEVisionTransformer_RSNA_withoutMToE(nn.Module):
         view_tokens = (x1_s.mean(dim=1, keepdim=True), x2_s.mean(dim=1, keepdim=True))
         x_task1 = run(self.blocks5, torch.cat(view_tokens, dim=1))
         x_task2 = x_task1
+        tc_loss = None
         
         # Normalize the task-specific features.
         x_task1 = self.norm1(x_task1)
         x_task2 = self.norm2(x_task2)
 
-        return x_task1, x_task2
+        return x_task1, x_task2, tc_loss
 
     def forward_head_1(self, x: torch.Tensor, pre_logits: bool = False) -> torch.Tensor:
         """
@@ -841,9 +842,9 @@ class SoftMoEVisionTransformer_RSNA_withoutMToE(nn.Module):
             tuple: A tuple containing outputs from classifier heads for task 1 and task 2.
         """
         # Extract features for each task.
-        x_task1, x_task2 = self.forward_features(x)
+        x_task1, x_task2, tc_loss = self.forward_features(x)
         # Obtain classifier outputs for each task.
         x_task1 = self.forward_head_1(x_task1)
         x_task2 = self.forward_head_2(x_task2)
         #x_task3 = self.forward_head_7(x_task3)
-        return x_task1, x_task2
+        return x_task1, x_task2, tc_loss

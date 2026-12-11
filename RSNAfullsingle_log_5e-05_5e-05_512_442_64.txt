@@ -1,0 +1,6 @@
+RSNA cache ready: 18668 images in RSNA/v1/04c0fb9f50f9b175
+
+==================== SoftMoEVisionTransformer_RSNA_singletasknomsoe (Density): five-fold validation ====================
+
+Fold 1/5: 7457 training and 1877 validation samples
+Allocated: 2.36 GB | Reserved: 2.64 GB | Peak: 2.36 GB
