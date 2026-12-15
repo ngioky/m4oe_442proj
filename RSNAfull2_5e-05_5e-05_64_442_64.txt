@@ -1,0 +1,1322 @@
+RSNA cache ready: 18668 images in RSNA/v1/04c0fb9f50f9b175
+
+==================== SoftMoEVisionTransformer_RSNA: five-fold validation ====================
+
+Fold 1/5: 7457 training and 1877 validation samples
+Allocated: 4.65 GB | Reserved: 5.18 GB | Peak: 4.65 GB
+[Epoch 1, Batch 10] loss: 0.857
+[Epoch 1, Batch 20] loss: 0.457
+[Epoch 1, Batch 30] loss: 0.401
+[Epoch 1, Batch 40] loss: 0.374
+[Epoch 1, Batch 50] loss: 0.370
+[Epoch 1, Batch 60] loss: 0.339
+[Epoch 1, Batch 70] loss: 0.313
+[Epoch 1, Batch 80] loss: 0.268
+[Epoch 1, Batch 90] loss: 0.057
+[Epoch 1, Batch 100] loss: -0.455
+[Epoch 1, Batch 110] loss: -0.904
+Epoch 1 validation:
+Validation Accuracy for Density: 73.79%
+Validation F1 for Density: 0.704
+Confusion Matrix for Density:
+[[171  44   0   0]
+ [ 82 618  73   1]
+ [  0 160 505 116]
+ [  0   1  15  91]]
+Validation Accuracy for BI-RADS: 67.55%
+Validation F1 for BI-RADS: 0.391
+Confusion Matrix for BI-RADS:
+[[  57  383   10]
+ [  68 1194   19]
+ [  11  118   17]]
+Allocated: 18.80 GB | Reserved: 34.72 GB | Peak: 32.68 GB
+[Epoch 2, Batch 10] loss: -1.563
+[Epoch 2, Batch 20] loss: -1.927
+[Epoch 2, Batch 30] loss: -2.323
+[Epoch 2, Batch 40] loss: -2.729
+[Epoch 2, Batch 50] loss: -3.127
+[Epoch 2, Batch 60] loss: -3.538
+[Epoch 2, Batch 70] loss: -3.923
+[Epoch 2, Batch 80] loss: -4.322
+[Epoch 2, Batch 90] loss: -4.710
+[Epoch 2, Batch 100] loss: -5.123
+[Epoch 2, Batch 110] loss: -5.529
+Epoch 2 validation:
+Validation Accuracy for Density: 72.46%
+Validation F1 for Density: 0.518
+Confusion Matrix for Density:
+[[ 82 133   0   0]
+ [ 14 553 207   0]
+ [  0  57 724   0]
+ [  0   0 106   1]]
+Validation Accuracy for BI-RADS: 38.04%
+Validation F1 for BI-RADS: 0.262
+Confusion Matrix for BI-RADS:
+[[412  38   0]
+ [979 302   0]
+ [107  39   0]]
+Allocated: 18.80 GB | Reserved: 34.72 GB | Peak: 32.68 GB
+[Epoch 3, Batch 10] loss: -6.144
+[Epoch 3, Batch 20] loss: -6.583
+[Epoch 3, Batch 30] loss: -6.961
+[Epoch 3, Batch 40] loss: -7.292
+[Epoch 3, Batch 50] loss: -7.635
+[Epoch 3, Batch 60] loss: -8.026
+[Epoch 3, Batch 70] loss: -8.365
+[Epoch 3, Batch 80] loss: -8.696
+[Epoch 3, Batch 90] loss: -9.026
+[Epoch 3, Batch 100] loss: -9.351
+[Epoch 3, Batch 110] loss: -9.674
+Epoch 3 validation:
+Validation Accuracy for Density: 70.27%
+Validation F1 for Density: 0.683
+Confusion Matrix for Density:
+[[191  24   0   0]
+ [186 539  49   0]
+ [  0 216 514  51]
+ [  0   0  32  75]]
+Validation Accuracy for BI-RADS: 68.89%
+Validation F1 for BI-RADS: 0.416
+Confusion Matrix for BI-RADS:
+[[  70  374    6]
+ [  72 1205    4]
+ [  11  117   18]]
+Allocated: 18.80 GB | Reserved: 34.72 GB | Peak: 32.68 GB
+[Epoch 4, Batch 10] loss: -10.197
+[Epoch 4, Batch 20] loss: -10.492
+[Epoch 4, Batch 30] loss: -10.823
+[Epoch 4, Batch 40] loss: -11.084
+[Epoch 4, Batch 50] loss: -11.383
+[Epoch 4, Batch 60] loss: -11.639
+[Epoch 4, Batch 70] loss: -11.885
+[Epoch 4, Batch 80] loss: -12.131
+[Epoch 4, Batch 90] loss: -12.410
+[Epoch 4, Batch 100] loss: -12.647
+[Epoch 4, Batch 110] loss: -12.883
+Epoch 4 validation:
+Validation Accuracy for Density: 72.67%
+Validation F1 for Density: 0.685
+Confusion Matrix for Density:
+[[139  76   0   0]
+ [ 62 543 169   0]
+ [  0  92 604  85]
+ [  0   0  29  78]]
+Validation Accuracy for BI-RADS: 57.54%
+Validation F1 for BI-RADS: 0.434
+Confusion Matrix for BI-RADS:
+[[284 159   7]
+ [492 780   9]
+ [ 63  67  16]]
+Allocated: 18.80 GB | Reserved: 34.72 GB | Peak: 32.68 GB
+[Epoch 5, Batch 10] loss: -13.341
+[Epoch 5, Batch 20] loss: -13.563
+[Epoch 5, Batch 30] loss: -13.813
+[Epoch 5, Batch 40] loss: -14.001
+[Epoch 5, Batch 50] loss: -14.215
+[Epoch 5, Batch 60] loss: -14.456
+[Epoch 5, Batch 70] loss: -14.620
+[Epoch 5, Batch 80] loss: -14.810
+[Epoch 5, Batch 90] loss: -15.034
+[Epoch 5, Batch 100] loss: -15.199
+[Epoch 5, Batch 110] loss: -15.283
+Epoch 5 validation:
+Validation Accuracy for Density: 72.03%
+Validation F1 for Density: 0.693
+Confusion Matrix for Density:
+[[162  51   2   0]
+ [ 74 480 219   1]
+ [  0  71 630  80]
+ [  0   0  27  80]]
+Validation Accuracy for BI-RADS: 66.38%
+Validation F1 for BI-RADS: 0.447
+Confusion Matrix for BI-RADS:
+[[ 112  318   20]
+ [ 123 1105   53]
+ [  17  100   29]]
+Allocated: 18.80 GB | Reserved: 34.72 GB | Peak: 32.68 GB
+[Epoch 6, Batch 10] loss: -15.641
+[Epoch 6, Batch 20] loss: -15.679
+[Epoch 6, Batch 30] loss: -15.708
+[Epoch 6, Batch 40] loss: -15.730
+[Epoch 6, Batch 50] loss: -15.762
+[Epoch 6, Batch 60] loss: -15.784
+[Epoch 6, Batch 70] loss: -15.795
+[Epoch 6, Batch 80] loss: -15.831
+[Epoch 6, Batch 90] loss: -15.853
+[Epoch 6, Batch 100] loss: -15.868
+[Epoch 6, Batch 110] loss: -15.891
+Epoch 6 validation:
+Validation Accuracy for Density: 75.44%
+Validation F1 for Density: 0.712
+Confusion Matrix for Density:
+[[142  73   0   0]
+ [ 59 605 110   0]
+ [  0 140 605  36]
+ [  0   0  43  64]]
+Validation Accuracy for BI-RADS: 61.37%
+Validation F1 for BI-RADS: 0.463
+Confusion Matrix for BI-RADS:
+[[212 213  25]
+ [335 911  35]
+ [ 37  80  29]]
+Allocated: 18.80 GB | Reserved: 34.72 GB | Peak: 32.68 GB
+[Epoch 7, Batch 10] loss: -15.926
+[Epoch 7, Batch 20] loss: -15.948
+[Epoch 7, Batch 30] loss: -15.968
+[Epoch 7, Batch 40] loss: -15.986
+[Epoch 7, Batch 50] loss: -16.004
+[Epoch 7, Batch 60] loss: -16.028
+[Epoch 7, Batch 70] loss: -16.039
+[Epoch 7, Batch 80] loss: -16.062
+[Epoch 7, Batch 90] loss: -16.070
+[Epoch 7, Batch 100] loss: -16.091
+[Epoch 7, Batch 110] loss: -16.107
+Epoch 7 validation:
+Validation Accuracy for Density: 75.60%
+Validation F1 for Density: 0.717
+Confusion Matrix for Density:
+[[146  69   0   0]
+ [ 61 600 113   0]
+ [  0 137 607  37]
+ [  0   0  41  66]]
+Validation Accuracy for BI-RADS: 62.33%
+Validation F1 for BI-RADS: 0.460
+Confusion Matrix for BI-RADS:
+[[191 242  17]
+ [307 953  21]
+ [ 34  86  26]]
+Allocated: 18.80 GB | Reserved: 34.72 GB | Peak: 32.68 GB
+[Epoch 8, Batch 10] loss: -16.148
+[Epoch 8, Batch 20] loss: -16.168
+[Epoch 8, Batch 30] loss: -16.183
+[Epoch 8, Batch 40] loss: -16.203
+[Epoch 8, Batch 50] loss: -16.218
+[Epoch 8, Batch 60] loss: -16.232
+[Epoch 8, Batch 70] loss: -16.252
+[Epoch 8, Batch 80] loss: -16.270
+[Epoch 8, Batch 90] loss: -16.285
+[Epoch 8, Batch 100] loss: -16.297
+[Epoch 8, Batch 110] loss: -16.317
+Epoch 8 validation:
+Validation Accuracy for Density: 75.23%
+Validation F1 for Density: 0.709
+Confusion Matrix for Density:
+[[135  80   0   0]
+ [ 54 578 142   0]
+ [  0 115 637  29]
+ [  0   0  45  62]]
+Validation Accuracy for BI-RADS: 60.04%
+Validation F1 for BI-RADS: 0.458
+Confusion Matrix for BI-RADS:
+[[205 216  29]
+ [351 890  40]
+ [ 37  77  32]]
+Allocated: 18.80 GB | Reserved: 34.72 GB | Peak: 32.68 GB
+[Epoch 9, Batch 10] loss: -16.354
+[Epoch 9, Batch 20] loss: -16.368
+[Epoch 9, Batch 30] loss: -16.388
+[Epoch 9, Batch 40] loss: -16.405
+[Epoch 9, Batch 50] loss: -16.418
+[Epoch 9, Batch 60] loss: -16.437
+[Epoch 9, Batch 70] loss: -16.455
+[Epoch 9, Batch 80] loss: -16.472
+[Epoch 9, Batch 90] loss: -16.487
+[Epoch 9, Batch 100] loss: -16.500
+[Epoch 9, Batch 110] loss: -16.519
+Epoch 9 validation:
+Validation Accuracy for Density: 74.75%
+Validation F1 for Density: 0.695
+Confusion Matrix for Density:
+[[125  90   0   0]
+ [ 48 602 124   0]
+ [  0 134 618  29]
+ [  0   0  49  58]]
+Validation Accuracy for BI-RADS: 63.45%
+Validation F1 for BI-RADS: 0.453
+Confusion Matrix for BI-RADS:
+[[ 160  270   20]
+ [ 253 1005   23]
+ [  28   92   26]]
+Allocated: 18.80 GB | Reserved: 34.72 GB | Peak: 32.68 GB
+[Epoch 10, Batch 10] loss: -16.557
+[Epoch 10, Batch 20] loss: -16.570
+[Epoch 10, Batch 30] loss: -16.584
+[Epoch 10, Batch 40] loss: -16.601
+[Epoch 10, Batch 50] loss: -16.620
+[Epoch 10, Batch 60] loss: -16.635
+[Epoch 10, Batch 70] loss: -16.651
+[Epoch 10, Batch 80] loss: -16.663
+[Epoch 10, Batch 90] loss: -16.681
+[Epoch 10, Batch 100] loss: -16.695
+[Epoch 10, Batch 110] loss: -16.719
+Epoch 10 validation:
+Validation Accuracy for Density: 75.07%
+Validation F1 for Density: 0.703
+Confusion Matrix for Density:
+[[134  81   0   0]
+ [ 56 599 119   0]
+ [  0 134 616  31]
+ [  0   0  47  60]]
+Validation Accuracy for BI-RADS: 63.24%
+Validation F1 for BI-RADS: 0.451
+Confusion Matrix for BI-RADS:
+[[ 151  273   26]
+ [ 239 1007   35]
+ [  24   93   29]]
+
+Fold 2/5: 7460 training and 1874 validation samples
+Allocated: 4.67 GB | Reserved: 5.19 GB | Peak: 32.68 GB
+[Epoch 1, Batch 10] loss: 0.887
+[Epoch 1, Batch 20] loss: 0.452
+[Epoch 1, Batch 30] loss: 0.389
+[Epoch 1, Batch 40] loss: 0.392
+[Epoch 1, Batch 50] loss: 0.354
+[Epoch 1, Batch 60] loss: 0.334
+[Epoch 1, Batch 70] loss: 0.356
+[Epoch 1, Batch 80] loss: 0.323
+[Epoch 1, Batch 90] loss: 0.187
+[Epoch 1, Batch 100] loss: -0.257
+[Epoch 1, Batch 110] loss: -0.810
+Epoch 1 validation:
+Validation Accuracy for Density: 75.08%
+Validation F1 for Density: 0.657
+Confusion Matrix for Density:
+[[129  55   1   0]
+ [ 72 531 213   0]
+ [  0  38 716   4]
+ [  0   0  84  31]]
+Validation Accuracy for BI-RADS: 68.62%
+Validation F1 for BI-RADS: 0.273
+Confusion Matrix for BI-RADS:
+[[   1  431    0]
+ [   0 1285    0]
+ [   0  157    0]]
+Allocated: 18.72 GB | Reserved: 34.74 GB | Peak: 32.68 GB
+[Epoch 2, Batch 10] loss: -1.557
+[Epoch 2, Batch 20] loss: -1.925
+[Epoch 2, Batch 30] loss: -2.321
+[Epoch 2, Batch 40] loss: -2.712
+[Epoch 2, Batch 50] loss: -3.149
+[Epoch 2, Batch 60] loss: -3.575
+[Epoch 2, Batch 70] loss: -3.926
+[Epoch 2, Batch 80] loss: -4.393
+[Epoch 2, Batch 90] loss: -4.761
+[Epoch 2, Batch 100] loss: -5.198
+[Epoch 2, Batch 110] loss: -5.633
+Epoch 2 validation:
+Validation Accuracy for Density: 79.24%
+Validation F1 for Density: 0.723
+Confusion Matrix for Density:
+[[100  85   0   0]
+ [ 24 717  75   0]
+ [  0 117 600  41]
+ [  0   0  47  68]]
+Validation Accuracy for BI-RADS: 54.91%
+Validation F1 for BI-RADS: 0.459
+Confusion Matrix for BI-RADS:
+[[265 120  47]
+ [424 709 152]
+ [ 41  61  55]]
+Allocated: 18.72 GB | Reserved: 34.74 GB | Peak: 32.68 GB
+[Epoch 3, Batch 10] loss: -6.303
+[Epoch 3, Batch 20] loss: -6.669
+[Epoch 3, Batch 30] loss: -7.050
+[Epoch 3, Batch 40] loss: -7.414
+[Epoch 3, Batch 50] loss: -7.780
+[Epoch 3, Batch 60] loss: -8.153
+[Epoch 3, Batch 70] loss: -8.465
+[Epoch 3, Batch 80] loss: -8.798
+[Epoch 3, Batch 90] loss: -9.145
+[Epoch 3, Batch 100] loss: -9.439
+[Epoch 3, Batch 110] loss: -9.786
+Epoch 3 validation:
+Validation Accuracy for Density: 78.01%
+Validation F1 for Density: 0.649
+Confusion Matrix for Density:
+[[ 87  98   0   0]
+ [ 20 711  85   0]
+ [  0 118 637   3]
+ [  0   0  88  27]]
+Validation Accuracy for BI-RADS: 60.46%
+Validation F1 for BI-RADS: 0.483
+Confusion Matrix for BI-RADS:
+[[247 154  31]
+ [382 845  58]
+ [ 46  70  41]]
+Allocated: 18.72 GB | Reserved: 34.74 GB | Peak: 32.68 GB
+[Epoch 4, Batch 10] loss: -10.351
+[Epoch 4, Batch 20] loss: -10.645
+[Epoch 4, Batch 30] loss: -10.878
+[Epoch 4, Batch 40] loss: -11.190
+[Epoch 4, Batch 50] loss: -11.493
+[Epoch 4, Batch 60] loss: -11.745
+[Epoch 4, Batch 70] loss: -12.028
+[Epoch 4, Batch 80] loss: -12.269
+[Epoch 4, Batch 90] loss: -12.532
+[Epoch 4, Batch 100] loss: -12.756
+[Epoch 4, Batch 110] loss: -13.012
+Epoch 4 validation:
+Validation Accuracy for Density: 75.77%
+Validation F1 for Density: 0.703
+Confusion Matrix for Density:
+[[148  37   0   0]
+ [129 615  72   0]
+ [  0 121 587  50]
+ [  0   0  45  70]]
+Validation Accuracy for BI-RADS: 40.34%
+Validation F1 for BI-RADS: 0.372
+Confusion Matrix for BI-RADS:
+[[245  58 129]
+ [447 422 416]
+ [ 39  29  89]]
+Allocated: 18.72 GB | Reserved: 34.74 GB | Peak: 32.68 GB
+[Epoch 5, Batch 10] loss: -13.439
+[Epoch 5, Batch 20] loss: -13.672
+[Epoch 5, Batch 30] loss: -13.908
+[Epoch 5, Batch 40] loss: -14.126
+[Epoch 5, Batch 50] loss: -14.322
+[Epoch 5, Batch 60] loss: -14.556
+[Epoch 5, Batch 70] loss: -14.741
+[Epoch 5, Batch 80] loss: -14.945
+[Epoch 5, Batch 90] loss: -15.107
+[Epoch 5, Batch 100] loss: -15.266
+[Epoch 5, Batch 110] loss: -15.483
+Epoch 5 validation:
+Validation Accuracy for Density: 77.27%
+Validation F1 for Density: 0.719
+Confusion Matrix for Density:
+[[119  66   0   0]
+ [ 57 672  87   0]
+ [  0 127 583  48]
+ [  0   0  41  74]]
+Validation Accuracy for BI-RADS: 44.77%
+Validation F1 for BI-RADS: 0.389
+Confusion Matrix for BI-RADS:
+[[322  58  52]
+ [698 474 113]
+ [ 81  33  43]]
+Allocated: 18.72 GB | Reserved: 34.74 GB | Peak: 32.68 GB
+[Epoch 6, Batch 10] loss: -15.778
+[Epoch 6, Batch 20] loss: -15.810
+[Epoch 6, Batch 30] loss: -15.833
+[Epoch 6, Batch 40] loss: -15.856
+[Epoch 6, Batch 50] loss: -15.875
+[Epoch 6, Batch 60] loss: -15.901
+[Epoch 6, Batch 70] loss: -15.918
+[Epoch 6, Batch 80] loss: -15.942
+[Epoch 6, Batch 90] loss: -15.961
+[Epoch 6, Batch 100] loss: -15.979
+[Epoch 6, Batch 110] loss: -15.991
+Epoch 6 validation:
+Validation Accuracy for Density: 76.15%
+Validation F1 for Density: 0.711
+Confusion Matrix for Density:
+[[118  66   1   0]
+ [ 62 624 130   0]
+ [  0  93 606  59]
+ [  0   0  36  79]]
+Validation Accuracy for BI-RADS: 62.91%
+Validation F1 for BI-RADS: 0.483
+Confusion Matrix for BI-RADS:
+[[219 186  27]
+ [320 925  40]
+ [ 45  77  35]]
+Allocated: 18.72 GB | Reserved: 34.74 GB | Peak: 32.68 GB
+[Epoch 7, Batch 10] loss: -16.035
+[Epoch 7, Batch 20] loss: -16.050
+[Epoch 7, Batch 30] loss: -16.067
+[Epoch 7, Batch 40] loss: -16.091
+[Epoch 7, Batch 50] loss: -16.106
+[Epoch 7, Batch 60] loss: -16.119
+[Epoch 7, Batch 70] loss: -16.141
+[Epoch 7, Batch 80] loss: -16.153
+[Epoch 7, Batch 90] loss: -16.176
+[Epoch 7, Batch 100] loss: -16.193
+[Epoch 7, Batch 110] loss: -16.212
+Epoch 7 validation:
+Validation Accuracy for Density: 77.00%
+Validation F1 for Density: 0.712
+Confusion Matrix for Density:
+[[116  69   0   0]
+ [ 57 653 106   0]
+ [  0 116 609  33]
+ [  0   0  50  65]]
+Validation Accuracy for BI-RADS: 62.86%
+Validation F1 for BI-RADS: 0.465
+Confusion Matrix for BI-RADS:
+[[222 188  22]
+ [326 931  28]
+ [ 51  81  25]]
+Allocated: 18.72 GB | Reserved: 34.74 GB | Peak: 32.68 GB
+[Epoch 8, Batch 10] loss: -16.249
+[Epoch 8, Batch 20] loss: -16.260
+[Epoch 8, Batch 30] loss: -16.279
+[Epoch 8, Batch 40] loss: -16.298
+[Epoch 8, Batch 50] loss: -16.313
+[Epoch 8, Batch 60] loss: -16.329
+[Epoch 8, Batch 70] loss: -16.352
+[Epoch 8, Batch 80] loss: -16.364
+[Epoch 8, Batch 90] loss: -16.376
+[Epoch 8, Batch 100] loss: -16.400
+[Epoch 8, Batch 110] loss: -16.414
+Epoch 8 validation:
+Validation Accuracy for Density: 76.04%
+Validation F1 for Density: 0.701
+Confusion Matrix for Density:
+[[112  72   1   0]
+ [ 52 636 128   0]
+ [  0 100 608  50]
+ [  0   0  46  69]]
+Validation Accuracy for BI-RADS: 67.08%
+Validation F1 for BI-RADS: 0.454
+Confusion Matrix for BI-RADS:
+[[ 126  279   27]
+ [ 152 1104   29]
+ [  31   99   27]]
+Allocated: 18.72 GB | Reserved: 34.74 GB | Peak: 32.68 GB
+[Epoch 9, Batch 10] loss: -16.450
+[Epoch 9, Batch 20] loss: -16.467
+[Epoch 9, Batch 30] loss: -16.482
+[Epoch 9, Batch 40] loss: -16.495
+[Epoch 9, Batch 50] loss: -16.516
+[Epoch 9, Batch 60] loss: -16.534
+[Epoch 9, Batch 70] loss: -16.548
+[Epoch 9, Batch 80] loss: -16.559
+[Epoch 9, Batch 90] loss: -16.577
+[Epoch 9, Batch 100] loss: -16.590
+[Epoch 9, Batch 110] loss: -16.610
+Epoch 9 validation:
+Validation Accuracy for Density: 75.77%
+Validation F1 for Density: 0.691
+Confusion Matrix for Density:
+[[104  80   1   0]
+ [ 50 653 113   0]
+ [  0 114 597  47]
+ [  0   0  49  66]]
+Validation Accuracy for BI-RADS: 62.11%
+Validation F1 for BI-RADS: 0.456
+Confusion Matrix for BI-RADS:
+[[202 206  24]
+ [317 936  32]
+ [ 50  81  26]]
+Allocated: 18.72 GB | Reserved: 34.74 GB | Peak: 32.68 GB
+[Epoch 10, Batch 10] loss: -16.645
+[Epoch 10, Batch 20] loss: -16.665
+[Epoch 10, Batch 30] loss: -16.676
+[Epoch 10, Batch 40] loss: -16.692
+[Epoch 10, Batch 50] loss: -16.707
+[Epoch 10, Batch 60] loss: -16.725
+[Epoch 10, Batch 70] loss: -16.740
+[Epoch 10, Batch 80] loss: -16.757
+[Epoch 10, Batch 90] loss: -16.775
+[Epoch 10, Batch 100] loss: -16.792
+[Epoch 10, Batch 110] loss: -16.807
+Epoch 10 validation:
+Validation Accuracy for Density: 75.72%
+Validation F1 for Density: 0.697
+Confusion Matrix for Density:
+[[116  69   0   0]
+ [ 67 656  93   0]
+ [  0 131 579  48]
+ [  0   0  47  68]]
+Validation Accuracy for BI-RADS: 64.14%
+Validation F1 for BI-RADS: 0.464
+Confusion Matrix for BI-RADS:
+[[188 221  23]
+ [270 988  27]
+ [ 48  83  26]]
+
+Fold 3/5: 7462 training and 1872 validation samples
+Allocated: 4.67 GB | Reserved: 5.19 GB | Peak: 32.68 GB
+[Epoch 1, Batch 10] loss: 0.911
+[Epoch 1, Batch 20] loss: 0.509
+[Epoch 1, Batch 30] loss: 0.398
+[Epoch 1, Batch 40] loss: 0.365
+[Epoch 1, Batch 50] loss: 0.378
+[Epoch 1, Batch 60] loss: 0.370
+[Epoch 1, Batch 70] loss: 0.320
+[Epoch 1, Batch 80] loss: 0.320
+[Epoch 1, Batch 90] loss: 0.105
+[Epoch 1, Batch 100] loss: -0.434
+[Epoch 1, Batch 110] loss: -0.898
+Epoch 1 validation:
+Validation Accuracy for Density: 76.76%
+Validation F1 for Density: 0.647
+Confusion Matrix for Density:
+[[127  69   0   0]
+ [ 44 690 106   0]
+ [  0 136 602   4]
+ [  0   1  75  18]]
+Validation Accuracy for BI-RADS: 65.33%
+Validation F1 for BI-RADS: 0.335
+Confusion Matrix for BI-RADS:
+[[  66  371    0]
+ [  80 1157    0]
+ [  17  181    0]]
+Allocated: 18.66 GB | Reserved: 34.74 GB | Peak: 32.68 GB
+[Epoch 2, Batch 10] loss: -1.537
+[Epoch 2, Batch 20] loss: -1.957
+[Epoch 2, Batch 30] loss: -2.336
+[Epoch 2, Batch 40] loss: -2.719
+[Epoch 2, Batch 50] loss: -3.128
+[Epoch 2, Batch 60] loss: -3.503
+[Epoch 2, Batch 70] loss: -3.938
+[Epoch 2, Batch 80] loss: -4.342
+[Epoch 2, Batch 90] loss: -4.760
+[Epoch 2, Batch 100] loss: -5.142
+[Epoch 2, Batch 110] loss: -5.537
+Epoch 2 validation:
+Validation Accuracy for Density: 78.53%
+Validation F1 for Density: 0.743
+Confusion Matrix for Density:
+[[132  64   0   0]
+ [ 52 678 110   0]
+ [  0 108 591  43]
+ [  0   0  25  69]]
+Validation Accuracy for BI-RADS: 58.01%
+Validation F1 for BI-RADS: 0.404
+Confusion Matrix for BI-RADS:
+[[ 63 315  59]
+ [ 89 950 198]
+ [ 14 111  73]]
+Allocated: 18.66 GB | Reserved: 34.74 GB | Peak: 32.68 GB
+[Epoch 3, Batch 10] loss: -6.220
+[Epoch 3, Batch 20] loss: -6.592
+[Epoch 3, Batch 30] loss: -6.966
+[Epoch 3, Batch 40] loss: -7.323
+[Epoch 3, Batch 50] loss: -7.715
+[Epoch 3, Batch 60] loss: -8.034
+[Epoch 3, Batch 70] loss: -8.400
+[Epoch 3, Batch 80] loss: -8.699
+[Epoch 3, Batch 90] loss: -9.049
+[Epoch 3, Batch 100] loss: -9.384
+[Epoch 3, Batch 110] loss: -9.688
+Epoch 3 validation:
+Validation Accuracy for Density: 76.66%
+Validation F1 for Density: 0.649
+Confusion Matrix for Density:
+[[ 79 117   0   0]
+ [ 14 752  74   0]
+ [  0 157 573  12]
+ [  0   0  63  31]]
+Validation Accuracy for BI-RADS: 44.28%
+Validation F1 for BI-RADS: 0.364
+Confusion Matrix for BI-RADS:
+[[381  54   2]
+ [796 428  13]
+ [144  34  20]]
+Allocated: 18.66 GB | Reserved: 34.74 GB | Peak: 32.68 GB
+[Epoch 4, Batch 10] loss: -10.248
+[Epoch 4, Batch 20] loss: -10.567
+[Epoch 4, Batch 30] loss: -10.856
+[Epoch 4, Batch 40] loss: -11.129
+[Epoch 4, Batch 50] loss: -11.384
+[Epoch 4, Batch 60] loss: -11.686
+[Epoch 4, Batch 70] loss: -11.964
+[Epoch 4, Batch 80] loss: -12.200
+[Epoch 4, Batch 90] loss: -12.449
+[Epoch 4, Batch 100] loss: -12.698
+[Epoch 4, Batch 110] loss: -12.958
+Epoch 4 validation:
+Validation Accuracy for Density: 77.46%
+Validation F1 for Density: 0.700
+Confusion Matrix for Density:
+[[120  76   0   0]
+ [ 33 737  70   0]
+ [  0 168 552  22]
+ [  0   1  52  41]]
+Validation Accuracy for BI-RADS: 50.43%
+Validation F1 for BI-RADS: 0.433
+Confusion Matrix for BI-RADS:
+[[139 175 123]
+ [218 677 342]
+ [ 21  49 128]]
+Allocated: 18.66 GB | Reserved: 34.74 GB | Peak: 32.68 GB
+[Epoch 5, Batch 10] loss: -13.396
+[Epoch 5, Batch 20] loss: -13.630
+[Epoch 5, Batch 30] loss: -13.851
+[Epoch 5, Batch 40] loss: -14.061
+[Epoch 5, Batch 50] loss: -14.290
+[Epoch 5, Batch 60] loss: -14.488
+[Epoch 5, Batch 70] loss: -14.681
+[Epoch 5, Batch 80] loss: -14.868
+[Epoch 5, Batch 90] loss: -15.089
+[Epoch 5, Batch 100] loss: -15.229
+[Epoch 5, Batch 110] loss: -15.433
+Epoch 5 validation:
+Validation Accuracy for Density: 77.51%
+Validation F1 for Density: 0.711
+Confusion Matrix for Density:
+[[126  69   1   0]
+ [ 47 682 111   0]
+ [  0 117 593  32]
+ [  0   0  44  50]]
+Validation Accuracy for BI-RADS: 61.97%
+Validation F1 for BI-RADS: 0.479
+Confusion Matrix for BI-RADS:
+[[180 220  37]
+ [235 928  74]
+ [ 48  98  52]]
+Allocated: 18.66 GB | Reserved: 34.74 GB | Peak: 32.68 GB
+[Epoch 6, Batch 10] loss: -15.723
+[Epoch 6, Batch 20] loss: -15.760
+[Epoch 6, Batch 30] loss: -15.775
+[Epoch 6, Batch 40] loss: -15.806
+[Epoch 6, Batch 50] loss: -15.830
+[Epoch 6, Batch 60] loss: -15.849
+[Epoch 6, Batch 70] loss: -15.863
+[Epoch 6, Batch 80] loss: -15.885
+[Epoch 6, Batch 90] loss: -15.909
+[Epoch 6, Batch 100] loss: -15.927
+[Epoch 6, Batch 110] loss: -15.930
+Epoch 6 validation:
+Validation Accuracy for Density: 77.14%
+Validation F1 for Density: 0.708
+Confusion Matrix for Density:
+[[135  60   1   0]
+ [ 54 659 127   0]
+ [  0 106 602  34]
+ [  0   0  46  48]]
+Validation Accuracy for BI-RADS: 58.71%
+Validation F1 for BI-RADS: 0.467
+Confusion Matrix for BI-RADS:
+[[250 166  21]
+ [384 810  43]
+ [ 69  90  39]]
+Allocated: 18.66 GB | Reserved: 34.74 GB | Peak: 32.68 GB
+[Epoch 7, Batch 10] loss: -15.984
+[Epoch 7, Batch 20] loss: -15.995
+[Epoch 7, Batch 30] loss: -16.017
+[Epoch 7, Batch 40] loss: -16.036
+[Epoch 7, Batch 50] loss: -16.053
+[Epoch 7, Batch 60] loss: -16.069
+[Epoch 7, Batch 70] loss: -16.093
+[Epoch 7, Batch 80] loss: -16.112
+[Epoch 7, Batch 90] loss: -16.123
+[Epoch 7, Batch 100] loss: -16.141
+[Epoch 7, Batch 110] loss: -16.155
+Epoch 7 validation:
+Validation Accuracy for Density: 76.39%
+Validation F1 for Density: 0.710
+Confusion Matrix for Density:
+[[136  59   1   0]
+ [ 63 642 135   0]
+ [  1 106 598  37]
+ [  0   0  40  54]]
+Validation Accuracy for BI-RADS: 62.50%
+Validation F1 for BI-RADS: 0.478
+Confusion Matrix for BI-RADS:
+[[182 227  28]
+ [242 942  53]
+ [ 47 105  46]]
+Allocated: 18.66 GB | Reserved: 34.74 GB | Peak: 32.68 GB
+[Epoch 8, Batch 10] loss: -16.197
+[Epoch 8, Batch 20] loss: -16.215
+[Epoch 8, Batch 30] loss: -16.226
+[Epoch 8, Batch 40] loss: -16.251
+[Epoch 8, Batch 50] loss: -16.266
+[Epoch 8, Batch 60] loss: -16.281
+[Epoch 8, Batch 70] loss: -16.293
+[Epoch 8, Batch 80] loss: -16.310
+[Epoch 8, Batch 90] loss: -16.329
+[Epoch 8, Batch 100] loss: -16.351
+[Epoch 8, Batch 110] loss: -16.362
+Epoch 8 validation:
+Validation Accuracy for Density: 76.82%
+Validation F1 for Density: 0.711
+Confusion Matrix for Density:
+[[127  68   1   0]
+ [ 44 655 141   0]
+ [  1 101 603  37]
+ [  0   0  41  53]]
+Validation Accuracy for BI-RADS: 61.86%
+Validation F1 for BI-RADS: 0.465
+Confusion Matrix for BI-RADS:
+[[200 222  15]
+ [287 925  25]
+ [ 58 107  33]]
+Allocated: 18.66 GB | Reserved: 34.74 GB | Peak: 32.68 GB
+[Epoch 9, Batch 10] loss: -16.400
+[Epoch 9, Batch 20] loss: -16.416
+[Epoch 9, Batch 30] loss: -16.431
+[Epoch 9, Batch 40] loss: -16.450
+[Epoch 9, Batch 50] loss: -16.465
+[Epoch 9, Batch 60] loss: -16.479
+[Epoch 9, Batch 70] loss: -16.497
+[Epoch 9, Batch 80] loss: -16.515
+[Epoch 9, Batch 90] loss: -16.532
+[Epoch 9, Batch 100] loss: -16.548
+[Epoch 9, Batch 110] loss: -16.560
+Epoch 9 validation:
+Validation Accuracy for Density: 75.75%
+Validation F1 for Density: 0.704
+Confusion Matrix for Density:
+[[137  58   1   0]
+ [ 65 640 135   0]
+ [  1 116 588  37]
+ [  0   0  41  53]]
+Validation Accuracy for BI-RADS: 63.73%
+Validation F1 for BI-RADS: 0.456
+Confusion Matrix for BI-RADS:
+[[ 146  276   15]
+ [ 199 1013   25]
+ [  42  122   34]]
+Allocated: 18.66 GB | Reserved: 34.74 GB | Peak: 32.68 GB
+[Epoch 10, Batch 10] loss: -16.597
+[Epoch 10, Batch 20] loss: -16.617
+[Epoch 10, Batch 30] loss: -16.629
+[Epoch 10, Batch 40] loss: -16.647
+[Epoch 10, Batch 50] loss: -16.656
+[Epoch 10, Batch 60] loss: -16.674
+[Epoch 10, Batch 70] loss: -16.697
+[Epoch 10, Batch 80] loss: -16.707
+[Epoch 10, Batch 90] loss: -16.726
+[Epoch 10, Batch 100] loss: -16.742
+[Epoch 10, Batch 110] loss: -16.758
+Epoch 10 validation:
+Validation Accuracy for Density: 75.96%
+Validation F1 for Density: 0.707
+Confusion Matrix for Density:
+[[137  58   1   0]
+ [ 62 633 145   0]
+ [  1 104 598  39]
+ [  0   0  40  54]]
+Validation Accuracy for BI-RADS: 62.77%
+Validation F1 for BI-RADS: 0.457
+Confusion Matrix for BI-RADS:
+[[145 266  26]
+ [208 990  39]
+ [ 44 114  40]]
+
+Fold 4/5: 7480 training and 1854 validation samples
+Allocated: 4.67 GB | Reserved: 5.19 GB | Peak: 32.68 GB
+[Epoch 1, Batch 10] loss: 0.840
+[Epoch 1, Batch 20] loss: 0.474
+[Epoch 1, Batch 30] loss: 0.398
+[Epoch 1, Batch 40] loss: 0.371
+[Epoch 1, Batch 50] loss: 0.342
+[Epoch 1, Batch 60] loss: 0.345
+[Epoch 1, Batch 70] loss: 0.293
+[Epoch 1, Batch 80] loss: 0.123
+[Epoch 1, Batch 90] loss: -0.317
+[Epoch 1, Batch 100] loss: -0.709
+[Epoch 1, Batch 110] loss: -1.030
+Epoch 1 validation:
+Validation Accuracy for Density: 72.76%
+Validation F1 for Density: 0.687
+Confusion Matrix for Density:
+[[127  39   4   0]
+ [ 97 526 208   0]
+ [  0  58 619  78]
+ [  0   0  21  77]]
+Validation Accuracy for BI-RADS: 63.21%
+Validation F1 for BI-RADS: 0.341
+Confusion Matrix for BI-RADS:
+[[  81  379    0]
+ [ 138 1089    2]
+ [   9  154    2]]
+Allocated: 18.74 GB | Reserved: 34.74 GB | Peak: 32.68 GB
+[Epoch 2, Batch 10] loss: -1.687
+[Epoch 2, Batch 20] loss: -2.060
+[Epoch 2, Batch 30] loss: -2.426
+[Epoch 2, Batch 40] loss: -2.832
+[Epoch 2, Batch 50] loss: -3.232
+[Epoch 2, Batch 60] loss: -3.618
+[Epoch 2, Batch 70] loss: -3.993
+[Epoch 2, Batch 80] loss: -4.379
+[Epoch 2, Batch 90] loss: -4.786
+[Epoch 2, Batch 100] loss: -5.174
+[Epoch 2, Batch 110] loss: -5.545
+Epoch 2 validation:
+Validation Accuracy for Density: 74.49%
+Validation F1 for Density: 0.697
+Confusion Matrix for Density:
+[[107  61   2   0]
+ [ 54 735  42   0]
+ [  0 237 474  44]
+ [  0   1  32  65]]
+Validation Accuracy for BI-RADS: 65.10%
+Validation F1 for BI-RADS: 0.473
+Confusion Matrix for BI-RADS:
+[[197 255   8]
+ [223 986  20]
+ [ 24 117  24]]
+Allocated: 18.74 GB | Reserved: 34.74 GB | Peak: 32.68 GB
+[Epoch 3, Batch 10] loss: -6.255
+[Epoch 3, Batch 20] loss: -6.617
+[Epoch 3, Batch 30] loss: -6.974
+[Epoch 3, Batch 40] loss: -7.337
+[Epoch 3, Batch 50] loss: -7.713
+[Epoch 3, Batch 60] loss: -8.041
+[Epoch 3, Batch 70] loss: -8.396
+[Epoch 3, Batch 80] loss: -8.721
+[Epoch 3, Batch 90] loss: -9.042
+[Epoch 3, Batch 100] loss: -9.402
+[Epoch 3, Batch 110] loss: -9.685
+Epoch 3 validation:
+Validation Accuracy for Density: 76.97%
+Validation F1 for Density: 0.650
+Confusion Matrix for Density:
+[[ 42 126   2   0]
+ [  8 707 116   0]
+ [  0 108 626  21]
+ [  0   0  46  52]]
+Validation Accuracy for BI-RADS: 62.24%
+Validation F1 for BI-RADS: 0.388
+Confusion Matrix for BI-RADS:
+[[198 261   1]
+ [274 955   0]
+ [ 42 122   1]]
+Allocated: 18.74 GB | Reserved: 34.74 GB | Peak: 32.68 GB
+[Epoch 4, Batch 10] loss: -10.190
+[Epoch 4, Batch 20] loss: -10.531
+[Epoch 4, Batch 30] loss: -10.839
+[Epoch 4, Batch 40] loss: -11.117
+[Epoch 4, Batch 50] loss: -11.390
+[Epoch 4, Batch 60] loss: -11.694
+[Epoch 4, Batch 70] loss: -11.924
+[Epoch 4, Batch 80] loss: -12.168
+[Epoch 4, Batch 90] loss: -12.435
+[Epoch 4, Batch 100] loss: -12.679
+[Epoch 4, Batch 110] loss: -12.895
+Epoch 4 validation:
+Validation Accuracy for Density: 78.10%
+Validation F1 for Density: 0.693
+Confusion Matrix for Density:
+[[ 86  82   2   0]
+ [ 38 713  80   0]
+ [  0 141 607   7]
+ [  0   1  55  42]]
+Validation Accuracy for BI-RADS: 65.37%
+Validation F1 for BI-RADS: 0.489
+Confusion Matrix for BI-RADS:
+[[190 257  13]
+ [197 988  44]
+ [ 22 109  34]]
+Allocated: 18.74 GB | Reserved: 34.74 GB | Peak: 32.68 GB
+[Epoch 5, Batch 10] loss: -13.367
+[Epoch 5, Batch 20] loss: -13.606
+[Epoch 5, Batch 30] loss: -13.821
+[Epoch 5, Batch 40] loss: -14.042
+[Epoch 5, Batch 50] loss: -14.245
+[Epoch 5, Batch 60] loss: -14.436
+[Epoch 5, Batch 70] loss: -14.640
+[Epoch 5, Batch 80] loss: -14.853
+[Epoch 5, Batch 90] loss: -15.056
+[Epoch 5, Batch 100] loss: -15.254
+[Epoch 5, Batch 110] loss: -15.467
+Epoch 5 validation:
+Validation Accuracy for Density: 69.09%
+Validation F1 for Density: 0.653
+Confusion Matrix for Density:
+[[155  12   3   0]
+ [249 502  80   0]
+ [  0 144 555  56]
+ [  0   2  27  69]]
+Validation Accuracy for BI-RADS: 62.35%
+Validation F1 for BI-RADS: 0.444
+Confusion Matrix for BI-RADS:
+[[240 216   4]
+ [318 902   9]
+ [ 41 110  14]]
+Allocated: 18.74 GB | Reserved: 34.74 GB | Peak: 32.68 GB
+[Epoch 6, Batch 10] loss: -15.727
+[Epoch 6, Batch 20] loss: -15.767
+[Epoch 6, Batch 30] loss: -15.779
+[Epoch 6, Batch 40] loss: -15.817
+[Epoch 6, Batch 50] loss: -15.835
+[Epoch 6, Batch 60] loss: -15.853
+[Epoch 6, Batch 70] loss: -15.868
+[Epoch 6, Batch 80] loss: -15.895
+[Epoch 6, Batch 90] loss: -15.915
+[Epoch 6, Batch 100] loss: -15.929
+[Epoch 6, Batch 110] loss: -15.946
+Epoch 6 validation:
+Validation Accuracy for Density: 76.86%
+Validation F1 for Density: 0.707
+Confusion Matrix for Density:
+[[ 99  68   3   0]
+ [ 52 678 101   0]
+ [  0 131 586  38]
+ [  0   1  35  62]]
+Validation Accuracy for BI-RADS: 63.21%
+Validation F1 for BI-RADS: 0.490
+Confusion Matrix for BI-RADS:
+[[206 239  15]
+ [256 927  46]
+ [ 35  91  39]]
+Allocated: 18.74 GB | Reserved: 34.74 GB | Peak: 32.68 GB
+[Epoch 7, Batch 10] loss: -15.988
+[Epoch 7, Batch 20] loss: -16.007
+[Epoch 7, Batch 30] loss: -16.021
+[Epoch 7, Batch 40] loss: -16.039
+[Epoch 7, Batch 50] loss: -16.054
+[Epoch 7, Batch 60] loss: -16.076
+[Epoch 7, Batch 70] loss: -16.094
+[Epoch 7, Batch 80] loss: -16.114
+[Epoch 7, Batch 90] loss: -16.130
+[Epoch 7, Batch 100] loss: -16.143
+[Epoch 7, Batch 110] loss: -16.161
+Epoch 7 validation:
+Validation Accuracy for Density: 76.81%
+Validation F1 for Density: 0.706
+Confusion Matrix for Density:
+[[ 95  72   3   0]
+ [ 45 675 111   0]
+ [  0 126 593  36]
+ [  0   1  36  61]]
+Validation Accuracy for BI-RADS: 63.97%
+Validation F1 for BI-RADS: 0.486
+Confusion Matrix for BI-RADS:
+[[178 261  21]
+ [210 967  52]
+ [ 32  92  41]]
+Allocated: 18.74 GB | Reserved: 34.74 GB | Peak: 32.68 GB
+[Epoch 8, Batch 10] loss: -16.195
+[Epoch 8, Batch 20] loss: -16.216
+[Epoch 8, Batch 30] loss: -16.233
+[Epoch 8, Batch 40] loss: -16.247
+[Epoch 8, Batch 50] loss: -16.267
+[Epoch 8, Batch 60] loss: -16.286
+[Epoch 8, Batch 70] loss: -16.304
+[Epoch 8, Batch 80] loss: -16.320
+[Epoch 8, Batch 90] loss: -16.336
+[Epoch 8, Batch 100] loss: -16.352
+[Epoch 8, Batch 110] loss: -16.367
+Epoch 8 validation:
+Validation Accuracy for Density: 76.27%
+Validation F1 for Density: 0.702
+Confusion Matrix for Density:
+[[ 99  68   3   0]
+ [ 66 658 107   0]
+ [  0 125 594  36]
+ [  0   1  34  63]]
+Validation Accuracy for BI-RADS: 60.95%
+Validation F1 for BI-RADS: 0.480
+Confusion Matrix for BI-RADS:
+[[216 224  20]
+ [300 873  56]
+ [ 43  81  41]]
+Allocated: 18.74 GB | Reserved: 34.74 GB | Peak: 32.68 GB
+[Epoch 9, Batch 10] loss: -16.405
+[Epoch 9, Batch 20] loss: -16.422
+[Epoch 9, Batch 30] loss: -16.438
+[Epoch 9, Batch 40] loss: -16.453
+[Epoch 9, Batch 50] loss: -16.474
+[Epoch 9, Batch 60] loss: -16.486
+[Epoch 9, Batch 70] loss: -16.503
+[Epoch 9, Batch 80] loss: -16.518
+[Epoch 9, Batch 90] loss: -16.535
+[Epoch 9, Batch 100] loss: -16.552
+[Epoch 9, Batch 110] loss: -16.566
+Epoch 9 validation:
+Validation Accuracy for Density: 77.08%
+Validation F1 for Density: 0.706
+Confusion Matrix for Density:
+[[ 96  71   3   0]
+ [ 49 663 119   0]
+ [  0 111 610  34]
+ [  0   1  37  60]]
+Validation Accuracy for BI-RADS: 63.16%
+Validation F1 for BI-RADS: 0.471
+Confusion Matrix for BI-RADS:
+[[163 278  19]
+ [213 970  46]
+ [ 34  93  38]]
+Allocated: 18.74 GB | Reserved: 34.74 GB | Peak: 32.68 GB
+[Epoch 10, Batch 10] loss: -16.603
+[Epoch 10, Batch 20] loss: -16.617
+[Epoch 10, Batch 30] loss: -16.635
+[Epoch 10, Batch 40] loss: -16.652
+[Epoch 10, Batch 50] loss: -16.668
+[Epoch 10, Batch 60] loss: -16.683
+[Epoch 10, Batch 70] loss: -16.697
+[Epoch 10, Batch 80] loss: -16.713
+[Epoch 10, Batch 90] loss: -16.730
+[Epoch 10, Batch 100] loss: -16.748
+[Epoch 10, Batch 110] loss: -16.762
+Epoch 10 validation:
+Validation Accuracy for Density: 76.65%
+Validation F1 for Density: 0.702
+Confusion Matrix for Density:
+[[ 95  72   3   0]
+ [ 52 673 106   0]
+ [  0 128 593  34]
+ [  0   1  37  60]]
+Validation Accuracy for BI-RADS: 62.68%
+Validation F1 for BI-RADS: 0.475
+Confusion Matrix for BI-RADS:
+[[190 250  20]
+ [240 935  54]
+ [ 39  89  37]]
+
+Fold 5/5: 7477 training and 1857 validation samples
+Allocated: 4.67 GB | Reserved: 5.19 GB | Peak: 32.68 GB
+[Epoch 1, Batch 10] loss: 0.819
+[Epoch 1, Batch 20] loss: 0.472
+[Epoch 1, Batch 30] loss: 0.416
+[Epoch 1, Batch 40] loss: 0.394
+[Epoch 1, Batch 50] loss: 0.351
+[Epoch 1, Batch 60] loss: 0.354
+[Epoch 1, Batch 70] loss: 0.332
+[Epoch 1, Batch 80] loss: 0.292
+[Epoch 1, Batch 90] loss: 0.029
+[Epoch 1, Batch 100] loss: -0.521
+[Epoch 1, Batch 110] loss: -0.961
+Epoch 1 validation:
+Validation Accuracy for Density: 77.28%
+Validation F1 for Density: 0.655
+Confusion Matrix for Density:
+[[ 69  94   1   0]
+ [ 20 614 158   0]
+ [  0  83 722   2]
+ [  0   0  64  30]]
+Validation Accuracy for BI-RADS: 43.83%
+Validation F1 for BI-RADS: 0.305
+Confusion Matrix for BI-RADS:
+[[344  92   0]
+ [772 470   0]
+ [114  65   0]]
+Allocated: 18.68 GB | Reserved: 34.74 GB | Peak: 32.68 GB
+[Epoch 2, Batch 10] loss: -1.618
+[Epoch 2, Batch 20] loss: -2.037
+[Epoch 2, Batch 30] loss: -2.405
+[Epoch 2, Batch 40] loss: -2.810
+[Epoch 2, Batch 50] loss: -3.212
+[Epoch 2, Batch 60] loss: -3.580
+[Epoch 2, Batch 70] loss: -4.002
+[Epoch 2, Batch 80] loss: -4.403
+[Epoch 2, Batch 90] loss: -4.799
+[Epoch 2, Batch 100] loss: -5.215
+[Epoch 2, Batch 110] loss: -5.609
+Epoch 2 validation:
+Validation Accuracy for Density: 77.28%
+Validation F1 for Density: 0.675
+Confusion Matrix for Density:
+[[ 98  66   0   0]
+ [ 61 580 151   0]
+ [  0  79 725   3]
+ [  0   1  61  32]]
+Validation Accuracy for BI-RADS: 40.55%
+Validation F1 for BI-RADS: 0.369
+Confusion Matrix for BI-RADS:
+[[360  43  33]
+ [802 346  94]
+ [112  20  47]]
+Allocated: 18.68 GB | Reserved: 34.74 GB | Peak: 32.68 GB
+[Epoch 3, Batch 10] loss: -6.302
+[Epoch 3, Batch 20] loss: -6.652
+[Epoch 3, Batch 30] loss: -7.035
+[Epoch 3, Batch 40] loss: -7.408
+[Epoch 3, Batch 50] loss: -7.757
+[Epoch 3, Batch 60] loss: -8.093
+[Epoch 3, Batch 70] loss: -8.392
+[Epoch 3, Batch 80] loss: -8.741
+[Epoch 3, Batch 90] loss: -9.102
+[Epoch 3, Batch 100] loss: -9.458
+[Epoch 3, Batch 110] loss: -9.741
+Epoch 3 validation:
+Validation Accuracy for Density: 78.14%
+Validation F1 for Density: 0.709
+Confusion Matrix for Density:
+[[ 89  74   1   0]
+ [ 37 632 123   0]
+ [  1 110 682  14]
+ [  0   0  46  48]]
+Validation Accuracy for BI-RADS: 67.58%
+Validation F1 for BI-RADS: 0.433
+Confusion Matrix for BI-RADS:
+[[  93  330   13]
+ [  92 1138   12]
+ [  26  129   24]]
+Allocated: 18.68 GB | Reserved: 34.74 GB | Peak: 32.68 GB
+[Epoch 4, Batch 10] loss: -10.318
+[Epoch 4, Batch 20] loss: -10.626
+[Epoch 4, Batch 30] loss: -10.893
+[Epoch 4, Batch 40] loss: -11.143
+[Epoch 4, Batch 50] loss: -11.405
+[Epoch 4, Batch 60] loss: -11.738
+[Epoch 4, Batch 70] loss: -11.983
+[Epoch 4, Batch 80] loss: -12.220
+[Epoch 4, Batch 90] loss: -12.468
+[Epoch 4, Batch 100] loss: -12.729
+[Epoch 4, Batch 110] loss: -12.979
+Epoch 4 validation:
+Validation Accuracy for Density: 73.72%
+Validation F1 for Density: 0.695
+Confusion Matrix for Density:
+[[136  27   1   0]
+ [152 504 136   0]
+ [  1 100 660  46]
+ [  0   0  25  69]]
+Validation Accuracy for BI-RADS: 65.81%
+Validation F1 for BI-RADS: 0.424
+Confusion Matrix for BI-RADS:
+[[ 104  318   14]
+ [ 121 1096   25]
+ [  26  131   22]]
+Allocated: 18.68 GB | Reserved: 34.74 GB | Peak: 32.68 GB
+[Epoch 5, Batch 10] loss: -13.402
+[Epoch 5, Batch 20] loss: -13.640
+[Epoch 5, Batch 30] loss: -13.850
+[Epoch 5, Batch 40] loss: -14.083
+[Epoch 5, Batch 50] loss: -14.278
+[Epoch 5, Batch 60] loss: -14.462
+[Epoch 5, Batch 70] loss: -14.706
+[Epoch 5, Batch 80] loss: -14.907
+[Epoch 5, Batch 90] loss: -15.089
+[Epoch 5, Batch 100] loss: -15.273
+[Epoch 5, Batch 110] loss: -15.460
+Epoch 5 validation:
+Validation Accuracy for Density: 72.05%
+Validation F1 for Density: 0.649
+Confusion Matrix for Density:
+[[102  61   1   0]
+ [ 68 437 287   0]
+ [  1  38 763   5]
+ [  0   0  58  36]]
+Validation Accuracy for BI-RADS: 60.15%
+Validation F1 for BI-RADS: 0.459
+Confusion Matrix for BI-RADS:
+[[188 213  35]
+ [257 886  99]
+ [ 47  89  43]]
+Allocated: 18.68 GB | Reserved: 34.74 GB | Peak: 32.68 GB
+[Epoch 6, Batch 10] loss: -15.744
+[Epoch 6, Batch 20] loss: -15.785
+[Epoch 6, Batch 30] loss: -15.798
+[Epoch 6, Batch 40] loss: -15.826
+[Epoch 6, Batch 50] loss: -15.847
+[Epoch 6, Batch 60] loss: -15.877
+[Epoch 6, Batch 70] loss: -15.896
+[Epoch 6, Batch 80] loss: -15.918
+[Epoch 6, Batch 90] loss: -15.928
+[Epoch 6, Batch 100] loss: -15.953
+[Epoch 6, Batch 110] loss: -15.970
+Epoch 6 validation:
+Validation Accuracy for Density: 75.50%
+Validation F1 for Density: 0.701
+Confusion Matrix for Density:
+[[103  61   0   0]
+ [ 71 590 131   0]
+ [  1 125 650  31]
+ [  0   0  35  59]]
+Validation Accuracy for BI-RADS: 63.44%
+Validation F1 for BI-RADS: 0.465
+Confusion Matrix for BI-RADS:
+[[191 220  25]
+ [247 957  38]
+ [ 53  96  30]]
+Allocated: 18.68 GB | Reserved: 34.74 GB | Peak: 32.68 GB
+[Epoch 7, Batch 10] loss: -16.006
+[Epoch 7, Batch 20] loss: -16.022
+[Epoch 7, Batch 30] loss: -16.042
+[Epoch 7, Batch 40] loss: -16.059
+[Epoch 7, Batch 50] loss: -16.076
+[Epoch 7, Batch 60] loss: -16.094
+[Epoch 7, Batch 70] loss: -16.110
+[Epoch 7, Batch 80] loss: -16.131
+[Epoch 7, Batch 90] loss: -16.154
+[Epoch 7, Batch 100] loss: -16.164
+[Epoch 7, Batch 110] loss: -16.177
+Epoch 7 validation:
+Validation Accuracy for Density: 74.31%
+Validation F1 for Density: 0.690
+Confusion Matrix for Density:
+[[105  59   0   0]
+ [ 77 583 132   0]
+ [  1 139 634  33]
+ [  0   1  35  58]]
+Validation Accuracy for BI-RADS: 62.30%
+Validation F1 for BI-RADS: 0.459
+Confusion Matrix for BI-RADS:
+[[184 226  26]
+ [258 941  43]
+ [ 54  93  32]]
+Allocated: 18.68 GB | Reserved: 34.74 GB | Peak: 32.68 GB
+[Epoch 8, Batch 10] loss: -16.216
+[Epoch 8, Batch 20] loss: -16.235
+[Epoch 8, Batch 30] loss: -16.246
+[Epoch 8, Batch 40] loss: -16.269
+[Epoch 8, Batch 50] loss: -16.284
+[Epoch 8, Batch 60] loss: -16.304
+[Epoch 8, Batch 70] loss: -16.323
+[Epoch 8, Batch 80] loss: -16.336
+[Epoch 8, Batch 90] loss: -16.352
+[Epoch 8, Batch 100] loss: -16.367
+[Epoch 8, Batch 110] loss: -16.388
+Epoch 8 validation:
+Validation Accuracy for Density: 73.83%
+Validation F1 for Density: 0.688
+Confusion Matrix for Density:
+[[113  51   0   0]
+ [ 93 580 119   0]
+ [  1 157 624  25]
+ [  0   1  39  54]]
+Validation Accuracy for BI-RADS: 63.97%
+Validation F1 for BI-RADS: 0.459
+Confusion Matrix for BI-RADS:
+[[167 248  21]
+ [228 992  22]
+ [ 53  97  29]]
+Allocated: 18.68 GB | Reserved: 34.74 GB | Peak: 32.68 GB
+[Epoch 9, Batch 10] loss: -16.417
+[Epoch 9, Batch 20] loss: -16.436
+[Epoch 9, Batch 30] loss: -16.454
+[Epoch 9, Batch 40] loss: -16.475
+[Epoch 9, Batch 50] loss: -16.485
+[Epoch 9, Batch 60] loss: -16.509
+[Epoch 9, Batch 70] loss: -16.517
+[Epoch 9, Batch 80] loss: -16.535
+[Epoch 9, Batch 90] loss: -16.552
+[Epoch 9, Batch 100] loss: -16.569
+[Epoch 9, Batch 110] loss: -16.584
+Epoch 9 validation:
+Validation Accuracy for Density: 74.58%
+Validation F1 for Density: 0.691
+Confusion Matrix for Density:
+[[100  64   0   0]
+ [ 64 569 159   0]
+ [  1 118 661  27]
+ [  0   0  39  55]]
+Validation Accuracy for BI-RADS: 60.74%
+Validation F1 for BI-RADS: 0.453
+Confusion Matrix for BI-RADS:
+[[205 208  23]
+ [318 894  30]
+ [ 67  83  29]]
+Allocated: 18.68 GB | Reserved: 34.74 GB | Peak: 32.68 GB
+[Epoch 10, Batch 10] loss: -16.624
+[Epoch 10, Batch 20] loss: -16.640
+[Epoch 10, Batch 30] loss: -16.653
+[Epoch 10, Batch 40] loss: -16.668
+[Epoch 10, Batch 50] loss: -16.688
+[Epoch 10, Batch 60] loss: -16.700
+[Epoch 10, Batch 70] loss: -16.714
+[Epoch 10, Batch 80] loss: -16.733
+[Epoch 10, Batch 90] loss: -16.748
+[Epoch 10, Batch 100] loss: -16.759
+[Epoch 10, Batch 110] loss: -16.779
+Epoch 10 validation:
+Validation Accuracy for Density: 74.42%
+Validation F1 for Density: 0.689
+Confusion Matrix for Density:
+[[105  59   0   0]
+ [ 76 578 138   0]
+ [  1 136 646  24]
+ [  0   1  40  53]]
+Validation Accuracy for BI-RADS: 62.68%
+Validation F1 for BI-RADS: 0.454
+Confusion Matrix for BI-RADS:
+[[169 244  23]
+ [250 965  27]
+ [ 53  96  30]]
+
+Final Density results for SoftMoEVisionTransformer_RSNA: mean accuracy 75.56% (std 0.76), mean macro F1 0.700 (std 0.006)
+
+Final BI-RADS results for SoftMoEVisionTransformer_RSNA: mean accuracy 63.10% (std 0.56), mean macro F1 0.460 (std 0.008)
+
+==================== SoftMoEVisionTransformer_RSNA_withoutMToE: five-fold validation ====================
+
+Fold 1/5: 7457 training and 1877 validation samples
+Allocated: 3.53 GB | Reserved: 3.94 GB | Peak: 32.68 GB

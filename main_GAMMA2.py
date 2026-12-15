@@ -41,7 +41,7 @@ class Logger(object):
             filename (str): File path to save the log.
         """
         self.terminal = sys.stdout  # Save the original standard output.
-        self.log = open(filename, "w", encoding="utf-8")  # Open log file for writing.
+        self.log = open(filename, "a", encoding="utf-8")  # Open log file for writing.
 
     def write(self, message):
         """
@@ -128,11 +128,13 @@ class DiceFocalLoss(nn.Module):
 
     def __init__(self, gamma=2, alpha=None):
         super().__init__()
-        self.dice = DiceLoss(mode='multiclass')
+        #self.dice = DiceLoss(mode='multiclass')
         self.focal = FocalLoss(gamma=gamma, alpha=alpha)
 
     def forward(self, logits, target):
-        return self.dice(logits, target) + self.focal(logits, target)
+        #print("Dice loss:", self.dice(logits, target))
+        print("Focal loss:", self.focal(logits, target))
+        return self.focal(logits, target)
 
 
 def train(model, train_loader, test_loader, 
@@ -192,8 +194,8 @@ def train(model, train_loader, test_loader,
 
             # Combine losses (optionally include tc_loss if needed)
             # loss = loss1 + loss2 + loss3 + 0.05 * tc_loss  # UNCOMMENT WHEN NEEDED
-            loss = loss1 + loss2  # UNCOMMENT WHEN NEEDED
-            
+            loss = loss1 + loss2 + 1 * tc_loss  # UNCOMMENT WHEN NEEDED
+            print(f"Step {global_step}: loss1={loss1.item()}, loss2={loss2.item()}, tc_loss={1*tc_loss.item()}, total_loss={loss.item()}")
             # TODO CODE CLEANING FOR NEXT RELEASE : 
             # RELEASE ADAPTED AUTO MULTI-LOSS REWEIGHTING MECHANISM 
             # FROM Mod-Squad: Designing Mixtures of Experts As Modular Multi-Task Learners
@@ -248,8 +250,8 @@ def train(model, train_loader, test_loader,
                     all_preds2, all_labels2 = [], []
 
             # Log average loss every 10 batches.
-            if i % 10 == 9:
-                avg_loss = running_loss / 10
+            if i % 1 == 0:
+                avg_loss = running_loss / 1
                 print(f'[Epoch {epoch+1}, Batch {i+1}] loss: {avg_loss:.3f}')
                 if use_wandb:
                     wandb.log({"train_loss": avg_loss})
@@ -371,10 +373,10 @@ def cross_validate(dataset, labels, args, save_path, num_classes):
         torch.cuda.manual_seed(args.seed + fold)
 
         train_loader = DataLoader(
-            Subset(dataset, train_idx), batch_size=args.batch_size, shuffle=True, num_workers=8
+            Subset(dataset, train_idx), batch_size=args.batch_size, shuffle=True, num_workers=4
         )
         val_loader = DataLoader(
-            Subset(dataset, val_idx), batch_size=args.batch_size, shuffle=False, num_workers=8
+            Subset(dataset, val_idx), batch_size=args.batch_size, shuffle=False, num_workers=4
         )
 
         model = SoftMoEVisionTransformer_gammafull(
@@ -383,16 +385,16 @@ def cross_validate(dataset, labels, args, save_path, num_classes):
             num_classes_1=num_classes, num_classes_2=3,
             embed_dim=768, depth=2, num_heads=8, mlp_ratio=4,
         ).to('cuda')
-        model.set_grad_checkpointing(True)
+        #model.set_grad_checkpointing(True)
 
         counts = np.bincount(labels[train_idx], minlength=num_classes)
         weights = 1 - counts / counts.sum()
 
         distribution = [3124, 7170, 993226]
         weights2 = 1 - np.array(distribution) / sum(distribution)
-        weights2[-1] = 0.0
+
         criterion_1 = FocalLoss(gamma=2, alpha=torch.tensor(weights).float())
-        criterion_2 = DiceFocalLoss(gamma=2, alpha=torch.tensor(weights2).float())
+        criterion_2 = DiceFocalLoss(gamma=4, alpha=torch.tensor(weights2).float())
         optimizer = optim.AdamW(model.parameters(), lr=args.lr, weight_decay=args.weight_decay)
         scheduler = StepLR(optimizer, step_size=5, gamma=0.1)
 
@@ -451,7 +453,7 @@ def main():
     args = parser.parse_args()
 
     # Redirect standard output to both console and a log file.
-    sys.stdout = Logger(f"ICLR_log_{args.lr}_{args.weight_decay}_{args.batch_size}_{args.seed}.txt")
+    sys.stdout = Logger(f"GAMMA2_log_{args.lr}_{args.weight_decay}_{args.batch_size}_{args.seed}.txt")
     
     # Initialize wandb if enabled.
     if args.use_wandb:
@@ -469,7 +471,7 @@ def main():
         )
 
     # Create the directory to save checkpoints if it does not exist.
-    save_path = os.path.join(args.save_dir, f"ICLR_{args.batch_size}_{args.lr}_{args.seed}")
+    save_path = os.path.join(args.save_dir, f"GAMMA2_{args.batch_size}_{args.lr}_{args.seed}")
     os.makedirs(save_path, exist_ok=True)
 
     # Set random seeds for reproducibility.

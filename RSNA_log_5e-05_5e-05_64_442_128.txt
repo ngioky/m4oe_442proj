@@ -1,0 +1,30 @@
+RSNA cache ready: 18668 images in RSNA/v1/04c0fb9f50f9b175
+
+Fold 1/5: 7457 training and 1877 validation samples
+Allocated: 5.78 GB | Reserved: 6.43 GB | Peak: 5.78 GB
+[Epoch 1, Batch 10] loss: 0.932
+[Epoch 1, Batch 20] loss: 0.471
+[Epoch 1, Batch 30] loss: 0.367
+[Epoch 1, Batch 40] loss: 0.370
+[Epoch 1, Batch 50] loss: 0.344
+[Epoch 1, Batch 60] loss: 0.344
+[Epoch 1, Batch 70] loss: 0.355
+[Epoch 1, Batch 80] loss: 0.340
+[Epoch 1, Batch 90] loss: 0.328
+[Epoch 1, Batch 100] loss: 0.315
+[Epoch 1, Batch 110] loss: 0.333
+Epoch 1 validation:
+Validation Accuracy for Label1 (Density): 72.35%
+Validation F1 for Label1 (Density): 0.585
+Confusion Matrix for Label1 (Density):
+[[ 17 198   0   0]
+ [  2 607 165   0]
+ [  0  77 661  43]
+ [  0   0  34  73]]
+Validation Accuracy for Label2 (BIRADS): 50.67%
+Validation F1 for Label2 (BIRADS): 0.418
+Confusion Matrix for Label2 (BIRADS):
+[[338  97  15]
+ [595 582 104]
+ [ 66  49  31]]
+Allocated: 23.18 GB | Reserved: 40.90 GB | Peak: 37.31 GB

@@ -1,0 +1,771 @@
+
+=== Trial 1: a=1.0, b=1.0 ===
+Memory allocated:  0.0
+
+--- Fold 1/5 ---
+[Epoch 1, Batch 1] loss: 0.355
+[Epoch 1, Batch 2] loss: 1.800
+[Epoch 1, Batch 3] loss: 0.106
+[Epoch 1, Batch 4] loss: 0.810
+[Epoch 1, Batch 5] loss: 0.457
+[Epoch 1, Batch 6] loss: 0.363
+[Epoch 1, Batch 7] loss: 0.066
+[Epoch 1, Batch 8] loss: 0.419
+[Epoch 1, Batch 9] loss: 0.302
+[Epoch 1, Batch 10] loss: 0.091
+[Epoch 2, Batch 1] loss: 0.434
+[Epoch 2, Batch 2] loss: 0.172
+[Epoch 2, Batch 3] loss: 0.310
+[Epoch 2, Batch 4] loss: 0.112
+[Epoch 2, Batch 5] loss: 0.070
+[Epoch 2, Batch 6] loss: 0.524
+[Epoch 2, Batch 7] loss: 0.203
+[Epoch 2, Batch 8] loss: 0.131
+[Epoch 2, Batch 9] loss: 0.152
+[Epoch 2, Batch 10] loss: 0.230
+[Epoch 3, Batch 1] loss: 0.121
+[Epoch 3, Batch 2] loss: 0.294
+[Epoch 3, Batch 3] loss: 0.071
+[Epoch 3, Batch 4] loss: 0.044
+[Epoch 3, Batch 5] loss: 0.038
+[Epoch 3, Batch 6] loss: 0.143
+[Epoch 3, Batch 7] loss: 0.049
+[Epoch 3, Batch 8] loss: 0.112
+[Epoch 3, Batch 9] loss: 0.252
+[Epoch 3, Batch 10] loss: 0.119
+[Epoch 4, Batch 1] loss: 0.044
+[Epoch 4, Batch 2] loss: 0.040
+[Epoch 4, Batch 3] loss: 0.019
+[Epoch 4, Batch 4] loss: 0.017
+[Epoch 4, Batch 5] loss: 0.024
+[Epoch 4, Batch 6] loss: 0.276
+[Epoch 4, Batch 7] loss: 0.130
+[Epoch 4, Batch 8] loss: 0.079
+[Epoch 4, Batch 9] loss: 0.014
+[Epoch 4, Batch 10] loss: 0.045
+[Epoch 5, Batch 1] loss: 0.035
+[Epoch 5, Batch 2] loss: 0.018
+[Epoch 5, Batch 3] loss: 0.069
+[Epoch 5, Batch 4] loss: 0.218
+[Epoch 5, Batch 5] loss: 0.126
+[Epoch 5, Batch 6] loss: 0.032
+[Epoch 5, Batch 7] loss: 0.019
+[Epoch 5, Batch 8] loss: 0.034
+[Epoch 5, Batch 9] loss: 0.245
+[Epoch 5, Batch 10] loss: 0.026
+[Epoch 6, Batch 1] loss: 0.017
+[Epoch 6, Batch 2] loss: 0.023
+[Epoch 6, Batch 3] loss: 0.076
+[Epoch 6, Batch 4] loss: 0.007
+[Epoch 6, Batch 5] loss: 0.056
+[Epoch 6, Batch 6] loss: 0.058
+[Epoch 6, Batch 7] loss: 0.028
+[Epoch 6, Batch 8] loss: 0.088
+[Epoch 6, Batch 9] loss: 0.027
+[Epoch 6, Batch 10] loss: 0.006
+[Epoch 7, Batch 1] loss: 0.022
+[Epoch 7, Batch 2] loss: 0.025
+[Epoch 7, Batch 3] loss: 0.023
+[Epoch 7, Batch 4] loss: 0.017
+[Epoch 7, Batch 5] loss: 0.006
+[Epoch 7, Batch 6] loss: 0.004
+[Epoch 7, Batch 7] loss: 0.055
+[Epoch 7, Batch 8] loss: 0.042
+[Epoch 7, Batch 9] loss: 0.028
+[Epoch 7, Batch 10] loss: 0.054
+[Epoch 8, Batch 1] loss: 0.006
+[Epoch 8, Batch 2] loss: 0.006
+[Epoch 8, Batch 3] loss: 0.006
+[Epoch 8, Batch 4] loss: 0.027
+[Epoch 8, Batch 5] loss: 0.038
+[Epoch 8, Batch 6] loss: 0.004
+[Epoch 8, Batch 7] loss: 0.056
+[Epoch 8, Batch 8] loss: 0.010
+[Epoch 8, Batch 9] loss: 0.061
+[Epoch 8, Batch 10] loss: 0.020
+[Epoch 9, Batch 1] loss: 0.027
+[Epoch 9, Batch 2] loss: 0.018
+[Epoch 9, Batch 3] loss: 0.016
+[Epoch 9, Batch 4] loss: 0.012
+[Epoch 9, Batch 5] loss: 0.006
+[Epoch 9, Batch 6] loss: 0.033
+[Epoch 9, Batch 7] loss: 0.022
+[Epoch 9, Batch 8] loss: 0.033
+[Epoch 9, Batch 9] loss: 0.013
+[Epoch 9, Batch 10] loss: 0.005
+[Epoch 10, Batch 1] loss: 0.010
+[Epoch 10, Batch 2] loss: 0.025
+[Epoch 10, Batch 3] loss: 0.019
+[Epoch 10, Batch 4] loss: 0.030
+[Epoch 10, Batch 5] loss: 0.013
+[Epoch 10, Batch 6] loss: 0.010
+[Epoch 10, Batch 7] loss: 0.023
+[Epoch 10, Batch 8] loss: 0.011
+[Epoch 10, Batch 9] loss: 0.014
+[Epoch 10, Batch 10] loss: 0.005
+Test Accuracy for Label1: 75.00%
+Test F1 for Label1: 0.698
+Confusion Matrix for Label1:
+[[9 1 0]
+ [1 4 0]
+ [1 2 2]]
+Segmentation pixel accuracy: 79.59%
+Segmentation Dice for class 0: 0.000
+Segmentation Dice for class 1: 0.015
+Segmentation Dice for class 2: 0.886
+Segmentation macro Dice/F1: 0.301
+Segmentation confusion matrix:
+[[     0    621   2537]
+ [     0   1557   4879]
+ [     0 196740 797186]]
+Memory allocated:  24.891068935394287
+
+--- Fold 2/5 ---
+[Epoch 1, Batch 1] loss: 0.498
+[Epoch 1, Batch 2] loss: 2.202
+[Epoch 1, Batch 3] loss: 0.594
+[Epoch 1, Batch 4] loss: 0.272
+[Epoch 1, Batch 5] loss: 0.321
+[Epoch 1, Batch 6] loss: 0.305
+[Epoch 1, Batch 7] loss: 0.490
+[Epoch 1, Batch 8] loss: 0.226
+[Epoch 1, Batch 9] loss: 0.415
+[Epoch 1, Batch 10] loss: 0.485
+[Epoch 2, Batch 1] loss: 0.409
+[Epoch 2, Batch 2] loss: 0.164
+[Epoch 2, Batch 3] loss: 0.272
+[Epoch 2, Batch 4] loss: 0.375
+[Epoch 2, Batch 5] loss: 0.274
+[Epoch 2, Batch 6] loss: 0.066
+[Epoch 2, Batch 7] loss: 0.237
+[Epoch 2, Batch 8] loss: 0.178
+[Epoch 2, Batch 9] loss: 0.307
+[Epoch 2, Batch 10] loss: 0.155
+[Epoch 3, Batch 1] loss: 0.312
+[Epoch 3, Batch 2] loss: 0.152
+[Epoch 3, Batch 3] loss: 0.084
+[Epoch 3, Batch 4] loss: 0.107
+[Epoch 3, Batch 5] loss: 0.205
+[Epoch 3, Batch 6] loss: 0.137
+[Epoch 3, Batch 7] loss: 0.101
+[Epoch 3, Batch 8] loss: 0.174
+[Epoch 3, Batch 9] loss: 0.042
+[Epoch 3, Batch 10] loss: 0.072
+[Epoch 4, Batch 1] loss: 0.283
+[Epoch 4, Batch 2] loss: 0.108
+[Epoch 4, Batch 3] loss: 0.215
+[Epoch 4, Batch 4] loss: 0.127
+[Epoch 4, Batch 5] loss: 0.134
+[Epoch 4, Batch 6] loss: 0.025
+[Epoch 4, Batch 7] loss: 0.078
+[Epoch 4, Batch 8] loss: 0.044
+[Epoch 4, Batch 9] loss: 0.130
+[Epoch 4, Batch 10] loss: 0.040
+[Epoch 5, Batch 1] loss: 0.043
+[Epoch 5, Batch 2] loss: 0.017
+[Epoch 5, Batch 3] loss: 0.021
+[Epoch 5, Batch 4] loss: 0.035
+[Epoch 5, Batch 5] loss: 0.012
+[Epoch 5, Batch 6] loss: 0.030
+[Epoch 5, Batch 7] loss: 0.168
+[Epoch 5, Batch 8] loss: 0.007
+[Epoch 5, Batch 9] loss: 0.025
+[Epoch 5, Batch 10] loss: 0.011
+[Epoch 6, Batch 1] loss: 0.019
+[Epoch 6, Batch 2] loss: 0.016
+[Epoch 6, Batch 3] loss: 0.091
+[Epoch 6, Batch 4] loss: 0.066
+[Epoch 6, Batch 5] loss: 0.113
+[Epoch 6, Batch 6] loss: 0.028
+[Epoch 6, Batch 7] loss: 0.007
+[Epoch 6, Batch 8] loss: 0.014
+[Epoch 6, Batch 9] loss: 0.010
+[Epoch 6, Batch 10] loss: 0.010
+[Epoch 7, Batch 1] loss: 0.024
+[Epoch 7, Batch 2] loss: 0.008
+[Epoch 7, Batch 3] loss: 0.048
+[Epoch 7, Batch 4] loss: 0.018
+[Epoch 7, Batch 5] loss: 0.018
+[Epoch 7, Batch 6] loss: 0.031
+[Epoch 7, Batch 7] loss: 0.008
+[Epoch 7, Batch 8] loss: 0.010
+[Epoch 7, Batch 9] loss: 0.037
+[Epoch 7, Batch 10] loss: 0.007
+[Epoch 8, Batch 1] loss: 0.043
+[Epoch 8, Batch 2] loss: 0.036
+[Epoch 8, Batch 3] loss: 0.011
+[Epoch 8, Batch 4] loss: 0.055
+[Epoch 8, Batch 5] loss: 0.008
+[Epoch 8, Batch 6] loss: 0.008
+[Epoch 8, Batch 7] loss: 0.009
+[Epoch 8, Batch 8] loss: 0.005
+[Epoch 8, Batch 9] loss: 0.011
+[Epoch 8, Batch 10] loss: 0.008
+[Epoch 9, Batch 1] loss: 0.011
+[Epoch 9, Batch 2] loss: 0.008
+[Epoch 9, Batch 3] loss: 0.016
+[Epoch 9, Batch 4] loss: 0.021
+[Epoch 9, Batch 5] loss: 0.016
+[Epoch 9, Batch 6] loss: 0.010
+[Epoch 9, Batch 7] loss: 0.016
+[Epoch 9, Batch 8] loss: 0.023
+[Epoch 9, Batch 9] loss: 0.012
+[Epoch 9, Batch 10] loss: 0.022
+[Epoch 10, Batch 1] loss: 0.015
+[Epoch 10, Batch 2] loss: 0.005
+[Epoch 10, Batch 3] loss: 0.007
+[Epoch 10, Batch 4] loss: 0.020
+[Epoch 10, Batch 5] loss: 0.029
+[Epoch 10, Batch 6] loss: 0.009
+[Epoch 10, Batch 7] loss: 0.009
+[Epoch 10, Batch 8] loss: 0.007
+[Epoch 10, Batch 9] loss: 0.009
+[Epoch 10, Batch 10] loss: 0.019
+Test Accuracy for Label1: 70.00%
+Test F1 for Label1: 0.600
+Confusion Matrix for Label1:
+[[9 1 0]
+ [0 4 1]
+ [1 3 1]]
+Segmentation pixel accuracy: 90.46%
+Segmentation Dice for class 0: 0.000
+Segmentation Dice for class 1: 0.030
+Segmentation Dice for class 2: 0.950
+Segmentation macro Dice/F1: 0.327
+Segmentation confusion matrix:
+[[     0    444   2664]
+ [     0   1418   4968]
+ [     0  87685 906341]]
+Memory allocated:  24.8988356590271
+
+--- Fold 3/5 ---
+[Epoch 1, Batch 1] loss: 0.382
+[Epoch 1, Batch 2] loss: 1.103
+[Epoch 1, Batch 3] loss: 0.264
+[Epoch 1, Batch 4] loss: 1.371
+[Epoch 1, Batch 5] loss: 0.362
+[Epoch 1, Batch 6] loss: 0.354
+[Epoch 1, Batch 7] loss: 0.408
+[Epoch 1, Batch 8] loss: 0.531
+[Epoch 1, Batch 9] loss: 0.332
+[Epoch 1, Batch 10] loss: 0.582
+[Epoch 2, Batch 1] loss: 0.440
+[Epoch 2, Batch 2] loss: 0.290
+[Epoch 2, Batch 3] loss: 0.265
+[Epoch 2, Batch 4] loss: 0.368
+[Epoch 2, Batch 5] loss: 0.327
+[Epoch 2, Batch 6] loss: 0.266
+[Epoch 2, Batch 7] loss: 0.187
+[Epoch 2, Batch 8] loss: 0.240
+[Epoch 2, Batch 9] loss: 0.474
+[Epoch 2, Batch 10] loss: 0.145
+[Epoch 3, Batch 1] loss: 0.237
+[Epoch 3, Batch 2] loss: 0.093
+[Epoch 3, Batch 3] loss: 0.186
+[Epoch 3, Batch 4] loss: 0.324
+[Epoch 3, Batch 5] loss: 0.149
+[Epoch 3, Batch 6] loss: 0.355
+[Epoch 3, Batch 7] loss: 0.236
+[Epoch 3, Batch 8] loss: 0.125
+[Epoch 3, Batch 9] loss: 0.081
+[Epoch 3, Batch 10] loss: 0.180
+[Epoch 4, Batch 1] loss: 0.085
+[Epoch 4, Batch 2] loss: 0.086
+[Epoch 4, Batch 3] loss: 0.172
+[Epoch 4, Batch 4] loss: 0.077
+[Epoch 4, Batch 5] loss: 0.103
+[Epoch 4, Batch 6] loss: 0.103
+[Epoch 4, Batch 7] loss: 0.052
+[Epoch 4, Batch 8] loss: 0.084
+[Epoch 4, Batch 9] loss: 0.118
+[Epoch 4, Batch 10] loss: 0.130
+[Epoch 5, Batch 1] loss: 0.032
+[Epoch 5, Batch 2] loss: 0.065
+[Epoch 5, Batch 3] loss: 0.080
+[Epoch 5, Batch 4] loss: 0.085
+[Epoch 5, Batch 5] loss: 0.123
+[Epoch 5, Batch 6] loss: 0.049
+[Epoch 5, Batch 7] loss: 0.054
+[Epoch 5, Batch 8] loss: 0.067
+[Epoch 5, Batch 9] loss: 0.090
+[Epoch 5, Batch 10] loss: 0.051
+[Epoch 6, Batch 1] loss: 0.021
+[Epoch 6, Batch 2] loss: 0.019
+[Epoch 6, Batch 3] loss: 0.021
+[Epoch 6, Batch 4] loss: 0.009
+[Epoch 6, Batch 5] loss: 0.019
+[Epoch 6, Batch 6] loss: 0.012
+[Epoch 6, Batch 7] loss: 0.021
+[Epoch 6, Batch 8] loss: 0.035
+[Epoch 6, Batch 9] loss: 0.011
+[Epoch 6, Batch 10] loss: 0.027
+[Epoch 7, Batch 1] loss: 0.015
+[Epoch 7, Batch 2] loss: 0.048
+[Epoch 7, Batch 3] loss: 0.009
+[Epoch 7, Batch 4] loss: 0.010
+[Epoch 7, Batch 5] loss: 0.007
+[Epoch 7, Batch 6] loss: 0.005
+[Epoch 7, Batch 7] loss: 0.018
+[Epoch 7, Batch 8] loss: 0.026
+[Epoch 7, Batch 9] loss: 0.014
+[Epoch 7, Batch 10] loss: 0.008
+[Epoch 8, Batch 1] loss: 0.015
+[Epoch 8, Batch 2] loss: 0.008
+[Epoch 8, Batch 3] loss: 0.013
+[Epoch 8, Batch 4] loss: 0.011
+[Epoch 8, Batch 5] loss: 0.014
+[Epoch 8, Batch 6] loss: 0.024
+[Epoch 8, Batch 7] loss: 0.008
+[Epoch 8, Batch 8] loss: 0.013
+[Epoch 8, Batch 9] loss: 0.009
+[Epoch 8, Batch 10] loss: 0.015
+[Epoch 9, Batch 1] loss: 0.015
+[Epoch 9, Batch 2] loss: 0.007
+[Epoch 9, Batch 3] loss: 0.014
+[Epoch 9, Batch 4] loss: 0.009
+[Epoch 9, Batch 5] loss: 0.011
+[Epoch 9, Batch 6] loss: 0.012
+[Epoch 9, Batch 7] loss: 0.009
+[Epoch 9, Batch 8] loss: 0.011
+[Epoch 9, Batch 9] loss: 0.007
+[Epoch 9, Batch 10] loss: 0.012
+[Epoch 10, Batch 1] loss: 0.012
+[Epoch 10, Batch 2] loss: 0.009
+[Epoch 10, Batch 3] loss: 0.007
+[Epoch 10, Batch 4] loss: 0.005
+[Epoch 10, Batch 5] loss: 0.012
+[Epoch 10, Batch 6] loss: 0.008
+[Epoch 10, Batch 7] loss: 0.007
+[Epoch 10, Batch 8] loss: 0.017
+[Epoch 10, Batch 9] loss: 0.005
+[Epoch 10, Batch 10] loss: 0.010
+Test Accuracy for Label1: 80.00%
+Test F1 for Label1: 0.740
+Confusion Matrix for Label1:
+[[10  0  0]
+ [ 1  3  1]
+ [ 0  2  3]]
+Segmentation pixel accuracy: 86.93%
+Segmentation Dice for class 0: 0.071
+Segmentation Dice for class 1: 0.015
+Segmentation Dice for class 2: 0.930
+Segmentation macro Dice/F1: 0.339
+Segmentation confusion matrix:
+[[   153    453   2518]
+ [   352    944   5874]
+ [   667 121313 871246]]
+Memory allocated:  29.27721071243286
+
+--- Fold 4/5 ---
+[Epoch 1, Batch 1] loss: 0.529
+[Epoch 1, Batch 2] loss: 1.832
+[Epoch 1, Batch 3] loss: 0.617
+[Epoch 1, Batch 4] loss: 0.521
+[Epoch 1, Batch 5] loss: 0.718
+[Epoch 1, Batch 6] loss: 0.513
+[Epoch 1, Batch 7] loss: 0.608
+[Epoch 1, Batch 8] loss: 0.575
+[Epoch 1, Batch 9] loss: 0.573
+[Epoch 1, Batch 10] loss: 0.504
+[Epoch 2, Batch 1] loss: 0.420
+[Epoch 2, Batch 2] loss: 0.249
+[Epoch 2, Batch 3] loss: 0.275
+[Epoch 2, Batch 4] loss: 0.234
+[Epoch 2, Batch 5] loss: 0.125
+[Epoch 2, Batch 6] loss: 0.130
+[Epoch 2, Batch 7] loss: 0.117
+[Epoch 2, Batch 8] loss: 0.249
+[Epoch 2, Batch 9] loss: 0.387
+[Epoch 2, Batch 10] loss: 0.298
+[Epoch 3, Batch 1] loss: 0.133
+[Epoch 3, Batch 2] loss: 0.102
+[Epoch 3, Batch 3] loss: 0.129
+[Epoch 3, Batch 4] loss: 0.109
+[Epoch 3, Batch 5] loss: 0.116
+[Epoch 3, Batch 6] loss: 0.164
+[Epoch 3, Batch 7] loss: 0.227
+[Epoch 3, Batch 8] loss: 0.189
+[Epoch 3, Batch 9] loss: 0.096
+[Epoch 3, Batch 10] loss: 0.148
+[Epoch 4, Batch 1] loss: 0.131
+[Epoch 4, Batch 2] loss: 0.223
+[Epoch 4, Batch 3] loss: 0.157
+[Epoch 4, Batch 4] loss: 0.096
+[Epoch 4, Batch 5] loss: 0.085
+[Epoch 4, Batch 6] loss: 0.157
+[Epoch 4, Batch 7] loss: 0.036
+[Epoch 4, Batch 8] loss: 0.056
+[Epoch 4, Batch 9] loss: 0.083
+[Epoch 4, Batch 10] loss: 0.020
+[Epoch 5, Batch 1] loss: 0.019
+[Epoch 5, Batch 2] loss: 0.075
+[Epoch 5, Batch 3] loss: 0.011
+[Epoch 5, Batch 4] loss: 0.020
+[Epoch 5, Batch 5] loss: 0.111
+[Epoch 5, Batch 6] loss: 0.091
+[Epoch 5, Batch 7] loss: 0.073
+[Epoch 5, Batch 8] loss: 0.040
+[Epoch 5, Batch 9] loss: 0.123
+[Epoch 5, Batch 10] loss: 0.075
+[Epoch 6, Batch 1] loss: 0.038
+[Epoch 6, Batch 2] loss: 0.022
+[Epoch 6, Batch 3] loss: 0.030
+[Epoch 6, Batch 4] loss: 0.060
+[Epoch 6, Batch 5] loss: 0.026
+[Epoch 6, Batch 6] loss: 0.025
+[Epoch 6, Batch 7] loss: 0.023
+[Epoch 6, Batch 8] loss: 0.055
+[Epoch 6, Batch 9] loss: 0.058
+[Epoch 6, Batch 10] loss: 0.020
+[Epoch 7, Batch 1] loss: 0.018
+[Epoch 7, Batch 2] loss: 0.021
+[Epoch 7, Batch 3] loss: 0.050
+[Epoch 7, Batch 4] loss: 0.030
+[Epoch 7, Batch 5] loss: 0.026
+[Epoch 7, Batch 6] loss: 0.022
+[Epoch 7, Batch 7] loss: 0.039
+[Epoch 7, Batch 8] loss: 0.037
+[Epoch 7, Batch 9] loss: 0.043
+[Epoch 7, Batch 10] loss: 0.009
+[Epoch 8, Batch 1] loss: 0.009
+[Epoch 8, Batch 2] loss: 0.010
+[Epoch 8, Batch 3] loss: 0.024
+[Epoch 8, Batch 4] loss: 0.014
+[Epoch 8, Batch 5] loss: 0.007
+[Epoch 8, Batch 6] loss: 0.050
+[Epoch 8, Batch 7] loss: 0.015
+[Epoch 8, Batch 8] loss: 0.008
+[Epoch 8, Batch 9] loss: 0.026
+[Epoch 8, Batch 10] loss: 0.100
+[Epoch 9, Batch 1] loss: 0.014
+[Epoch 9, Batch 2] loss: 0.020
+[Epoch 9, Batch 3] loss: 0.038
+[Epoch 9, Batch 4] loss: 0.014
+[Epoch 9, Batch 5] loss: 0.032
+[Epoch 9, Batch 6] loss: 0.036
+[Epoch 9, Batch 7] loss: 0.022
+[Epoch 9, Batch 8] loss: 0.039
+[Epoch 9, Batch 9] loss: 0.013
+[Epoch 9, Batch 10] loss: 0.020
+[Epoch 10, Batch 1] loss: 0.024
+[Epoch 10, Batch 2] loss: 0.007
+[Epoch 10, Batch 3] loss: 0.012
+[Epoch 10, Batch 4] loss: 0.019
+[Epoch 10, Batch 5] loss: 0.010
+[Epoch 10, Batch 6] loss: 0.030
+[Epoch 10, Batch 7] loss: 0.038
+[Epoch 10, Batch 8] loss: 0.011
+[Epoch 10, Batch 9] loss: 0.031
+[Epoch 10, Batch 10] loss: 0.027
+Test Accuracy for Label1: 75.00%
+Test F1 for Label1: 0.686
+Confusion Matrix for Label1:
+[[9 1 0]
+ [0 2 3]
+ [0 1 4]]
+Segmentation pixel accuracy: 79.91%
+Segmentation Dice for class 0: 0.000
+Segmentation Dice for class 1: 0.017
+Segmentation Dice for class 2: 0.889
+Segmentation macro Dice/F1: 0.302
+Segmentation confusion matrix:
+[[     0    944   2039]
+ [     0   1762   5097]
+ [     0 193487 800191]]
+Memory allocated:  29.27721071243286
+
+--- Fold 5/5 ---
+[Epoch 1, Batch 1] loss: 0.564
+[Epoch 1, Batch 2] loss: 1.969
+[Epoch 1, Batch 3] loss: 0.340
+[Epoch 1, Batch 4] loss: 0.616
+[Epoch 1, Batch 5] loss: 0.598
+[Epoch 1, Batch 6] loss: 0.192
+[Epoch 1, Batch 7] loss: 0.185
+[Epoch 1, Batch 8] loss: 0.116
+[Epoch 1, Batch 9] loss: 0.454
+[Epoch 1, Batch 10] loss: 0.250
+[Epoch 2, Batch 1] loss: 0.331
+[Epoch 2, Batch 2] loss: 0.111
+[Epoch 2, Batch 3] loss: 0.387
+[Epoch 2, Batch 4] loss: 0.062
+[Epoch 2, Batch 5] loss: 0.072
+[Epoch 2, Batch 6] loss: 0.289
+[Epoch 2, Batch 7] loss: 0.335
+[Epoch 2, Batch 8] loss: 0.235
+[Epoch 2, Batch 9] loss: 0.324
+[Epoch 2, Batch 10] loss: 0.132
+[Epoch 3, Batch 1] loss: 0.097
+[Epoch 3, Batch 2] loss: 0.079
+[Epoch 3, Batch 3] loss: 0.209
+[Epoch 3, Batch 4] loss: 0.202
+[Epoch 3, Batch 5] loss: 0.186
+[Epoch 3, Batch 6] loss: 0.142
+[Epoch 3, Batch 7] loss: 0.072
+[Epoch 3, Batch 8] loss: 0.135
+[Epoch 3, Batch 9] loss: 0.139
+[Epoch 3, Batch 10] loss: 0.080
+[Epoch 4, Batch 1] loss: 0.007
+[Epoch 4, Batch 2] loss: 0.102
+[Epoch 4, Batch 3] loss: 0.150
+[Epoch 4, Batch 4] loss: 0.038
+[Epoch 4, Batch 5] loss: 0.082
+[Epoch 4, Batch 6] loss: 0.064
+[Epoch 4, Batch 7] loss: 0.053
+[Epoch 4, Batch 8] loss: 0.037
+[Epoch 4, Batch 9] loss: 0.146
+[Epoch 4, Batch 10] loss: 0.071
+[Epoch 5, Batch 1] loss: 0.060
+[Epoch 5, Batch 2] loss: 0.101
+[Epoch 5, Batch 3] loss: 0.054
+[Epoch 5, Batch 4] loss: 0.087
+[Epoch 5, Batch 5] loss: 0.027
+[Epoch 5, Batch 6] loss: 0.027
+[Epoch 5, Batch 7] loss: 0.013
+[Epoch 5, Batch 8] loss: 0.132
+[Epoch 5, Batch 9] loss: 0.086
+[Epoch 5, Batch 10] loss: 0.024
+[Epoch 6, Batch 1] loss: 0.033
+[Epoch 6, Batch 2] loss: 0.026
+[Epoch 6, Batch 3] loss: 0.038
+[Epoch 6, Batch 4] loss: 0.028
+[Epoch 6, Batch 5] loss: 0.040
+[Epoch 6, Batch 6] loss: 0.037
+[Epoch 6, Batch 7] loss: 0.024
+[Epoch 6, Batch 8] loss: 0.018
+[Epoch 6, Batch 9] loss: 0.036
+[Epoch 6, Batch 10] loss: 0.034
+[Epoch 7, Batch 1] loss: 0.033
+[Epoch 7, Batch 2] loss: 0.047
+[Epoch 7, Batch 3] loss: 0.058
+[Epoch 7, Batch 4] loss: 0.014
+[Epoch 7, Batch 5] loss: 0.033
+[Epoch 7, Batch 6] loss: 0.016
+[Epoch 7, Batch 7] loss: 0.013
+[Epoch 7, Batch 8] loss: 0.024
+[Epoch 7, Batch 9] loss: 0.010
+[Epoch 7, Batch 10] loss: 0.049
+[Epoch 8, Batch 1] loss: 0.055
+[Epoch 8, Batch 2] loss: 0.042
+[Epoch 8, Batch 3] loss: 0.046
+[Epoch 8, Batch 4] loss: 0.022
+[Epoch 8, Batch 5] loss: 0.024
+[Epoch 8, Batch 6] loss: 0.013
+[Epoch 8, Batch 7] loss: 0.013
+[Epoch 8, Batch 8] loss: 0.029
+[Epoch 8, Batch 9] loss: 0.011
+[Epoch 8, Batch 10] loss: 0.012
+[Epoch 9, Batch 1] loss: 0.031
+[Epoch 9, Batch 2] loss: 0.018
+[Epoch 9, Batch 3] loss: 0.020
+[Epoch 9, Batch 4] loss: 0.035
+[Epoch 9, Batch 5] loss: 0.016
+[Epoch 9, Batch 6] loss: 0.023
+[Epoch 9, Batch 7] loss: 0.040
+[Epoch 9, Batch 8] loss: 0.020
+[Epoch 9, Batch 9] loss: 0.019
+[Epoch 9, Batch 10] loss: 0.020
+[Epoch 10, Batch 1] loss: 0.019
+[Epoch 10, Batch 2] loss: 0.007
+[Epoch 10, Batch 3] loss: 0.027
+[Epoch 10, Batch 4] loss: 0.019
+[Epoch 10, Batch 5] loss: 0.024
+[Epoch 10, Batch 6] loss: 0.015
+[Epoch 10, Batch 7] loss: 0.032
+[Epoch 10, Batch 8] loss: 0.018
+[Epoch 10, Batch 9] loss: 0.034
+[Epoch 10, Batch 10] loss: 0.014
+Test Accuracy for Label1: 75.00%
+Test F1 for Label1: 0.675
+Confusion Matrix for Label1:
+[[10  0  0]
+ [ 2  3  1]
+ [ 0  2  2]]
+Segmentation pixel accuracy: 80.10%
+Segmentation Dice for class 0: 0.000
+Segmentation Dice for class 1: 0.019
+Segmentation Dice for class 2: 0.890
+Segmentation macro Dice/F1: 0.303
+Segmentation confusion matrix:
+[[     0    792   2377]
+ [     0   1874   4729]
+ [     0 191794 801954]]
+
+--- Five-fold validation summary ---
+Grade accuracy (%): 75.000 +/- 3.536
+Grade macro F1: 0.680 +/- 0.051
+Pixel accuracy (%): 83.399 +/- 4.994
+Macro Dice: 0.314 +/- 0.017
+
+=== Trial 2: a=0.0, b=1.0 ===
+Memory allocated:  29.27721071243286
+
+--- Fold 1/5 ---
+[Epoch 1, Batch 1] loss: 0.344
+[Epoch 1, Batch 2] loss: 1.793
+[Epoch 1, Batch 3] loss: 0.096
+[Epoch 1, Batch 4] loss: 0.798
+[Epoch 1, Batch 5] loss: 0.460
+[Epoch 1, Batch 6] loss: 0.356
+[Epoch 1, Batch 7] loss: 0.057
+[Epoch 1, Batch 8] loss: 0.418
+[Epoch 1, Batch 9] loss: 0.295
+[Epoch 1, Batch 10] loss: 0.089
+[Epoch 2, Batch 1] loss: 0.427
+[Epoch 2, Batch 2] loss: 0.174
+[Epoch 2, Batch 3] loss: 0.302
+[Epoch 2, Batch 4] loss: 0.104
+[Epoch 2, Batch 5] loss: 0.067
+[Epoch 2, Batch 6] loss: 0.529
+[Epoch 2, Batch 7] loss: 0.210
+[Epoch 2, Batch 8] loss: 0.124
+[Epoch 2, Batch 9] loss: 0.152
+[Epoch 2, Batch 10] loss: 0.225
+[Epoch 3, Batch 1] loss: 0.116
+[Epoch 3, Batch 2] loss: 0.298
+[Epoch 3, Batch 3] loss: 0.069
+[Epoch 3, Batch 4] loss: 0.038
+[Epoch 3, Batch 5] loss: 0.029
+[Epoch 3, Batch 6] loss: 0.124
+[Epoch 3, Batch 7] loss: 0.049
+[Epoch 3, Batch 8] loss: 0.096
+[Epoch 3, Batch 9] loss: 0.247
+[Epoch 3, Batch 10] loss: 0.120
+[Epoch 4, Batch 1] loss: 0.038
+[Epoch 4, Batch 2] loss: 0.041
+[Epoch 4, Batch 3] loss: 0.013
+[Epoch 4, Batch 4] loss: 0.013
+[Epoch 4, Batch 5] loss: 0.018
+[Epoch 4, Batch 6] loss: 0.295
+[Epoch 4, Batch 7] loss: 0.150
+[Epoch 4, Batch 8] loss: 0.075
+[Epoch 4, Batch 9] loss: 0.011
+[Epoch 4, Batch 10] loss: 0.036
+[Epoch 5, Batch 1] loss: 0.026
+[Epoch 5, Batch 2] loss: 0.010
+[Epoch 5, Batch 3] loss: 0.060
+[Epoch 5, Batch 4] loss: 0.213
+[Epoch 5, Batch 5] loss: 0.140
+[Epoch 5, Batch 6] loss: 0.023
+[Epoch 5, Batch 7] loss: 0.018
+[Epoch 5, Batch 8] loss: 0.024
+[Epoch 5, Batch 9] loss: 0.156
+[Epoch 5, Batch 10] loss: 0.020
+[Epoch 6, Batch 1] loss: 0.020
+[Epoch 6, Batch 2] loss: 0.020
+[Epoch 6, Batch 3] loss: 0.072
+[Epoch 6, Batch 4] loss: 0.004
+[Epoch 6, Batch 5] loss: 0.050
+[Epoch 6, Batch 6] loss: 0.063
+[Epoch 6, Batch 7] loss: 0.020
+[Epoch 6, Batch 8] loss: 0.091
+[Epoch 6, Batch 9] loss: 0.025
+[Epoch 6, Batch 10] loss: 0.001
+[Epoch 7, Batch 1] loss: 0.010
+[Epoch 7, Batch 2] loss: 0.023
+[Epoch 7, Batch 3] loss: 0.016
+[Epoch 7, Batch 4] loss: 0.009
+[Epoch 7, Batch 5] loss: 0.001
+[Epoch 7, Batch 6] loss: 0.000
+[Epoch 7, Batch 7] loss: 0.047
+[Epoch 7, Batch 8] loss: 0.022
+[Epoch 7, Batch 9] loss: 0.026
+[Epoch 7, Batch 10] loss: 0.046
+[Epoch 8, Batch 1] loss: 0.001
+[Epoch 8, Batch 2] loss: 0.001
+[Epoch 8, Batch 3] loss: 0.002
+[Epoch 8, Batch 4] loss: 0.023
+[Epoch 8, Batch 5] loss: 0.040
+[Epoch 8, Batch 6] loss: 0.001
+[Epoch 8, Batch 7] loss: 0.039
+[Epoch 8, Batch 8] loss: 0.005
+[Epoch 8, Batch 9] loss: 0.043
+[Epoch 8, Batch 10] loss: 0.014
+[Epoch 9, Batch 1] loss: 0.020
+[Epoch 9, Batch 2] loss: 0.013
+[Epoch 9, Batch 3] loss: 0.014
+[Epoch 9, Batch 4] loss: 0.006
+[Epoch 9, Batch 5] loss: 0.002
+[Epoch 9, Batch 6] loss: 0.021
+[Epoch 9, Batch 7] loss: 0.015
+[Epoch 9, Batch 8] loss: 0.024
+[Epoch 9, Batch 9] loss: 0.009
+[Epoch 9, Batch 10] loss: 0.001
+[Epoch 10, Batch 1] loss: 0.006
+[Epoch 10, Batch 2] loss: 0.019
+[Epoch 10, Batch 3] loss: 0.013
+[Epoch 10, Batch 4] loss: 0.018
+[Epoch 10, Batch 5] loss: 0.006
+[Epoch 10, Batch 6] loss: 0.004
+[Epoch 10, Batch 7] loss: 0.017
+[Epoch 10, Batch 8] loss: 0.006
+[Epoch 10, Batch 9] loss: 0.008
+[Epoch 10, Batch 10] loss: 0.001
+Test Accuracy for Label1: 75.00%
+Test F1 for Label1: 0.698
+Confusion Matrix for Label1:
+[[9 1 0]
+ [1 4 0]
+ [1 2 2]]
+Segmentation pixel accuracy: 55.67%
+Segmentation Dice for class 0: 0.008
+Segmentation Dice for class 1: 0.000
+Segmentation Dice for class 2: 0.716
+Segmentation macro Dice/F1: 0.241
+Segmentation confusion matrix:
+[[  1734      0   1424]
+ [  3796      0   2640]
+ [437008      0 556918]]
+Memory allocated:  29.27721071243286
+
+--- Fold 2/5 ---
+[Epoch 1, Batch 1] loss: 0.492
+[Epoch 1, Batch 2] loss: 2.198
+[Epoch 1, Batch 3] loss: 0.591
+[Epoch 1, Batch 4] loss: 0.272
+[Epoch 1, Batch 5] loss: 0.316
+[Epoch 1, Batch 6] loss: 0.303
+[Epoch 1, Batch 7] loss: 0.487
+[Epoch 1, Batch 8] loss: 0.223
+[Epoch 1, Batch 9] loss: 0.410
+[Epoch 1, Batch 10] loss: 0.477
+[Epoch 2, Batch 1] loss: 0.402
+[Epoch 2, Batch 2] loss: 0.161
+[Epoch 2, Batch 3] loss: 0.270
+[Epoch 2, Batch 4] loss: 0.371
+[Epoch 2, Batch 5] loss: 0.270
+[Epoch 2, Batch 6] loss: 0.062
+[Epoch 2, Batch 7] loss: 0.235
+[Epoch 2, Batch 8] loss: 0.176
+[Epoch 2, Batch 9] loss: 0.303
+[Epoch 2, Batch 10] loss: 0.149
+[Epoch 3, Batch 1] loss: 0.311
+[Epoch 3, Batch 2] loss: 0.149
+[Epoch 3, Batch 3] loss: 0.082
+[Epoch 3, Batch 4] loss: 0.104
+[Epoch 3, Batch 5] loss: 0.200
+[Epoch 3, Batch 6] loss: 0.132
+[Epoch 3, Batch 7] loss: 0.097
+[Epoch 3, Batch 8] loss: 0.170
+[Epoch 3, Batch 9] loss: 0.038
+[Epoch 3, Batch 10] loss: 0.069
+[Epoch 4, Batch 1] loss: 0.280
+[Epoch 4, Batch 2] loss: 0.105
+[Epoch 4, Batch 3] loss: 0.208
+[Epoch 4, Batch 4] loss: 0.121
+[Epoch 4, Batch 5] loss: 0.129
+[Epoch 4, Batch 6] loss: 0.022
+[Epoch 4, Batch 7] loss: 0.076
+[Epoch 4, Batch 8] loss: 0.040
+[Epoch 4, Batch 9] loss: 0.128
+[Epoch 4, Batch 10] loss: 0.038
+[Epoch 5, Batch 1] loss: 0.038
+[Epoch 5, Batch 2] loss: 0.015
+[Epoch 5, Batch 3] loss: 0.017
+[Epoch 5, Batch 4] loss: 0.029
+[Epoch 5, Batch 5] loss: 0.009
+[Epoch 5, Batch 6] loss: 0.028
+[Epoch 5, Batch 7] loss: 0.162
+[Epoch 5, Batch 8] loss: 0.003
+[Epoch 5, Batch 9] loss: 0.022
+[Epoch 5, Batch 10] loss: 0.007

@@ -1,0 +1,15 @@
+
+=== Trial 1: a=1.0, b=1.0 ===
+Memory allocated:  0.0
+
+--- Fold 1/5 ---
+[Epoch 1, Batch 1] loss: 0.355
+[Epoch 1, Batch 2] loss: 1.800
+[Epoch 1, Batch 3] loss: 0.106
+[Epoch 1, Batch 4] loss: 0.810
+[Epoch 1, Batch 5] loss: 0.457
+[Epoch 1, Batch 6] loss: 0.363
+[Epoch 1, Batch 7] loss: 0.066
+[Epoch 1, Batch 8] loss: 0.419
+[Epoch 1, Batch 9] loss: 0.302
+[Epoch 1, Batch 10] loss: 0.091
