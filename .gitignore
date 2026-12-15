@@ -4,3 +4,7 @@ saved/
 .venv/
 tests/
 ICLR*
+*.pyc
+*.pyo
+*.pyd
+__pycache__/

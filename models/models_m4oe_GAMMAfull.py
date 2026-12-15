@@ -850,8 +850,7 @@ class SoftMoEVisionTransformer_gammafull(nn.Module):
             x1_s = self.blocks1(x1)
             x2_s = [self.blocks2(s) for s in x2]
 
-        oct_token = torch.stack([s[:, 0, :] for s in x2_s], dim=1).mean(dim=1, keepdim=True)
-        fused = torch.cat((x1_s, oct_token), dim=1)
+        fused = torch.cat((x1, torch.stack(x2, dim=1).mean(dim=1)), dim=1)
         if self.grad_checkpointing and self.training and not torch.jit.is_scripting():
             x_task1, x_task2, tc_loss = torch.utils.checkpoint.checkpoint(
                 self.blocks, fused, use_reentrant=False
@@ -859,16 +858,17 @@ class SoftMoEVisionTransformer_gammafull(nn.Module):
         else:
             x_task1, x_task2, tc_loss = self.blocks(fused)
 
-        classification = torch.cat((
-            x_task1.mean(dim=1, keepdim=True),
-            x1_s.mean(dim=1, keepdim=True),
-        ), dim=1)
+        x2_s = torch.stack(x2_s, dim=1).mean(dim=1)
+        classification = torch.cat((x_task1, x1_s, x2_s), dim=1)
+        segmentation = torch.cat((x_task2, x1_s, x2_s), dim=1)
         if self.grad_checkpointing and self.training and not torch.jit.is_scripting():
             classification = torch.utils.checkpoint.checkpoint(self.blocks5, classification, use_reentrant=False)
+            segmentation = torch.utils.checkpoint.checkpoint(self.blocks5, segmentation, use_reentrant=False)
         else:
             classification = self.blocks5(classification)
+            segmentation = self.blocks5(segmentation)
 
-        return self.norm1(classification), self.norm2(x_task2[:, 1:x1_s.shape[1]]), tc_loss
+        return self.norm1(classification), self.norm2(segmentation[:, 1:x1.shape[1]]), tc_loss
 
     def forward_head_1(self, x: torch.Tensor, pre_logits: bool = False) -> torch.Tensor:
         """
@@ -889,7 +889,7 @@ class SoftMoEVisionTransformer_gammafull(nn.Module):
         return x if pre_logits else self.head1(x)
 
     def forward_head_2(self, x: torch.Tensor, image_size: tuple[int, int]) -> torch.Tensor:
-        """Decode fundus patch features into a binary cup logit map."""
+        """Decode fundus patch features into three-class segmentation logits."""
         patch_size = self.fundus.config.patch_size
         if isinstance(patch_size, int):
             patch_size = (patch_size, patch_size)

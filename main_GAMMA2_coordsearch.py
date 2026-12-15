@@ -138,13 +138,13 @@ class DiceFocalLoss(nn.Module):
 
     def __init__(self, gamma=2, alpha=None):
         super().__init__()
-        #self.dice = DiceLoss(mode='multiclass')
+        self.dice = DiceLoss(mode='multiclass')
         self.focal = FocalLoss(gamma=gamma, alpha=alpha)
 
     def forward(self, logits, target):
         #print("Dice loss:", self.dice(logits, target))
         #print("Focal loss:", self.focal(logits, target))
-        return self.focal(logits, target)
+        return self.dice(logits, target) + self.focal(logits, target)
 
 
 def train(model, train_loader, test_loader, 
@@ -398,7 +398,7 @@ def cross_validate(dataset, labels, args, save_path, num_classes, a, b):
     weights2 = 1 - np.array(distribution) / sum(distribution)
 
     criterion_1 = FocalLoss(gamma=2, alpha=torch.tensor(weights).float())
-    criterion_2 = DiceFocalLoss(gamma=4, alpha=torch.tensor(weights2).float())
+    criterion_2 = DiceFocalLoss(gamma=2, alpha=torch.tensor(weights2).float())
     optimizer = optim.AdamW(model.parameters(), lr=args.lr, weight_decay=args.weight_decay)
     scheduler = StepLR(optimizer, step_size=5, gamma=0.1)
 
