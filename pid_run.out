@@ -1,0 +1,318 @@
+RSNA cache ready: 18668 images in RSNA/v1/04c0fb9f50f9b175
+{'train': 5621, 'est': 2318, 'test': 1395} samples per split
+
+==================== density (4 classes) ====================
+Loading weights:   0%|          | 0/200 [00:00<?, ?it/s]Loading weights: 100%|██████████| 200/200 [00:00<00:00, 10851.88it/s]
+Training CC predictor for density
+    [CC epoch 1, batch 50/351] loss 0.953
+    [CC epoch 1, batch 100/351] loss 0.683
+    [CC epoch 1, batch 150/351] loss 0.701
+    [CC epoch 1, batch 200/351] loss 0.648
+    [CC epoch 1, batch 250/351] loss 0.584
+    [CC epoch 1, batch 300/351] loss 0.543
+    [CC epoch 1, batch 350/351] loss 0.558
+    [CC] epoch 1: held-out accuracy 70.49%  NLL 0.6704
+    [CC epoch 2, batch 50/351] loss 0.505
+    [CC epoch 2, batch 100/351] loss 0.485
+    [CC epoch 2, batch 150/351] loss 0.468
+    [CC epoch 2, batch 200/351] loss 0.481
+    [CC epoch 2, batch 250/351] loss 0.467
+    [CC epoch 2, batch 300/351] loss 0.523
+    [CC epoch 2, batch 350/351] loss 0.539
+    [CC] epoch 2: held-out accuracy 74.25%  NLL 0.5862
+    [CC epoch 3, batch 50/351] loss 0.351
+    [CC epoch 3, batch 100/351] loss 0.343
+    [CC epoch 3, batch 150/351] loss 0.392
+    [CC epoch 3, batch 200/351] loss 0.409
+    [CC epoch 3, batch 250/351] loss 0.430
+    [CC epoch 3, batch 300/351] loss 0.380
+    [CC epoch 3, batch 350/351] loss 0.365
+    [CC] epoch 3: held-out accuracy 76.27%  NLL 0.6150
+    [CC epoch 4, batch 50/351] loss 0.124
+    [CC epoch 4, batch 100/351] loss 0.222
+    [CC epoch 4, batch 150/351] loss 0.233
+    [CC epoch 4, batch 200/351] loss 0.214
+    [CC epoch 4, batch 250/351] loss 0.227
+    [CC epoch 4, batch 300/351] loss 0.245
+    [CC epoch 4, batch 350/351] loss 0.205
+    [CC] epoch 4: held-out accuracy 73.43%  NLL 0.9077
+    [CC epoch 5, batch 50/351] loss 0.075
+    [CC epoch 5, batch 100/351] loss 0.153
+    [CC epoch 5, batch 150/351] loss 0.123
+    [CC epoch 5, batch 200/351] loss 0.143
+    [CC epoch 5, batch 250/351] loss 0.173
+    [CC epoch 5, batch 300/351] loss 0.115
+    [CC epoch 5, batch 350/351] loss 0.145
+    [CC] epoch 5: held-out accuracy 72.61%  NLL 1.0284
+Allocated: 6.38 GB | Reserved: 18.78 GB | Peak: 15.94 GB
+Loading weights:   0%|          | 0/200 [00:00<?, ?it/s]Loading weights: 100%|██████████| 200/200 [00:00<00:00, 10127.13it/s]
+Training MLO predictor for density
+    [MLO epoch 1, batch 50/351] loss 0.975
+    [MLO epoch 1, batch 100/351] loss 0.656
+    [MLO epoch 1, batch 150/351] loss 0.701
+    [MLO epoch 1, batch 200/351] loss 0.605
+    [MLO epoch 1, batch 250/351] loss 0.606
+    [MLO epoch 1, batch 300/351] loss 0.540
+    [MLO epoch 1, batch 350/351] loss 0.554
+    [MLO] epoch 1: held-out accuracy 73.17%  NLL 0.5920
+    [MLO epoch 2, batch 50/351] loss 0.480
+    [MLO epoch 2, batch 100/351] loss 0.469
+    [MLO epoch 2, batch 150/351] loss 0.465
+    [MLO epoch 2, batch 200/351] loss 0.501
+    [MLO epoch 2, batch 250/351] loss 0.464
+    [MLO epoch 2, batch 300/351] loss 0.504
+    [MLO epoch 2, batch 350/351] loss 0.514
+    [MLO] epoch 2: held-out accuracy 72.99%  NLL 0.6089
+    [MLO epoch 3, batch 50/351] loss 0.352
+    [MLO epoch 3, batch 100/351] loss 0.300
+    [MLO epoch 3, batch 150/351] loss 0.310
+    [MLO epoch 3, batch 200/351] loss 0.357
+    [MLO epoch 3, batch 250/351] loss 0.399
+    [MLO epoch 3, batch 300/351] loss 0.334
+    [MLO epoch 3, batch 350/351] loss 0.338
+    [MLO] epoch 3: held-out accuracy 76.27%  NLL 0.6139
+    [MLO epoch 4, batch 50/351] loss 0.147
+    [MLO epoch 4, batch 100/351] loss 0.265
+    [MLO epoch 4, batch 150/351] loss 0.269
+    [MLO epoch 4, batch 200/351] loss 0.188
+    [MLO epoch 4, batch 250/351] loss 0.178
+    [MLO epoch 4, batch 300/351] loss 0.271
+    [MLO epoch 4, batch 350/351] loss 0.212
+    [MLO] epoch 4: held-out accuracy 72.99%  NLL 0.8236
+    [MLO epoch 5, batch 50/351] loss 0.091
+    [MLO epoch 5, batch 100/351] loss 0.100
+    [MLO epoch 5, batch 150/351] loss 0.139
+    [MLO epoch 5, batch 200/351] loss 0.096
+    [MLO epoch 5, batch 250/351] loss 0.186
+    [MLO epoch 5, batch 300/351] loss 0.128
+    [MLO epoch 5, batch 350/351] loss 0.163
+    [MLO] epoch 5: held-out accuracy 75.45%  NLL 0.8844
+Allocated: 6.39 GB | Reserved: 22.30 GB | Peak: 19.12 GB
+Loading weights:   0%|          | 0/200 [00:00<?, ?it/s]Loading weights: 100%|██████████| 200/200 [00:00<00:00, 9951.37it/s]
+Loading weights:   0%|          | 0/200 [00:00<?, ?it/s]Loading weights: 100%|██████████| 200/200 [00:00<00:00, 10522.46it/s]
+Training both predictor for density
+    [both epoch 1, batch 50/351] loss 0.934
+    [both epoch 1, batch 100/351] loss 0.606
+    [both epoch 1, batch 150/351] loss 0.639
+    [both epoch 1, batch 200/351] loss 0.570
+    [both epoch 1, batch 250/351] loss 0.624
+    [both epoch 1, batch 300/351] loss 0.554
+    [both epoch 1, batch 350/351] loss 0.530
+    [both] epoch 1: held-out accuracy 75.75%  NLL 0.5470
+    [both epoch 2, batch 50/351] loss 0.501
+    [both epoch 2, batch 100/351] loss 0.453
+    [both epoch 2, batch 150/351] loss 0.443
+    [both epoch 2, batch 200/351] loss 0.442
+    [both epoch 2, batch 250/351] loss 0.476
+    [both epoch 2, batch 300/351] loss 0.416
+    [both epoch 2, batch 350/351] loss 0.488
+    [both] epoch 2: held-out accuracy 75.67%  NLL 0.5580
+    [both epoch 3, batch 50/351] loss 0.336
+    [both epoch 3, batch 100/351] loss 0.289
+    [both epoch 3, batch 150/351] loss 0.322
+    [both epoch 3, batch 200/351] loss 0.294
+    [both epoch 3, batch 250/351] loss 0.376
+    [both epoch 3, batch 300/351] loss 0.320
+    [both epoch 3, batch 350/351] loss 0.399
+    [both] epoch 3: held-out accuracy 76.45%  NLL 0.5780
+    [both epoch 4, batch 50/351] loss 0.142
+    [both epoch 4, batch 100/351] loss 0.134
+    [both epoch 4, batch 150/351] loss 0.149
+    [both epoch 4, batch 200/351] loss 0.171
+    [both epoch 4, batch 250/351] loss 0.213
+    [both epoch 4, batch 300/351] loss 0.230
+    [both epoch 4, batch 350/351] loss 0.183
+    [both] epoch 4: held-out accuracy 75.97%  NLL 0.7664
+    [both epoch 5, batch 50/351] loss 0.104
+    [both epoch 5, batch 100/351] loss 0.042
+    [both epoch 5, batch 150/351] loss 0.061
+    [both epoch 5, batch 200/351] loss 0.096
+    [both epoch 5, batch 250/351] loss 0.128
+    [both epoch 5, batch 300/351] loss 0.073
+    [both epoch 5, batch 350/351] loss 0.142
+    [both] epoch 5: held-out accuracy 74.55%  NLL 0.8384
+Allocated: 9.32 GB | Reserved: 27.84 GB | Peak: 23.27 GB
+[CC] temperature 2.518  test accuracy 73.48%  test NLL 0.6421
+[MLO] temperature 2.329  test accuracy 73.48%  test NLL 0.6313
+[both] temperature 2.276  test accuracy 71.04%  test NLL 0.6359
+  estimator epoch 5: train Iq 0.6149  val Iq 0.6229 (best 0.6229)
+  estimator epoch 10: train Iq 0.6131  val Iq 0.6203 (best 0.6203)
+  estimator epoch 15: train Iq 0.6166  val Iq 0.6157 (best 0.6157)
+  estimator epoch 20: train Iq 0.6146  val Iq 0.6147 (best 0.6147)
+  estimator epoch 25: train Iq 0.6118  val Iq 0.6180 (best 0.6147)
+  estimator epoch 30: train Iq 0.6141  val Iq 0.6146 (best 0.6146)
+  estimator epoch 35: train Iq 0.6155  val Iq 0.6160 (best 0.6146)
+  estimator epoch 40: train Iq 0.6162  val Iq 0.6154 (best 0.6146)
+  estimator epoch 45: train Iq 0.6179  val Iq 0.6187 (best 0.6146)
+  estimator epoch 50: train Iq 0.6154  val Iq 0.6152 (best 0.6146)
+  estimator epoch 55: train Iq 0.6122  val Iq 0.6133 (best 0.6133)
+  estimator epoch 60: train Iq 0.6122  val Iq 0.6134 (best 0.6133)
+  estimator epoch 65: train Iq 0.6137  val Iq 0.6160 (best 0.6133)
+  estimator epoch 70: train Iq 0.6125  val Iq 0.6150 (best 0.6133)
+  estimator epoch 75: train Iq 0.6143  val Iq 0.6155 (best 0.6133)
+  estimator epoch 80: train Iq 0.6116  val Iq 0.6155 (best 0.6133)
+  estimator epoch 85: train Iq 0.6107  val Iq 0.6156 (best 0.6133)
+  estimator epoch 90: train Iq 0.6091  val Iq 0.6148 (best 0.6133)
+  estimator epoch 95: train Iq 0.6132  val Iq 0.6172 (best 0.6133)
+  estimator epoch 100: train Iq 0.6125  val Iq 0.6143 (best 0.6133)
+
+density: Ip=0.4701  Iq=0.6290  S=-0.1589 ± 0.0514 (95%) nats; I(Y;CC)=0.4639  I(Y;MLO)=0.4747
+
+==================== BIRADS (3 classes) ====================
+Loading weights:   0%|          | 0/200 [00:00<?, ?it/s]Loading weights: 100%|██████████| 200/200 [00:00<00:00, 10278.14it/s]
+Training CC predictor for BIRADS
+    [CC epoch 1, batch 50/351] loss 0.992
+    [CC epoch 1, batch 100/351] loss 0.873
+    [CC epoch 1, batch 150/351] loss 0.852
+    [CC epoch 1, batch 200/351] loss 0.830
+    [CC epoch 1, batch 250/351] loss 0.734
+    [CC epoch 1, batch 300/351] loss 0.795
+    [CC epoch 1, batch 350/351] loss 0.817
+    [CC] epoch 1: held-out accuracy 66.48%  NLL 0.7839
+    [CC epoch 2, batch 50/351] loss 0.816
+    [CC epoch 2, batch 100/351] loss 0.788
+    [CC epoch 2, batch 150/351] loss 0.779
+    [CC epoch 2, batch 200/351] loss 0.770
+    [CC epoch 2, batch 250/351] loss 0.739
+    [CC epoch 2, batch 300/351] loss 0.759
+    [CC epoch 2, batch 350/351] loss 0.753
+    [CC] epoch 2: held-out accuracy 66.82%  NLL 0.7803
+    [CC epoch 3, batch 50/351] loss 0.683
+    [CC epoch 3, batch 100/351] loss 0.683
+    [CC epoch 3, batch 150/351] loss 0.731
+    [CC epoch 3, batch 200/351] loss 0.729
+    [CC epoch 3, batch 250/351] loss 0.699
+    [CC epoch 3, batch 300/351] loss 0.718
+    [CC epoch 3, batch 350/351] loss 0.630
+    [CC] epoch 3: held-out accuracy 67.13%  NLL 0.8326
+    [CC epoch 4, batch 50/351] loss 0.557
+    [CC epoch 4, batch 100/351] loss 0.558
+    [CC epoch 4, batch 150/351] loss 0.568
+    [CC epoch 4, batch 200/351] loss 0.563
+    [CC epoch 4, batch 250/351] loss 0.598
+    [CC epoch 4, batch 300/351] loss 0.516
+    [CC epoch 4, batch 350/351] loss 0.525
+    [CC] epoch 4: held-out accuracy 62.60%  NLL 0.9412
+    [CC epoch 5, batch 50/351] loss 0.354
+    [CC epoch 5, batch 100/351] loss 0.324
+    [CC epoch 5, batch 150/351] loss 0.342
+    [CC epoch 5, batch 200/351] loss 0.334
+    [CC epoch 5, batch 250/351] loss 0.353
+    [CC epoch 5, batch 300/351] loss 0.352
+    [CC epoch 5, batch 350/351] loss 0.378
+    [CC] epoch 5: held-out accuracy 61.91%  NLL 1.0483
+Allocated: 6.39 GB | Reserved: 23.94 GB | Peak: 23.27 GB
+Loading weights:   0%|          | 0/200 [00:00<?, ?it/s]Loading weights: 100%|██████████| 200/200 [00:00<00:00, 9998.58it/s]
+Training MLO predictor for BIRADS
+    [MLO epoch 1, batch 50/351] loss 0.988
+    [MLO epoch 1, batch 100/351] loss 0.870
+    [MLO epoch 1, batch 150/351] loss 0.854
+    [MLO epoch 1, batch 200/351] loss 0.823
+    [MLO epoch 1, batch 250/351] loss 0.726
+    [MLO epoch 1, batch 300/351] loss 0.808
+    [MLO epoch 1, batch 350/351] loss 0.823
+    [MLO] epoch 1: held-out accuracy 66.35%  NLL 0.7894
+    [MLO epoch 2, batch 50/351] loss 0.836
+    [MLO epoch 2, batch 100/351] loss 0.803
+    [MLO epoch 2, batch 150/351] loss 0.781
+    [MLO epoch 2, batch 200/351] loss 0.780
+    [MLO epoch 2, batch 250/351] loss 0.743
+    [MLO epoch 2, batch 300/351] loss 0.749
+    [MLO epoch 2, batch 350/351] loss 0.753
+    [MLO] epoch 2: held-out accuracy 66.91%  NLL 0.7725
+    [MLO epoch 3, batch 50/351] loss 0.689
+    [MLO epoch 3, batch 100/351] loss 0.665
+    [MLO epoch 3, batch 150/351] loss 0.759
+    [MLO epoch 3, batch 200/351] loss 0.754
+    [MLO epoch 3, batch 250/351] loss 0.717
+    [MLO epoch 3, batch 300/351] loss 0.714
+    [MLO epoch 3, batch 350/351] loss 0.648
+    [MLO] epoch 3: held-out accuracy 67.08%  NLL 0.9607
+    [MLO epoch 4, batch 50/351] loss 0.584
+    [MLO epoch 4, batch 100/351] loss 0.559
+    [MLO epoch 4, batch 150/351] loss 0.586
+    [MLO epoch 4, batch 200/351] loss 0.551
+    [MLO epoch 4, batch 250/351] loss 0.551
+    [MLO epoch 4, batch 300/351] loss 0.535
+    [MLO epoch 4, batch 350/351] loss 0.519
+    [MLO] epoch 4: held-out accuracy 59.62%  NLL 0.9433
+    [MLO epoch 5, batch 50/351] loss 0.296
+    [MLO epoch 5, batch 100/351] loss 0.335
+    [MLO epoch 5, batch 150/351] loss 0.334
+    [MLO epoch 5, batch 200/351] loss 0.278
+    [MLO epoch 5, batch 250/351] loss 0.360
+    [MLO epoch 5, batch 300/351] loss 0.409
+    [MLO epoch 5, batch 350/351] loss 0.326
+    [MLO] epoch 5: held-out accuracy 61.17%  NLL 1.0672
+Allocated: 6.39 GB | Reserved: 18.77 GB | Peak: 23.27 GB
+Loading weights:   0%|          | 0/200 [00:00<?, ?it/s]Loading weights: 100%|██████████| 200/200 [00:00<00:00, 9849.37it/s]
+Loading weights:   0%|          | 0/200 [00:00<?, ?it/s]Loading weights: 100%|██████████| 200/200 [00:00<00:00, 9664.07it/s]
+Training both predictor for BIRADS
+    [both epoch 1, batch 50/351] loss 0.954
+    [both epoch 1, batch 100/351] loss 0.898
+    [both epoch 1, batch 150/351] loss 0.824
+    [both epoch 1, batch 200/351] loss 0.819
+    [both epoch 1, batch 250/351] loss 0.825
+    [both epoch 1, batch 300/351] loss 0.864
+    [both epoch 1, batch 350/351] loss 0.799
+    [both] epoch 1: held-out accuracy 66.35%  NLL 0.8496
+    [both epoch 2, batch 50/351] loss 0.737
+    [both epoch 2, batch 100/351] loss 0.843
+    [both epoch 2, batch 150/351] loss 0.833
+    [both epoch 2, batch 200/351] loss 0.812
+    [both epoch 2, batch 250/351] loss 0.800
+    [both epoch 2, batch 300/351] loss 0.811
+    [both epoch 2, batch 350/351] loss 0.777
+    [both] epoch 2: held-out accuracy 66.70%  NLL 0.7881
+    [both epoch 3, batch 50/351] loss 0.734
+    [both epoch 3, batch 100/351] loss 0.784
+    [both epoch 3, batch 150/351] loss 0.724
+    [both epoch 3, batch 200/351] loss 0.703
+    [both epoch 3, batch 250/351] loss 0.752
+    [both epoch 3, batch 300/351] loss 0.717
+    [both epoch 3, batch 350/351] loss 0.765
+    [both] epoch 3: held-out accuracy 66.70%  NLL 0.7738
+    [both epoch 4, batch 50/351] loss 0.648
+    [both epoch 4, batch 100/351] loss 0.646
+    [both epoch 4, batch 150/351] loss 0.686
+    [both epoch 4, batch 200/351] loss 0.688
+    [both epoch 4, batch 250/351] loss 0.624
+    [both epoch 4, batch 300/351] loss 0.658
+    [both epoch 4, batch 350/351] loss 0.663
+    [both] epoch 4: held-out accuracy 66.05%  NLL 0.7988
+    [both epoch 5, batch 50/351] loss 0.428
+    [both epoch 5, batch 100/351] loss 0.460
+    [both epoch 5, batch 150/351] loss 0.447
+    [both epoch 5, batch 200/351] loss 0.508
+    [both epoch 5, batch 250/351] loss 0.473
+    [both epoch 5, batch 300/351] loss 0.475
+    [both epoch 5, batch 350/351] loss 0.436
+    [both] epoch 5: held-out accuracy 67.17%  NLL 1.0256
+Allocated: 9.33 GB | Reserved: 27.85 GB | Peak: 23.28 GB
+[CC] temperature 2.273  test accuracy 64.23%  test NLL 0.8124
+[MLO] temperature 2.384  test accuracy 59.93%  test NLL 0.8507
+[both] temperature 2.285  test accuracy 66.16%  test NLL 0.7934
+  estimator epoch 5: train Iq 0.1595  val Iq 0.1329 (best 0.1329)
+  estimator epoch 10: train Iq 0.1583  val Iq 0.1342 (best 0.1329)
+  estimator epoch 15: train Iq 0.1611  val Iq 0.1340 (best 0.1329)
+  estimator epoch 20: train Iq 0.1613  val Iq 0.1324 (best 0.1324)
+  estimator epoch 25: train Iq 0.1581  val Iq 0.1342 (best 0.1324)
+  estimator epoch 30: train Iq 0.1609  val Iq 0.1354 (best 0.1324)
+  estimator epoch 35: train Iq 0.1592  val Iq 0.1336 (best 0.1324)
+  estimator epoch 40: train Iq 0.1595  val Iq 0.1328 (best 0.1324)
+  estimator epoch 45: train Iq 0.1612  val Iq 0.1330 (best 0.1324)
+  estimator epoch 50: train Iq 0.1589  val Iq 0.1327 (best 0.1324)
+  estimator epoch 55: train Iq 0.1611  val Iq 0.1322 (best 0.1322)
+  estimator epoch 60: train Iq 0.1598  val Iq 0.1326 (best 0.1322)
+  estimator epoch 65: train Iq 0.1598  val Iq 0.1320 (best 0.1320)
+  estimator epoch 70: train Iq 0.1577  val Iq 0.1322 (best 0.1320)
+  estimator epoch 75: train Iq 0.1593  val Iq 0.1322 (best 0.1320)
+  estimator epoch 80: train Iq 0.1593  val Iq 0.1325 (best 0.1320)
+  estimator epoch 85: train Iq 0.1596  val Iq 0.1336 (best 0.1320)
+  estimator epoch 90: train Iq 0.1591  val Iq 0.1329 (best 0.1320)
+  estimator epoch 95: train Iq 0.1619  val Iq 0.1332 (best 0.1320)
+  estimator epoch 100: train Iq 0.1585  val Iq 0.1322 (best 0.1320)
+
+BIRADS: Ip=0.0357  Iq=0.1518  S=-0.1161 ± 0.0242 (95%) nats; I(Y;CC)=0.0167  I(Y;MLO)=-0.0216
+Saved plot: ./rsna_pid_synergy.png
+Allocated: 4.68 GB | Reserved: 5.25 GB | Peak: 23.28 GB

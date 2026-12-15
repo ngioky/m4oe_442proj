@@ -1460,3 +1460,2617 @@ Segmentation confusion matrix:
 Memory allocated:  24.891068935394287
 
 --- Fold 2/5 ---
+Memory allocated:  0.0
+
+--- Fold 1/5 ---
+Step 1: glaucoma_loss=0.3442702889442444, tc_loss=-1.584233586982009e-07, total_loss=0.34427013993263245
+[Epoch 1, Batch 1] loss: 0.344
+Step 2: glaucoma_loss=1.7927066087722778, tc_loss=-1.1336428542563227e-07, total_loss=1.7927064895629883
+[Epoch 1, Batch 2] loss: 1.793
+Step 3: glaucoma_loss=0.09649220108985901, tc_loss=-5.3440464853338204e-08, total_loss=0.09649214893579483
+[Epoch 1, Batch 3] loss: 0.096
+Step 4: glaucoma_loss=0.7979849576950073, tc_loss=-2.3410052563122008e-08, total_loss=0.7979849576950073
+[Epoch 1, Batch 4] loss: 0.798
+Step 5: glaucoma_loss=0.4603898525238037, tc_loss=-2.502900997569668e-08, total_loss=0.4603898227214813
+[Epoch 1, Batch 5] loss: 0.460
+Step 6: glaucoma_loss=0.35641753673553467, tc_loss=-2.996410444211506e-08, total_loss=0.3564175069332123
+[Epoch 1, Batch 6] loss: 0.356
+Step 7: glaucoma_loss=0.05719930678606033, tc_loss=-1.467646626451824e-08, total_loss=0.05719929188489914
+[Epoch 1, Batch 7] loss: 0.057
+Step 8: glaucoma_loss=0.4182412028312683, tc_loss=-1.581831554631208e-08, total_loss=0.4182411730289459
+[Epoch 1, Batch 8] loss: 0.418
+Step 9: glaucoma_loss=0.294822096824646, tc_loss=-1.8166140591802105e-08, total_loss=0.2948220670223236
+[Epoch 1, Batch 9] loss: 0.295
+Step 10: glaucoma_loss=0.08855574578046799, tc_loss=-2.6383651174910485e-08, total_loss=0.0885557159781456
+[Epoch 1, Batch 10] loss: 0.089
+Step 11: glaucoma_loss=0.4271678328514099, tc_loss=-2.2869360805088948e-08, total_loss=0.4271678030490875
+[Epoch 2, Batch 1] loss: 0.427
+Step 12: glaucoma_loss=0.17413483560085297, tc_loss=-3.162798520861543e-08, total_loss=0.17413480579853058
+[Epoch 2, Batch 2] loss: 0.174
+Step 13: glaucoma_loss=0.30217352509498596, tc_loss=-1.7860456580365282e-08, total_loss=0.3021734952926636
+[Epoch 2, Batch 3] loss: 0.302
+Step 14: glaucoma_loss=0.10422468185424805, tc_loss=-1.6694754378931977e-08, total_loss=0.10422466695308685
+[Epoch 2, Batch 4] loss: 0.104
+Step 15: glaucoma_loss=0.06682896614074707, tc_loss=-2.6052094881379165e-08, total_loss=0.06682894378900528
+[Epoch 2, Batch 5] loss: 0.067
+Step 16: glaucoma_loss=0.5290170907974243, tc_loss=-1.6643369349367276e-08, total_loss=0.5290170907974243
+[Epoch 2, Batch 6] loss: 0.529
+Step 17: glaucoma_loss=0.20990952849388123, tc_loss=-1.2036488783451206e-08, total_loss=0.20990951359272003
+[Epoch 2, Batch 7] loss: 0.210
+Step 18: glaucoma_loss=0.12390519678592682, tc_loss=-2.374550547301624e-08, total_loss=0.12390517443418503
+[Epoch 2, Batch 8] loss: 0.124
+Step 19: glaucoma_loss=0.15198443830013275, tc_loss=-5.205739483926664e-09, total_loss=0.15198443830013275
+[Epoch 2, Batch 9] loss: 0.152
+Step 20: glaucoma_loss=0.22510336339473724, tc_loss=-2.244483283675436e-08, total_loss=0.22510333359241486
+[Epoch 2, Batch 10] loss: 0.225
+Step 21: glaucoma_loss=0.1161045953631401, tc_loss=-8.369162429744393e-09, total_loss=0.11610458791255951
+[Epoch 3, Batch 1] loss: 0.116
+Step 22: glaucoma_loss=0.29789331555366516, tc_loss=-1.7251727513212247e-08, total_loss=0.2978932857513428
+[Epoch 3, Batch 2] loss: 0.298
+Step 23: glaucoma_loss=0.06850908696651459, tc_loss=-3.128521370854287e-08, total_loss=0.0685090571641922
+[Epoch 3, Batch 3] loss: 0.069
+Step 24: glaucoma_loss=0.03781840205192566, tc_loss=-1.5100661698852492e-08, total_loss=0.037818387150764465
+[Epoch 3, Batch 4] loss: 0.038
+Step 25: glaucoma_loss=0.02877594530582428, tc_loss=-1.7696542897738254e-08, total_loss=0.028775926679372787
+[Epoch 3, Batch 5] loss: 0.029
+Step 26: glaucoma_loss=0.123495914041996, tc_loss=-2.4407219711974905e-08, total_loss=0.12349589169025421
+[Epoch 3, Batch 6] loss: 0.123
+Step 27: glaucoma_loss=0.04938201233744621, tc_loss=-1.4261368619372662e-08, total_loss=0.04938199743628502
+[Epoch 3, Batch 7] loss: 0.049
+Step 28: glaucoma_loss=0.09626568853855133, tc_loss=-2.1114611570283162e-08, total_loss=0.09626566618680954
+[Epoch 3, Batch 8] loss: 0.096
+Step 29: glaucoma_loss=0.247226744890213, tc_loss=-1.7528060425320292e-08, total_loss=0.24722672998905182
+[Epoch 3, Batch 9] loss: 0.247
+Step 30: glaucoma_loss=0.12006771564483643, tc_loss=-1.405886251859556e-08, total_loss=0.12006770074367523
+[Epoch 3, Batch 10] loss: 0.120
+Step 31: glaucoma_loss=0.03835415467619896, tc_loss=-1.7675301933195443e-08, total_loss=0.03835413604974747
+[Epoch 4, Batch 1] loss: 0.038
+Step 32: glaucoma_loss=0.040554650127887726, tc_loss=-1.873889914350002e-08, total_loss=0.040554631501436234
+[Epoch 4, Batch 2] loss: 0.041
+Step 33: glaucoma_loss=0.012642597779631615, tc_loss=-7.659096468159987e-09, total_loss=0.012642590329051018
+[Epoch 4, Batch 3] loss: 0.013
+Step 34: glaucoma_loss=0.012510164640843868, tc_loss=-2.410195349966671e-08, total_loss=0.012510140426456928
+[Epoch 4, Batch 4] loss: 0.013
+Step 35: glaucoma_loss=0.017729908227920532, tc_loss=-2.5312405682598185e-08, total_loss=0.017729882150888443
+[Epoch 4, Batch 5] loss: 0.018
+Step 36: glaucoma_loss=0.2953031659126282, tc_loss=-2.1962836171951497e-08, total_loss=0.2953031361103058
+[Epoch 4, Batch 6] loss: 0.295
+Step 37: glaucoma_loss=0.15012694895267487, tc_loss=-2.3864566855991144e-08, total_loss=0.15012691915035248
+[Epoch 4, Batch 7] loss: 0.150
+Step 38: glaucoma_loss=0.07536612451076508, tc_loss=-1.6050233853093233e-08, total_loss=0.07536610960960388
+[Epoch 4, Batch 8] loss: 0.075
+Step 39: glaucoma_loss=0.011185240000486374, tc_loss=-2.0926394483922196e-08, total_loss=0.011185219511389732
+[Epoch 4, Batch 9] loss: 0.011
+Step 40: glaucoma_loss=0.03607983887195587, tc_loss=-3.34843974769683e-08, total_loss=0.036079805344343185
+[Epoch 4, Batch 10] loss: 0.036
+Step 41: glaucoma_loss=0.02555212937295437, tc_loss=-3.546364553130843e-08, total_loss=0.025552093982696533
+[Epoch 5, Batch 1] loss: 0.026
+Step 42: glaucoma_loss=0.010245660319924355, tc_loss=-3.2256241411232625e-08, total_loss=0.010245627723634243
+[Epoch 5, Batch 2] loss: 0.010
+Step 43: glaucoma_loss=0.059537120163440704, tc_loss=-2.6757354021356152e-08, total_loss=0.059537094086408615
+[Epoch 5, Batch 3] loss: 0.060
+Step 44: glaucoma_loss=0.2127383053302765, tc_loss=-2.718546454616444e-08, total_loss=0.2127382755279541
+[Epoch 5, Batch 4] loss: 0.213
+Step 45: glaucoma_loss=0.13997399806976318, tc_loss=-3.779022108574282e-08, total_loss=0.1399739533662796
+[Epoch 5, Batch 5] loss: 0.140
+Step 46: glaucoma_loss=0.022406069561839104, tc_loss=-2.518666235573619e-08, total_loss=0.022406043484807014
+[Epoch 5, Batch 6] loss: 0.022
+Step 47: glaucoma_loss=0.017542563378810883, tc_loss=-4.737349286187964e-08, total_loss=0.017542516812682152
+[Epoch 5, Batch 7] loss: 0.018
+Step 48: glaucoma_loss=0.023653777316212654, tc_loss=-4.9334374807585846e-08, total_loss=0.023653728887438774
+[Epoch 5, Batch 8] loss: 0.024
+Step 49: glaucoma_loss=0.15609899163246155, tc_loss=-2.8296781806602667e-08, total_loss=0.15609896183013916
+[Epoch 5, Batch 9] loss: 0.156
+Step 50: glaucoma_loss=0.0202874056994915, tc_loss=-2.6168541467086472e-08, total_loss=0.02028737962245941
+[Epoch 5, Batch 10] loss: 0.020
+Step 51: glaucoma_loss=0.02048054151237011, tc_loss=-5.684958068741253e-08, total_loss=0.020480483770370483
+[Epoch 6, Batch 1] loss: 0.020
+Step 52: glaucoma_loss=0.01996680162847042, tc_loss=-3.951168991989107e-08, total_loss=0.019966762512922287
+[Epoch 6, Batch 2] loss: 0.020
+Step 53: glaucoma_loss=0.07149676978588104, tc_loss=-4.610799351212336e-08, total_loss=0.07149672508239746
+[Epoch 6, Batch 3] loss: 0.071
+Step 54: glaucoma_loss=0.0035506526473909616, tc_loss=-1.4519595481488069e-08, total_loss=0.003550638211891055
+[Epoch 6, Batch 4] loss: 0.004
+Step 55: glaucoma_loss=0.05033160746097565, tc_loss=-1.9201236511889876e-08, total_loss=0.050331588834524155
+[Epoch 6, Batch 5] loss: 0.050
+Step 56: glaucoma_loss=0.0625007376074791, tc_loss=-3.3572106872270524e-08, total_loss=0.06250070035457611
+[Epoch 6, Batch 6] loss: 0.063
+Step 57: glaucoma_loss=0.01981659233570099, tc_loss=-2.8967087928322145e-08, total_loss=0.0198165625333786
+[Epoch 6, Batch 7] loss: 0.020
+Step 58: glaucoma_loss=0.09028955549001694, tc_loss=-1.700257996617438e-08, total_loss=0.09028954058885574
+[Epoch 6, Batch 8] loss: 0.090
+Step 59: glaucoma_loss=0.024970173835754395, tc_loss=-3.9171342791632926e-08, total_loss=0.02497013472020626
+[Epoch 6, Batch 9] loss: 0.025
+Step 60: glaucoma_loss=0.0008083133725449443, tc_loss=-2.6187004209532462e-08, total_loss=0.0008082871790975332
+[Epoch 6, Batch 10] loss: 0.001
+Step 61: glaucoma_loss=0.010474110022187233, tc_loss=-2.3915296765153473e-08, total_loss=0.010474085807800293
+[Epoch 7, Batch 1] loss: 0.010
+Step 62: glaucoma_loss=0.02323545701801777, tc_loss=-4.5738607923340174e-08, total_loss=0.023235410451889038
+[Epoch 7, Batch 2] loss: 0.023
+Step 63: glaucoma_loss=0.015825387090444565, tc_loss=-3.8505322663695554e-08, total_loss=0.01582534797489643
+[Epoch 7, Batch 3] loss: 0.016
+Step 64: glaucoma_loss=0.008928459137678146, tc_loss=-3.150724694478413e-08, total_loss=0.00892842747271061
+[Epoch 7, Batch 4] loss: 0.009
+Step 65: glaucoma_loss=0.001046959892846644, tc_loss=-3.949201072828146e-08, total_loss=0.0010469204280525446
+[Epoch 7, Batch 5] loss: 0.001
+Step 66: glaucoma_loss=0.0003775434452109039, tc_loss=-4.8114429773704614e-08, total_loss=0.0003774953365791589
+[Epoch 7, Batch 6] loss: 0.000
+Step 67: glaucoma_loss=0.04733658209443092, tc_loss=-2.9287500069585805e-08, total_loss=0.047336552292108536
+[Epoch 7, Batch 7] loss: 0.047
+Step 68: glaucoma_loss=0.02182164415717125, tc_loss=-2.361586979304775e-08, total_loss=0.02182161994278431
+[Epoch 7, Batch 8] loss: 0.022
+Step 69: glaucoma_loss=0.02553343027830124, tc_loss=-3.484400963316148e-08, total_loss=0.025533394888043404
+[Epoch 7, Batch 9] loss: 0.026
+Step 70: glaucoma_loss=0.04569125548005104, tc_loss=-4.61622107650328e-08, total_loss=0.04569121077656746
+[Epoch 7, Batch 10] loss: 0.046
+Step 71: glaucoma_loss=0.0012646918185055256, tc_loss=-4.1732650402082075e-08, total_loss=0.0012646501418203115
+[Epoch 8, Batch 1] loss: 0.001
+Step 72: glaucoma_loss=0.0013983866665512323, tc_loss=-2.7882074959961757e-08, total_loss=0.0013983587268739939
+[Epoch 8, Batch 2] loss: 0.001
+Step 73: glaucoma_loss=0.0018890658393502235, tc_loss=-4.994834057470143e-08, total_loss=0.0018890158971771598
+[Epoch 8, Batch 3] loss: 0.002
+Step 74: glaucoma_loss=0.02269093692302704, tc_loss=-4.0800051692713174e-08, total_loss=0.022690895944833755
+[Epoch 8, Batch 4] loss: 0.023
+Step 75: glaucoma_loss=0.04045761376619339, tc_loss=-3.02922416040019e-08, total_loss=0.040457583963871
+[Epoch 8, Batch 5] loss: 0.040
+Step 76: glaucoma_loss=0.0005395589978434145, tc_loss=-4.261489152668219e-08, total_loss=0.0005395163898356259
+[Epoch 8, Batch 6] loss: 0.001
+Step 77: glaucoma_loss=0.03877482935786247, tc_loss=-3.1911571340970116e-08, total_loss=0.038774795830249786
+[Epoch 8, Batch 7] loss: 0.039
+Step 78: glaucoma_loss=0.004706324078142643, tc_loss=-3.122025304946874e-08, total_loss=0.004706292878836393
+[Epoch 8, Batch 8] loss: 0.005
+Step 79: glaucoma_loss=0.04264146834611893, tc_loss=-1.810815604130767e-08, total_loss=0.042641449719667435
+[Epoch 8, Batch 9] loss: 0.043
+Step 80: glaucoma_loss=0.014113791286945343, tc_loss=-4.459571414372477e-08, total_loss=0.014113746583461761
+[Epoch 8, Batch 10] loss: 0.014
+Step 81: glaucoma_loss=0.019838059321045876, tc_loss=-4.894595804216806e-08, total_loss=0.019838010892271996
+[Epoch 9, Batch 1] loss: 0.020
+Step 82: glaucoma_loss=0.012987464666366577, tc_loss=-3.5673923548529276e-08, total_loss=0.012987429276108742
+[Epoch 9, Batch 2] loss: 0.013
+Step 83: glaucoma_loss=0.013630500063300133, tc_loss=-1.872240602551756e-08, total_loss=0.01363048143684864
+[Epoch 9, Batch 3] loss: 0.014
+Step 84: glaucoma_loss=0.005794241558760405, tc_loss=-1.6509157774180493e-08, total_loss=0.005794225260615349
+[Epoch 9, Batch 4] loss: 0.006
+Step 85: glaucoma_loss=0.0020384942181408405, tc_loss=-2.691451186365157e-08, total_loss=0.0020384672097861767
+[Epoch 9, Batch 5] loss: 0.002
+Step 86: glaucoma_loss=0.020502924919128418, tc_loss=-2.0964455416105922e-08, total_loss=0.020502904430031776
+[Epoch 9, Batch 6] loss: 0.021
+Step 87: glaucoma_loss=0.014887453988194466, tc_loss=-3.559699166544306e-08, total_loss=0.01488741859793663
+[Epoch 9, Batch 7] loss: 0.015
+Step 88: glaucoma_loss=0.024015367031097412, tc_loss=-2.9843363336112816e-08, total_loss=0.024015337228775024
+[Epoch 9, Batch 8] loss: 0.024
+Step 89: glaucoma_loss=0.00893423706293106, tc_loss=-4.907260517938994e-08, total_loss=0.008934187702834606
+[Epoch 9, Batch 9] loss: 0.009
+Step 90: glaucoma_loss=0.0007093612221069634, tc_loss=-3.3063759019569264e-08, total_loss=0.0007093281601555645
+[Epoch 9, Batch 10] loss: 0.001
+Step 91: glaucoma_loss=0.006314480677247047, tc_loss=-3.610691692301771e-08, total_loss=0.006314444355666637
+[Epoch 10, Batch 1] loss: 0.006
+Step 92: glaucoma_loss=0.018760371953248978, tc_loss=-2.6418518928039703e-08, total_loss=0.01876034587621689
+[Epoch 10, Batch 2] loss: 0.019
+Step 93: glaucoma_loss=0.013236647471785545, tc_loss=-4.756720102250256e-08, total_loss=0.01323659997433424
+[Epoch 10, Batch 3] loss: 0.013
+Step 94: glaucoma_loss=0.018258504569530487, tc_loss=-1.4205537013367576e-08, total_loss=0.018258489668369293
+[Epoch 10, Batch 4] loss: 0.018
+Step 95: glaucoma_loss=0.006450236774981022, tc_loss=-3.753245323423471e-08, total_loss=0.00645019905641675
+[Epoch 10, Batch 5] loss: 0.006
+Step 96: glaucoma_loss=0.003831184469163418, tc_loss=-4.741284556075698e-08, total_loss=0.0038311369717121124
+[Epoch 10, Batch 6] loss: 0.004
+Step 97: glaucoma_loss=0.01659255102276802, tc_loss=-2.7064311325375458e-08, total_loss=0.016592523083090782
+[Epoch 10, Batch 7] loss: 0.017
+Step 98: glaucoma_loss=0.0056975604966282845, tc_loss=-3.086728384005255e-08, total_loss=0.005697529762983322
+[Epoch 10, Batch 8] loss: 0.006
+Step 99: glaucoma_loss=0.008343703113496304, tc_loss=-3.902415244283475e-08, total_loss=0.00834366399794817
+[Epoch 10, Batch 9] loss: 0.008
+Step 100: glaucoma_loss=0.0012208205880597234, tc_loss=-2.89070527514923e-08, total_loss=0.0012207917170599103
+[Epoch 10, Batch 10] loss: 0.001
+glaucoma accuracy: 75.00%
+glaucoma macro F1/Dice: 0.698
+glaucoma confusion matrix:
+[[9 1 0]
+ [1 4 0]
+ [1 2 2]]
+Memory allocated:  24.96657705307007
+
+--- Fold 2/5 ---
+Step 1: glaucoma_loss=0.49243849515914917, tc_loss=-6.160830707813148e-08, total_loss=0.4924384355545044
+[Epoch 1, Batch 1] loss: 0.492
+Step 2: glaucoma_loss=2.198206901550293, tc_loss=-6.980110356380465e-08, total_loss=2.198206901550293
+[Epoch 1, Batch 2] loss: 2.198
+Step 3: glaucoma_loss=0.5907385945320129, tc_loss=-1.2045918538206024e-07, total_loss=0.5907384753227234
+[Epoch 1, Batch 3] loss: 0.591
+Step 4: glaucoma_loss=0.2716279923915863, tc_loss=-4.342667523360433e-08, total_loss=0.2716279625892639
+[Epoch 1, Batch 4] loss: 0.272
+Step 5: glaucoma_loss=0.3162371814250946, tc_loss=-5.3890454410066015e-08, total_loss=0.31623712182044983
+[Epoch 1, Batch 5] loss: 0.316
+Step 6: glaucoma_loss=0.3027570843696594, tc_loss=-3.7697719790230624e-08, total_loss=0.30275705456733704
+[Epoch 1, Batch 6] loss: 0.303
+Step 7: glaucoma_loss=0.48726844787597656, tc_loss=-4.813708756046254e-08, total_loss=0.4872683882713318
+[Epoch 1, Batch 7] loss: 0.487
+Step 8: glaucoma_loss=0.22241045534610748, tc_loss=-4.5449849039869154e-08, total_loss=0.2224104106426239
+[Epoch 1, Batch 8] loss: 0.222
+Step 9: glaucoma_loss=0.41091352701187134, tc_loss=-5.4693282436346637e-08, total_loss=0.41091346740722656
+[Epoch 1, Batch 9] loss: 0.411
+Step 10: glaucoma_loss=0.47764870524406433, tc_loss=-3.886056276769523e-08, total_loss=0.47764867544174194
+[Epoch 1, Batch 10] loss: 0.478
+Step 11: glaucoma_loss=0.4020211696624756, tc_loss=-1.95802357438879e-08, total_loss=0.4020211398601532
+[Epoch 2, Batch 1] loss: 0.402
+Step 12: glaucoma_loss=0.16081169247627258, tc_loss=-4.070047339155281e-08, total_loss=0.160811647772789
+[Epoch 2, Batch 2] loss: 0.161
+Step 13: glaucoma_loss=0.269818514585495, tc_loss=-2.7699337579178974e-08, total_loss=0.2698184847831726
+[Epoch 2, Batch 3] loss: 0.270
+Step 14: glaucoma_loss=0.3711282014846802, tc_loss=-4.755355575980502e-08, total_loss=0.3711281418800354
+[Epoch 2, Batch 4] loss: 0.371
+Step 15: glaucoma_loss=0.2704755961894989, tc_loss=-5.296975587043562e-08, total_loss=0.2704755365848541
+[Epoch 2, Batch 5] loss: 0.270
+Step 16: glaucoma_loss=0.06215118616819382, tc_loss=-6.888624852763314e-08, total_loss=0.062151119112968445
+[Epoch 2, Batch 6] loss: 0.062
+Step 17: glaucoma_loss=0.235524982213974, tc_loss=-6.582079663530749e-08, total_loss=0.23552492260932922
+[Epoch 2, Batch 7] loss: 0.236
+Step 18: glaucoma_loss=0.17371007800102234, tc_loss=-3.531435766035429e-08, total_loss=0.17371004819869995
+[Epoch 2, Batch 8] loss: 0.174
+Step 19: glaucoma_loss=0.30020877718925476, tc_loss=-4.429865612110007e-08, total_loss=0.3002087473869324
+[Epoch 2, Batch 9] loss: 0.300
+Step 20: glaucoma_loss=0.14929699897766113, tc_loss=-4.309306405048119e-08, total_loss=0.14929695427417755
+[Epoch 2, Batch 10] loss: 0.149
+Step 21: glaucoma_loss=0.3117859363555908, tc_loss=-4.662496166929486e-08, total_loss=0.31178587675094604
+[Epoch 3, Batch 1] loss: 0.312
+Step 22: glaucoma_loss=0.1497376412153244, tc_loss=-4.9279145741820686e-08, total_loss=0.14973759651184082
+[Epoch 3, Batch 2] loss: 0.150
+Step 23: glaucoma_loss=0.0814298689365387, tc_loss=-3.2196481924984255e-08, total_loss=0.08142983913421631
+[Epoch 3, Batch 3] loss: 0.081
+Step 24: glaucoma_loss=0.1036694198846817, tc_loss=-5.008368475500902e-08, total_loss=0.10366936773061752
+[Epoch 3, Batch 4] loss: 0.104
+Step 25: glaucoma_loss=0.1990078091621399, tc_loss=-3.999684281552618e-08, total_loss=0.1990077644586563
+[Epoch 3, Batch 5] loss: 0.199
+Step 26: glaucoma_loss=0.13171575963497162, tc_loss=-6.419579676730792e-08, total_loss=0.13171570003032684
+[Epoch 3, Batch 6] loss: 0.132
+Step 27: glaucoma_loss=0.0955977514386177, tc_loss=-7.620866426805151e-08, total_loss=0.09559767693281174
+[Epoch 3, Batch 7] loss: 0.096
+Step 28: glaucoma_loss=0.16903436183929443, tc_loss=-6.869905746498262e-08, total_loss=0.16903428733348846
+[Epoch 3, Batch 8] loss: 0.169
+Step 29: glaucoma_loss=0.038044579327106476, tc_loss=-8.696453051015852e-08, total_loss=0.03804449364542961
+[Epoch 3, Batch 9] loss: 0.038
+Step 30: glaucoma_loss=0.06843791157007217, tc_loss=-9.669456630945206e-08, total_loss=0.06843781471252441
+[Epoch 3, Batch 10] loss: 0.068
+Step 31: glaucoma_loss=0.279365599155426, tc_loss=-5.058099077359657e-08, total_loss=0.27936553955078125
+[Epoch 4, Batch 1] loss: 0.279
+Step 32: glaucoma_loss=0.10436174273490906, tc_loss=-9.312809083894536e-08, total_loss=0.1043616533279419
+[Epoch 4, Batch 2] loss: 0.104
+Step 33: glaucoma_loss=0.20672735571861267, tc_loss=-9.694830396256294e-08, total_loss=0.20672725141048431
+[Epoch 4, Batch 3] loss: 0.207
+Step 34: glaucoma_loss=0.11944080889225006, tc_loss=-1.1338994454490603e-07, total_loss=0.11944069713354111
+[Epoch 4, Batch 4] loss: 0.119
+Step 35: glaucoma_loss=0.12875966727733612, tc_loss=-1.1928125331905903e-07, total_loss=0.12875954806804657
+[Epoch 4, Batch 5] loss: 0.129
+Step 36: glaucoma_loss=0.022144047543406487, tc_loss=-1.0599992492643651e-07, total_loss=0.02214394137263298
+[Epoch 4, Batch 6] loss: 0.022
+Step 37: glaucoma_loss=0.07434062659740448, tc_loss=-1.1972326774412068e-07, total_loss=0.07434050738811493
+[Epoch 4, Batch 7] loss: 0.074
+Step 38: glaucoma_loss=0.040431637316942215, tc_loss=-1.0733555200204137e-07, total_loss=0.04043152928352356
+[Epoch 4, Batch 8] loss: 0.040
+Step 39: glaucoma_loss=0.12750214338302612, tc_loss=-9.903191084958962e-08, total_loss=0.12750203907489777
+[Epoch 4, Batch 9] loss: 0.128
+Step 40: glaucoma_loss=0.03754611685872078, tc_loss=-1.0876802889470128e-07, total_loss=0.037546008825302124
+[Epoch 4, Batch 10] loss: 0.038
+Step 41: glaucoma_loss=0.03830140084028244, tc_loss=-8.748984896556068e-08, total_loss=0.038301315158605576
+[Epoch 5, Batch 1] loss: 0.038
+Step 42: glaucoma_loss=0.014516728930175304, tc_loss=-9.602719046597486e-08, total_loss=0.014516633003950119
+[Epoch 5, Batch 2] loss: 0.015
+Step 43: glaucoma_loss=0.01735631935298443, tc_loss=-7.64056721891393e-08, total_loss=0.01735624298453331
+[Epoch 5, Batch 3] loss: 0.017
+Step 44: glaucoma_loss=0.029066700488328934, tc_loss=-1.2130494724260644e-07, total_loss=0.029066579416394234
+[Epoch 5, Batch 4] loss: 0.029
+Step 45: glaucoma_loss=0.009212898090481758, tc_loss=-6.656661071247072e-08, total_loss=0.00921283196657896
+[Epoch 5, Batch 5] loss: 0.009
+Step 46: glaucoma_loss=0.028505723923444748, tc_loss=-7.990627182152821e-08, total_loss=0.02850564382970333
+[Epoch 5, Batch 6] loss: 0.029
+Step 47: glaucoma_loss=0.1607254445552826, tc_loss=-6.69941528030904e-08, total_loss=0.16072538495063782
+[Epoch 5, Batch 7] loss: 0.161
+Step 48: glaucoma_loss=0.0032992286141961813, tc_loss=-9.192643801725353e-08, total_loss=0.003299136646091938
+[Epoch 5, Batch 8] loss: 0.003
+Step 49: glaucoma_loss=0.022233296185731888, tc_loss=-9.771174518391491e-08, total_loss=0.022233199328184128
+[Epoch 5, Batch 9] loss: 0.022
+Step 50: glaucoma_loss=0.007290641777217388, tc_loss=-1.0076855687657372e-07, total_loss=0.00729054119437933
+[Epoch 5, Batch 10] loss: 0.007
+Step 51: glaucoma_loss=0.013624905608594418, tc_loss=-7.889480002631899e-08, total_loss=0.013624826446175575
+[Epoch 6, Batch 1] loss: 0.014
+Step 52: glaucoma_loss=0.014351299963891506, tc_loss=-1.0554456366662635e-07, total_loss=0.014351194724440575
+[Epoch 6, Batch 2] loss: 0.014
+Step 53: glaucoma_loss=0.0808265283703804, tc_loss=-1.0553401352808578e-07, total_loss=0.08082642406225204
+[Epoch 6, Batch 3] loss: 0.081
+Step 54: glaucoma_loss=0.06266264617443085, tc_loss=-1.0218150237051304e-07, total_loss=0.06266254186630249
+[Epoch 6, Batch 4] loss: 0.063
+Step 55: glaucoma_loss=0.11263133585453033, tc_loss=-1.2959509376742062e-07, total_loss=0.11263120919466019
+[Epoch 6, Batch 5] loss: 0.113
+Step 56: glaucoma_loss=0.02245662361383438, tc_loss=-9.732907528814395e-08, total_loss=0.02245652675628662
+[Epoch 6, Batch 6] loss: 0.022
+Step 57: glaucoma_loss=0.002500806236639619, tc_loss=-8.634237929072698e-08, total_loss=0.0025007198564708233
+[Epoch 6, Batch 7] loss: 0.003
+Step 58: glaucoma_loss=0.00828047376126051, tc_loss=-9.514880048300257e-08, total_loss=0.008280378766357899
+[Epoch 6, Batch 8] loss: 0.008
+Step 59: glaucoma_loss=0.006333442404866219, tc_loss=-9.062442813956295e-08, total_loss=0.0063333516009151936
+[Epoch 6, Batch 9] loss: 0.006
+Step 60: glaucoma_loss=0.004917528480291367, tc_loss=-8.962246056398726e-08, total_loss=0.0049174390733242035
+[Epoch 6, Batch 10] loss: 0.005
+Step 61: glaucoma_loss=0.02085198275744915, tc_loss=-1.2873365449195262e-07, total_loss=0.020851854234933853
+[Epoch 7, Batch 1] loss: 0.021
+Step 62: glaucoma_loss=0.003736088052392006, tc_loss=-8.124118267005542e-08, total_loss=0.0037360067944973707
+[Epoch 7, Batch 2] loss: 0.004
+Step 63: glaucoma_loss=0.04109388589859009, tc_loss=-1.1704794360412053e-07, total_loss=0.041093770414590836
+[Epoch 7, Batch 3] loss: 0.041
+Step 64: glaucoma_loss=0.014946890994906425, tc_loss=-9.863795185083292e-08, total_loss=0.014946792274713516
+[Epoch 7, Batch 4] loss: 0.015
+Step 65: glaucoma_loss=0.013485969044268131, tc_loss=-8.352865279448452e-08, total_loss=0.013485885225236416
+[Epoch 7, Batch 5] loss: 0.013
+Step 66: glaucoma_loss=0.027106735855340958, tc_loss=-8.647258482596954e-08, total_loss=0.027106650173664093
+[Epoch 7, Batch 6] loss: 0.027
+Step 67: glaucoma_loss=0.003919442184269428, tc_loss=-9.486233807365353e-08, total_loss=0.0039193471893668175
+[Epoch 7, Batch 7] loss: 0.004
+Step 68: glaucoma_loss=0.006311580538749695, tc_loss=-1.0658566225174582e-07, total_loss=0.006311473902314901
+[Epoch 7, Batch 8] loss: 0.006
+Step 69: glaucoma_loss=0.03275895118713379, tc_loss=-7.256705885083649e-08, total_loss=0.03275888040661812
+[Epoch 7, Batch 9] loss: 0.033
+Step 70: glaucoma_loss=0.003165121888741851, tc_loss=-1.0359515272284626e-07, total_loss=0.003165018279105425
+[Epoch 7, Batch 10] loss: 0.003
+Step 71: glaucoma_loss=0.03985195606946945, tc_loss=-9.459928378419137e-08, total_loss=0.03985186293721199
+[Epoch 8, Batch 1] loss: 0.040
+Step 72: glaucoma_loss=0.03058367222547531, tc_loss=-1.034554315992864e-07, total_loss=0.030583567917346954
+[Epoch 8, Batch 2] loss: 0.031
+Step 73: glaucoma_loss=0.006426997482776642, tc_loss=-9.774433920028969e-08, total_loss=0.006426899693906307
+[Epoch 8, Batch 3] loss: 0.006
+Step 74: glaucoma_loss=0.05108214169740677, tc_loss=-1.0448039802213316e-07, total_loss=0.05108203738927841
+[Epoch 8, Batch 4] loss: 0.051
+Step 75: glaucoma_loss=0.00472657335922122, tc_loss=-1.2307863244132023e-07, total_loss=0.004726450424641371
+[Epoch 8, Batch 5] loss: 0.005
+Step 76: glaucoma_loss=0.004159048665314913, tc_loss=-9.717573448142503e-08, total_loss=0.0041589513421058655
+[Epoch 8, Batch 6] loss: 0.004
+Step 77: glaucoma_loss=0.004372889641672373, tc_loss=-1.112367272071424e-07, total_loss=0.004372778348624706
+[Epoch 8, Batch 7] loss: 0.004
+Step 78: glaucoma_loss=0.0011805063113570213, tc_loss=-7.697220780755743e-08, total_loss=0.0011804293608292937
+[Epoch 8, Batch 8] loss: 0.001
+Step 79: glaucoma_loss=0.006524338386952877, tc_loss=-1.1610322872002144e-07, total_loss=0.006524222437292337
+[Epoch 8, Batch 9] loss: 0.007
+Step 80: glaucoma_loss=0.003746124915778637, tc_loss=-6.355728601192823e-08, total_loss=0.0037460613530129194
+[Epoch 8, Batch 10] loss: 0.004
+Step 81: glaucoma_loss=0.006913414224982262, tc_loss=-8.858232831698843e-08, total_loss=0.006913325749337673
+[Epoch 9, Batch 1] loss: 0.007
+Step 82: glaucoma_loss=0.004397675395011902, tc_loss=-1.0920354043264524e-07, total_loss=0.0043975659646093845
+[Epoch 9, Batch 2] loss: 0.004
+Step 83: glaucoma_loss=0.012543924152851105, tc_loss=-8.477225037495374e-08, total_loss=0.012543839402496815
+[Epoch 9, Batch 3] loss: 0.013
+Step 84: glaucoma_loss=0.01681625097990036, tc_loss=-9.130900480158743e-08, total_loss=0.016816159710288048
+[Epoch 9, Batch 4] loss: 0.017
+Step 85: glaucoma_loss=0.01188531331717968, tc_loss=-7.79048832555418e-08, total_loss=0.011885235086083412
+[Epoch 9, Batch 5] loss: 0.012
+Step 86: glaucoma_loss=0.005808163434267044, tc_loss=-1.104340526580927e-07, total_loss=0.005808053072541952
+[Epoch 9, Batch 6] loss: 0.006
+Step 87: glaucoma_loss=0.011973278596997261, tc_loss=-1.043570932779403e-07, total_loss=0.011973174288868904
+[Epoch 9, Batch 7] loss: 0.012
+Step 88: glaucoma_loss=0.019479721784591675, tc_loss=-9.184656164507033e-08, total_loss=0.019479630514979362
+[Epoch 9, Batch 8] loss: 0.019
+Step 89: glaucoma_loss=0.008602256886661053, tc_loss=-7.286934078365448e-08, total_loss=0.008602184243500233
+[Epoch 9, Batch 9] loss: 0.009
+Step 90: glaucoma_loss=0.016372499987483025, tc_loss=-8.727386102691526e-08, total_loss=0.01637241244316101
+[Epoch 9, Batch 10] loss: 0.016
+Step 91: glaucoma_loss=0.011312710121273994, tc_loss=-9.81252696874435e-08, total_loss=0.01131261233240366
+[Epoch 10, Batch 1] loss: 0.011
+Step 92: glaucoma_loss=0.0016210894100368023, tc_loss=-7.845184200050427e-08, total_loss=0.001621010946109891
+[Epoch 10, Batch 2] loss: 0.002
+Step 93: glaucoma_loss=0.0030360198579728603, tc_loss=-1.0033070338977269e-07, total_loss=0.0030359195079654455
+[Epoch 10, Batch 3] loss: 0.003
+Step 94: glaucoma_loss=0.01578696444630623, tc_loss=-7.969367743498879e-08, total_loss=0.01578688435256481
+[Epoch 10, Batch 4] loss: 0.016
+Step 95: glaucoma_loss=0.024366971105337143, tc_loss=-1.0339687150917598e-07, total_loss=0.024366866797208786
+[Epoch 10, Batch 5] loss: 0.024
+Step 96: glaucoma_loss=0.005657699890434742, tc_loss=-1.090948899218347e-07, total_loss=0.005657590925693512
+[Epoch 10, Batch 6] loss: 0.006
+Step 97: glaucoma_loss=0.00511752488091588, tc_loss=-8.73930503075826e-08, total_loss=0.005117437336593866
+[Epoch 10, Batch 7] loss: 0.005
+Step 98: glaucoma_loss=0.002993077039718628, tc_loss=-9.991240403905977e-08, total_loss=0.0029929771553725004
+[Epoch 10, Batch 8] loss: 0.003
+Step 99: glaucoma_loss=0.005032304674386978, tc_loss=-8.541758234059671e-08, total_loss=0.005032219458371401
+[Epoch 10, Batch 9] loss: 0.005
+Step 100: glaucoma_loss=0.015565307810902596, tc_loss=-1.0472318763277144e-07, total_loss=0.015565203502774239
+[Epoch 10, Batch 10] loss: 0.016
+glaucoma accuracy: 70.00%
+glaucoma macro F1/Dice: 0.600
+glaucoma confusion matrix:
+[[9 1 0]
+ [0 4 1]
+ [1 3 1]]
+Memory allocated:  24.970109462738037
+
+--- Fold 3/5 ---
+Step 1: glaucoma_loss=0.37828993797302246, tc_loss=-7.997250577318483e-08, total_loss=0.3782898485660553
+[Epoch 1, Batch 1] loss: 0.378
+Step 2: glaucoma_loss=1.0938680171966553, tc_loss=-7.859554216338439e-08, total_loss=1.0938678979873657
+[Epoch 1, Batch 2] loss: 1.094
+Step 3: glaucoma_loss=0.2574879825115204, tc_loss=-8.76744650213368e-08, total_loss=0.2574878931045532
+[Epoch 1, Batch 3] loss: 0.257
+Step 4: glaucoma_loss=1.3621375560760498, tc_loss=-2.2685610474582065e-07, total_loss=1.3621373176574707
+[Epoch 1, Batch 4] loss: 1.362
+Step 5: glaucoma_loss=0.35352399945259094, tc_loss=-1.0230046427750495e-07, total_loss=0.3535239100456238
+[Epoch 1, Batch 5] loss: 0.354
+Step 6: glaucoma_loss=0.34679877758026123, tc_loss=-1.6654248611303048e-07, total_loss=0.3467985987663269
+[Epoch 1, Batch 6] loss: 0.347
+Step 7: glaucoma_loss=0.4004548490047455, tc_loss=-1.318550403084373e-07, total_loss=0.40045472979545593
+[Epoch 1, Batch 7] loss: 0.400
+Step 8: glaucoma_loss=0.522465705871582, tc_loss=-1.658260089243413e-07, total_loss=0.5224655270576477
+[Epoch 1, Batch 8] loss: 0.522
+Step 9: glaucoma_loss=0.33579540252685547, tc_loss=-1.2503202242442058e-07, total_loss=0.3357952833175659
+[Epoch 1, Batch 9] loss: 0.336
+Step 10: glaucoma_loss=0.5502762794494629, tc_loss=-1.3539406609197613e-07, total_loss=0.5502761602401733
+[Epoch 1, Batch 10] loss: 0.550
+Step 11: glaucoma_loss=0.4285874664783478, tc_loss=-1.2889884146716212e-07, total_loss=0.4285873472690582
+[Epoch 2, Batch 1] loss: 0.429
+Step 12: glaucoma_loss=0.2727370262145996, tc_loss=-1.4447842886511355e-07, total_loss=0.27273687720298767
+[Epoch 2, Batch 2] loss: 0.273
+Step 13: glaucoma_loss=0.24992382526397705, tc_loss=-1.7034010397765089e-07, total_loss=0.24992366135120392
+[Epoch 2, Batch 3] loss: 0.250
+Step 14: glaucoma_loss=0.3546193242073059, tc_loss=-1.7683535133983244e-07, total_loss=0.3546191453933716
+[Epoch 2, Batch 4] loss: 0.355
+Step 15: glaucoma_loss=0.3021894693374634, tc_loss=-1.6244332528003725e-07, total_loss=0.30218932032585144
+[Epoch 2, Batch 5] loss: 0.302
+Step 16: glaucoma_loss=0.24682384729385376, tc_loss=-2.672449681995204e-07, total_loss=0.24682357907295227
+[Epoch 2, Batch 6] loss: 0.247
+Step 17: glaucoma_loss=0.18109500408172607, tc_loss=-2.0862376004515681e-07, total_loss=0.18109479546546936
+[Epoch 2, Batch 7] loss: 0.181
+Step 18: glaucoma_loss=0.21092183887958527, tc_loss=-1.7724001963870253e-07, total_loss=0.21092166006565094
+[Epoch 2, Batch 8] loss: 0.211
+Step 19: glaucoma_loss=0.4530602693557739, tc_loss=-1.1069400898122695e-07, total_loss=0.4530601501464844
+[Epoch 2, Batch 9] loss: 0.453
+Step 20: glaucoma_loss=0.12720444798469543, tc_loss=-2.6932038963423113e-07, total_loss=0.12720417976379395
+[Epoch 2, Batch 10] loss: 0.127
+Step 21: glaucoma_loss=0.22620955109596252, tc_loss=-2.1100868252688088e-07, total_loss=0.2262093424797058
+[Epoch 3, Batch 1] loss: 0.226
+Step 22: glaucoma_loss=0.08383098989725113, tc_loss=-2.0583704554155702e-07, total_loss=0.08383078128099442
+[Epoch 3, Batch 2] loss: 0.084
+Step 23: glaucoma_loss=0.1940957009792328, tc_loss=-1.3353251233638731e-07, total_loss=0.19409556686878204
+[Epoch 3, Batch 3] loss: 0.194
+Step 24: glaucoma_loss=0.3430215120315552, tc_loss=-1.3790556749881943e-07, total_loss=0.34302136301994324
+[Epoch 3, Batch 4] loss: 0.343
+Step 25: glaucoma_loss=0.1395176351070404, tc_loss=-1.8672899386729115e-07, total_loss=0.13951744139194489
+[Epoch 3, Batch 5] loss: 0.140
+Step 26: glaucoma_loss=0.3757525086402893, tc_loss=-1.4074548744247297e-07, total_loss=0.37575235962867737
+[Epoch 3, Batch 6] loss: 0.376
+Step 27: glaucoma_loss=0.2271346002817154, tc_loss=-1.9788658391917125e-07, total_loss=0.22713440656661987
+[Epoch 3, Batch 7] loss: 0.227
+Step 28: glaucoma_loss=0.11730663478374481, tc_loss=-3.0957053240854295e-07, total_loss=0.11730632185935974
+[Epoch 3, Batch 8] loss: 0.117
+Step 29: glaucoma_loss=0.08422276377677917, tc_loss=-1.9476062789181016e-07, total_loss=0.08422257006168365
+[Epoch 3, Batch 9] loss: 0.084
+Step 30: glaucoma_loss=0.19350570440292358, tc_loss=-2.641952505655354e-07, total_loss=0.1935054361820221
+[Epoch 3, Batch 10] loss: 0.194
+Step 31: glaucoma_loss=0.0822623074054718, tc_loss=-2.3738759864500027e-07, total_loss=0.0822620689868927
+[Epoch 4, Batch 1] loss: 0.082
+Step 32: glaucoma_loss=0.0766666978597641, tc_loss=-2.476871031831252e-07, total_loss=0.0766664519906044
+[Epoch 4, Batch 2] loss: 0.077
+Step 33: glaucoma_loss=0.16153952479362488, tc_loss=-1.6281979924315238e-07, total_loss=0.16153936088085175
+[Epoch 4, Batch 3] loss: 0.162
+Step 34: glaucoma_loss=0.1056901216506958, tc_loss=-1.6327420553352568e-07, total_loss=0.10568995773792267
+[Epoch 4, Batch 4] loss: 0.106
+Step 35: glaucoma_loss=0.10248324275016785, tc_loss=-1.7089266748371302e-07, total_loss=0.10248307138681412
+[Epoch 4, Batch 5] loss: 0.102
+Step 36: glaucoma_loss=0.09057886898517609, tc_loss=-2.3075826902640986e-07, total_loss=0.09057863801717758
+[Epoch 4, Batch 6] loss: 0.091
+Step 37: glaucoma_loss=0.04834772273898125, tc_loss=-1.9904700820916332e-07, total_loss=0.04834752529859543
+[Epoch 4, Batch 7] loss: 0.048
+Step 38: glaucoma_loss=0.07229174673557281, tc_loss=-2.16301509681216e-07, total_loss=0.0722915306687355
+[Epoch 4, Batch 8] loss: 0.072
+Step 39: glaucoma_loss=0.10067525506019592, tc_loss=-2.722646968322806e-07, total_loss=0.10067497938871384
+[Epoch 4, Batch 9] loss: 0.101
+Step 40: glaucoma_loss=0.11535011231899261, tc_loss=-3.64957077181316e-07, total_loss=0.11534974724054337
+[Epoch 4, Batch 10] loss: 0.115
+Step 41: glaucoma_loss=0.02623647451400757, tc_loss=-3.875671609421261e-07, total_loss=0.02623608708381653
+[Epoch 5, Batch 1] loss: 0.026
+Step 42: glaucoma_loss=0.04655858874320984, tc_loss=-3.858430773107102e-07, total_loss=0.0465582013130188
+[Epoch 5, Batch 2] loss: 0.047
+Step 43: glaucoma_loss=0.056382570415735245, tc_loss=-3.9373908293782734e-07, total_loss=0.05638217553496361
+[Epoch 5, Batch 3] loss: 0.056
+Step 44: glaucoma_loss=0.08237826824188232, tc_loss=-4.3712684600905054e-07, total_loss=0.0823778286576271
+[Epoch 5, Batch 4] loss: 0.082
+Step 45: glaucoma_loss=0.09622056782245636, tc_loss=-3.459249455772806e-07, total_loss=0.0962202250957489
+[Epoch 5, Batch 5] loss: 0.096
+Step 46: glaucoma_loss=0.047500673681497574, tc_loss=-4.3430109144537713e-07, total_loss=0.047500237822532654
+[Epoch 5, Batch 6] loss: 0.048
+Step 47: glaucoma_loss=0.04289516806602478, tc_loss=-3.542372041920317e-07, total_loss=0.042894814163446426
+[Epoch 5, Batch 7] loss: 0.043
+Step 48: glaucoma_loss=0.05242486298084259, tc_loss=-3.124416707578348e-07, total_loss=0.05242455005645752
+[Epoch 5, Batch 8] loss: 0.052
+Step 49: glaucoma_loss=0.04300926253199577, tc_loss=-2.1803666641062592e-07, total_loss=0.043009042739868164
+[Epoch 5, Batch 9] loss: 0.043
+Step 50: glaucoma_loss=0.022438019514083862, tc_loss=-3.823540737357689e-07, total_loss=0.02243763767182827
+[Epoch 5, Batch 10] loss: 0.022
+Step 51: glaucoma_loss=0.04190888628363609, tc_loss=-1.8983088239110658e-07, total_loss=0.04190869629383087
+[Epoch 6, Batch 1] loss: 0.042
+Step 52: glaucoma_loss=0.02134227566421032, tc_loss=-2.0741388198075584e-07, total_loss=0.021342068910598755
+[Epoch 6, Batch 2] loss: 0.021
+Step 53: glaucoma_loss=0.012440238147974014, tc_loss=-4.414362592797261e-07, total_loss=0.012439796701073647
+[Epoch 6, Batch 3] loss: 0.012
+Step 54: glaucoma_loss=0.004060937091708183, tc_loss=-2.8827271307818593e-07, total_loss=0.00406064884737134
+[Epoch 6, Batch 4] loss: 0.004
+Step 55: glaucoma_loss=0.015190880745649338, tc_loss=-2.5447848202020394e-07, total_loss=0.015190626494586468
+[Epoch 6, Batch 5] loss: 0.015
+Step 56: glaucoma_loss=0.011253062635660172, tc_loss=-2.8100218969484557e-07, total_loss=0.011252781376242638
+[Epoch 6, Batch 6] loss: 0.011
+Step 57: glaucoma_loss=0.027122357860207558, tc_loss=-3.315513140478288e-07, total_loss=0.027122026309370995
+[Epoch 6, Batch 7] loss: 0.027
+Step 58: glaucoma_loss=0.05646459758281708, tc_loss=-4.083668500243221e-07, total_loss=0.05646418780088425
+[Epoch 6, Batch 8] loss: 0.056
+Step 59: glaucoma_loss=0.011558269150555134, tc_loss=-2.604603196232347e-07, total_loss=0.011558008380234241
+[Epoch 6, Batch 9] loss: 0.012
+Step 60: glaucoma_loss=0.011903121136128902, tc_loss=-2.695899638638366e-07, total_loss=0.011902851983904839
+[Epoch 6, Batch 10] loss: 0.012
+Step 61: glaucoma_loss=0.021143119782209396, tc_loss=-2.0743732420669403e-07, total_loss=0.02114291302859783
+[Epoch 7, Batch 1] loss: 0.021
+Step 62: glaucoma_loss=0.027386140078306198, tc_loss=-2.1405721781775357e-07, total_loss=0.027385925874114037
+[Epoch 7, Batch 2] loss: 0.027
+Step 63: glaucoma_loss=0.009929725900292397, tc_loss=-4.417664058564697e-07, total_loss=0.009929284453392029
+[Epoch 7, Batch 3] loss: 0.010
+Step 64: glaucoma_loss=0.0038355630822479725, tc_loss=-3.7558374970103615e-07, total_loss=0.003835187526419759
+[Epoch 7, Batch 4] loss: 0.004
+Step 65: glaucoma_loss=0.0034493454732000828, tc_loss=-3.4050697195198154e-07, total_loss=0.003449005074799061
+[Epoch 7, Batch 5] loss: 0.003
+Step 66: glaucoma_loss=0.0007033893489278853, tc_loss=-3.56101827492239e-07, total_loss=0.0007030332344584167
+[Epoch 7, Batch 6] loss: 0.001
+Step 67: glaucoma_loss=0.01406607311218977, tc_loss=-4.027936029160628e-07, total_loss=0.014065670780837536
+[Epoch 7, Batch 7] loss: 0.014
+Step 68: glaucoma_loss=0.023755714297294617, tc_loss=-2.1742043827543968e-07, total_loss=0.023755496367812157
+[Epoch 7, Batch 8] loss: 0.024
+Step 69: glaucoma_loss=0.006745210383087397, tc_loss=-2.801929440465756e-07, total_loss=0.006744930054992437
+[Epoch 7, Batch 9] loss: 0.007
+Step 70: glaucoma_loss=0.004312424920499325, tc_loss=-2.6365346457168924e-07, total_loss=0.004312161356210709
+[Epoch 7, Batch 10] loss: 0.004
+Step 71: glaucoma_loss=0.0040729232132434845, tc_loss=-3.2785801522550174e-07, total_loss=0.00407259538769722
+[Epoch 8, Batch 1] loss: 0.004
+Step 72: glaucoma_loss=0.0012706286506727338, tc_loss=-3.630940909715719e-07, total_loss=0.0012702655512839556
+[Epoch 8, Batch 2] loss: 0.001
+Step 73: glaucoma_loss=0.0058517614379525185, tc_loss=-2.692440375540173e-07, total_loss=0.005851492285728455
+[Epoch 8, Batch 3] loss: 0.006
+Step 74: glaucoma_loss=0.006795352324843407, tc_loss=-4.045027708343696e-07, total_loss=0.006794947665184736
+[Epoch 8, Batch 4] loss: 0.007
+Step 75: glaucoma_loss=0.015907881781458855, tc_loss=-3.6326239296613497e-07, total_loss=0.015907518565654755
+[Epoch 8, Batch 5] loss: 0.016
+Step 76: glaucoma_loss=0.027442656457424164, tc_loss=-2.560505890869536e-07, total_loss=0.02744240127503872
+[Epoch 8, Batch 6] loss: 0.027
+Step 77: glaucoma_loss=0.002583181718364358, tc_loss=-2.770602350210538e-07, total_loss=0.00258290464989841
+[Epoch 8, Batch 7] loss: 0.003
+Step 78: glaucoma_loss=0.01024332270026207, tc_loss=-3.816111984633608e-07, total_loss=0.010242940858006477
+[Epoch 8, Batch 8] loss: 0.010
+Step 79: glaucoma_loss=0.0018283298704773188, tc_loss=-2.759208655334078e-07, total_loss=0.001828053966164589
+[Epoch 8, Batch 9] loss: 0.002
+Step 80: glaucoma_loss=0.012583133764564991, tc_loss=-2.246852545795264e-07, total_loss=0.012582909315824509
+[Epoch 8, Batch 10] loss: 0.013
+Step 81: glaucoma_loss=0.01024402491748333, tc_loss=-2.6178577172686346e-07, total_loss=0.010243763215839863
+[Epoch 9, Batch 1] loss: 0.010
+Step 82: glaucoma_loss=0.0026733805425465107, tc_loss=-4.1579160097171554e-07, total_loss=0.002672964707016945
+[Epoch 9, Batch 2] loss: 0.003
+Step 83: glaucoma_loss=0.009865064173936844, tc_loss=-3.1842007501836634e-07, total_loss=0.009864745661616325
+[Epoch 9, Batch 3] loss: 0.010
+Step 84: glaucoma_loss=0.004413872491568327, tc_loss=-2.470828349032672e-07, total_loss=0.0044136252254247665
+[Epoch 9, Batch 4] loss: 0.004
+Step 85: glaucoma_loss=0.004315849859267473, tc_loss=-3.0324249564728236e-07, total_loss=0.004315546713769436
+[Epoch 9, Batch 5] loss: 0.004
+Step 86: glaucoma_loss=0.0028641726821660995, tc_loss=-1.6485101923535696e-07, total_loss=0.0028640078380703926
+[Epoch 9, Batch 6] loss: 0.003
+Step 87: glaucoma_loss=0.002460028510540724, tc_loss=-3.3016610814229356e-07, total_loss=0.0024596983566880226
+[Epoch 9, Batch 7] loss: 0.002
+Step 88: glaucoma_loss=0.005070492159575224, tc_loss=-4.1732691897777845e-07, total_loss=0.005070074927061796
+[Epoch 9, Batch 8] loss: 0.005
+Step 89: glaucoma_loss=0.0023391551803797483, tc_loss=-3.227666411476094e-07, total_loss=0.002338832477107644
+[Epoch 9, Batch 9] loss: 0.002
+Step 90: glaucoma_loss=0.008284654468297958, tc_loss=-3.2454195206810257e-07, total_loss=0.008284330368041992
+[Epoch 9, Batch 10] loss: 0.008
+Step 91: glaucoma_loss=0.005705852992832661, tc_loss=-2.9830134735675533e-07, total_loss=0.005705554503947496
+[Epoch 10, Batch 1] loss: 0.006
+Step 92: glaucoma_loss=0.003526040120050311, tc_loss=-2.701086941669928e-07, total_loss=0.0035257700365036726
+[Epoch 10, Batch 2] loss: 0.004
+Step 93: glaucoma_loss=0.0019216759828850627, tc_loss=-3.1233075787895363e-07, total_loss=0.001921363640576601
+[Epoch 10, Batch 3] loss: 0.002
+Step 94: glaucoma_loss=0.0017875327030196786, tc_loss=-2.839281478372868e-07, total_loss=0.0017872487660497427
+[Epoch 10, Batch 4] loss: 0.002
+Step 95: glaucoma_loss=0.005719146225601435, tc_loss=-2.4591040528321176e-07, total_loss=0.005718900356441736
+[Epoch 10, Batch 5] loss: 0.006
+Step 96: glaucoma_loss=0.005799832288175821, tc_loss=-3.5926614145864737e-07, total_loss=0.00579947279766202
+[Epoch 10, Batch 6] loss: 0.006
+Step 97: glaucoma_loss=0.0025991848669946194, tc_loss=-3.310299234726699e-07, total_loss=0.0025988537818193436
+[Epoch 10, Batch 7] loss: 0.003
+Step 98: glaucoma_loss=0.011122951284050941, tc_loss=-3.234528321627295e-07, total_loss=0.01112262811511755
+[Epoch 10, Batch 8] loss: 0.011
+Step 99: glaucoma_loss=0.0007722156005911529, tc_loss=-4.3635195652314e-07, total_loss=0.0007717792759649456
+[Epoch 10, Batch 9] loss: 0.001
+Step 100: glaucoma_loss=0.0028418581932783127, tc_loss=-2.8198905965837184e-07, total_loss=0.002841576235368848
+[Epoch 10, Batch 10] loss: 0.003
+glaucoma accuracy: 80.00%
+glaucoma macro F1/Dice: 0.740
+glaucoma confusion matrix:
+[[10  0  0]
+ [ 1  3  1]
+ [ 0  2  3]]
+Memory allocated:  24.970109462738037
+
+--- Fold 4/5 ---
+Step 1: glaucoma_loss=0.5205208659172058, tc_loss=-1.2733273706544425e-07, total_loss=0.5205207467079163
+[Epoch 1, Batch 1] loss: 0.521
+Step 2: glaucoma_loss=1.8258976936340332, tc_loss=-1.2476414212869713e-07, total_loss=1.8258975744247437
+[Epoch 1, Batch 2] loss: 1.826
+Step 3: glaucoma_loss=0.6223299503326416, tc_loss=-9.450553761780611e-08, total_loss=0.622329831123352
+[Epoch 1, Batch 3] loss: 0.622
+Step 4: glaucoma_loss=0.5119405388832092, tc_loss=-6.965476586628939e-08, total_loss=0.5119404792785645
+[Epoch 1, Batch 4] loss: 0.512
+Step 5: glaucoma_loss=0.7225977182388306, tc_loss=-9.412854069523746e-08, total_loss=0.722597599029541
+[Epoch 1, Batch 5] loss: 0.723
+Step 6: glaucoma_loss=0.5087437629699707, tc_loss=-9.582644224792603e-08, total_loss=0.5087436437606812
+[Epoch 1, Batch 6] loss: 0.509
+Step 7: glaucoma_loss=0.5370320081710815, tc_loss=-7.206301688711392e-08, total_loss=0.5370319485664368
+[Epoch 1, Batch 7] loss: 0.537
+Step 8: glaucoma_loss=0.5599173307418823, tc_loss=-6.228058282431448e-08, total_loss=0.5599172711372375
+[Epoch 1, Batch 8] loss: 0.560
+Step 9: glaucoma_loss=0.5751307010650635, tc_loss=-6.367837954712741e-08, total_loss=0.5751306414604187
+[Epoch 1, Batch 9] loss: 0.575
+Step 10: glaucoma_loss=0.48220163583755493, tc_loss=-5.050735580880428e-08, total_loss=0.48220157623291016
+[Epoch 1, Batch 10] loss: 0.482
+Step 11: glaucoma_loss=0.3904602527618408, tc_loss=-8.001827609405155e-08, total_loss=0.39046016335487366
+[Epoch 2, Batch 1] loss: 0.390
+Step 12: glaucoma_loss=0.21986208856105804, tc_loss=-7.302943458853407e-08, total_loss=0.21986201405525208
+[Epoch 2, Batch 2] loss: 0.220
+Step 13: glaucoma_loss=0.2806885242462158, tc_loss=-6.094978743931279e-08, total_loss=0.28068846464157104
+[Epoch 2, Batch 3] loss: 0.281
+Step 14: glaucoma_loss=0.24234986305236816, tc_loss=-6.293291221481923e-08, total_loss=0.2423498034477234
+[Epoch 2, Batch 4] loss: 0.242
+Step 15: glaucoma_loss=0.12635375559329987, tc_loss=-8.059569154283964e-08, total_loss=0.1263536810874939
+[Epoch 2, Batch 5] loss: 0.126
+Step 16: glaucoma_loss=0.13035272061824799, tc_loss=-6.025966854394938e-08, total_loss=0.1303526610136032
+[Epoch 2, Batch 6] loss: 0.130
+Step 17: glaucoma_loss=0.1206192597746849, tc_loss=-5.623995775749791e-08, total_loss=0.12061920017004013
+[Epoch 2, Batch 7] loss: 0.121
+Step 18: glaucoma_loss=0.23316031694412231, tc_loss=-7.352314241870772e-08, total_loss=0.23316024243831635
+[Epoch 2, Batch 8] loss: 0.233
+Step 19: glaucoma_loss=0.3456941843032837, tc_loss=-7.829618198229582e-08, total_loss=0.34569409489631653
+[Epoch 2, Batch 9] loss: 0.346
+Step 20: glaucoma_loss=0.2814105451107025, tc_loss=-5.944106646893488e-08, total_loss=0.28141048550605774
+[Epoch 2, Batch 10] loss: 0.281
+Step 21: glaucoma_loss=0.14288166165351868, tc_loss=-6.364768978528446e-08, total_loss=0.1428816020488739
+[Epoch 3, Batch 1] loss: 0.143
+Step 22: glaucoma_loss=0.10580328851938248, tc_loss=-4.733164473691432e-08, total_loss=0.1058032438158989
+[Epoch 3, Batch 2] loss: 0.106
+Step 23: glaucoma_loss=0.12684853374958038, tc_loss=-5.024589881941211e-08, total_loss=0.1268484890460968
+[Epoch 3, Batch 3] loss: 0.127
+Step 24: glaucoma_loss=0.115581214427948, tc_loss=-6.224481126082537e-08, total_loss=0.11558115482330322
+[Epoch 3, Batch 4] loss: 0.116
+Step 25: glaucoma_loss=0.10818970203399658, tc_loss=-5.715314728149679e-08, total_loss=0.1081896424293518
+[Epoch 3, Batch 5] loss: 0.108
+Step 26: glaucoma_loss=0.1325208693742752, tc_loss=-8.064715188993433e-08, total_loss=0.13252079486846924
+[Epoch 3, Batch 6] loss: 0.133
+Step 27: glaucoma_loss=0.20909959077835083, tc_loss=-5.4936197102506415e-08, total_loss=0.20909953117370605
+[Epoch 3, Batch 7] loss: 0.209
+Step 28: glaucoma_loss=0.1721135377883911, tc_loss=-6.109271453169641e-08, total_loss=0.17211347818374634
+[Epoch 3, Batch 8] loss: 0.172
+Step 29: glaucoma_loss=0.08168389648199081, tc_loss=-7.619479447384947e-08, total_loss=0.08168382197618484
+[Epoch 3, Batch 9] loss: 0.082
+Step 30: glaucoma_loss=0.13630753755569458, tc_loss=-4.123565702229826e-08, total_loss=0.136307492852211
+[Epoch 3, Batch 10] loss: 0.136
+Step 31: glaucoma_loss=0.13903698325157166, tc_loss=-4.188933075965906e-08, total_loss=0.13903693854808807
+[Epoch 4, Batch 1] loss: 0.139
+Step 32: glaucoma_loss=0.19183093309402466, tc_loss=-4.126792418901459e-08, total_loss=0.19183088839054108
+[Epoch 4, Batch 2] loss: 0.192
+Step 33: glaucoma_loss=0.1161104366183281, tc_loss=-4.046124217893521e-08, total_loss=0.11611039936542511
+[Epoch 4, Batch 3] loss: 0.116
+Step 34: glaucoma_loss=0.08629746735095978, tc_loss=-6.453011565099587e-08, total_loss=0.0862974002957344
+[Epoch 4, Batch 4] loss: 0.086
+Step 35: glaucoma_loss=0.07907333225011826, tc_loss=-5.2611244427680506e-08, total_loss=0.07907328009605408
+[Epoch 4, Batch 5] loss: 0.079
+Step 36: glaucoma_loss=0.12717771530151367, tc_loss=-5.9976815691698e-08, total_loss=0.1271776556968689
+[Epoch 4, Batch 6] loss: 0.127
+Step 37: glaucoma_loss=0.028285929933190346, tc_loss=-8.032621963138809e-08, total_loss=0.02828584983944893
+[Epoch 4, Batch 7] loss: 0.028
+Step 38: glaucoma_loss=0.03755190968513489, tc_loss=-8.236858093368938e-08, total_loss=0.03755182772874832
+[Epoch 4, Batch 8] loss: 0.038
+Step 39: glaucoma_loss=0.0750793069601059, tc_loss=-6.46000557935622e-08, total_loss=0.07507923990488052
+[Epoch 4, Batch 9] loss: 0.075
+Step 40: glaucoma_loss=0.0371953584253788, tc_loss=-5.488593615154969e-08, total_loss=0.03719530254602432
+[Epoch 4, Batch 10] loss: 0.037
+Step 41: glaucoma_loss=0.017084714025259018, tc_loss=-6.627628863498103e-08, total_loss=0.017084646970033646
+[Epoch 5, Batch 1] loss: 0.017
+Step 42: glaucoma_loss=0.05857038497924805, tc_loss=-5.787414352198539e-08, total_loss=0.05857032537460327
+[Epoch 5, Batch 2] loss: 0.059
+Step 43: glaucoma_loss=0.007048031315207481, tc_loss=-3.175971414748347e-08, total_loss=0.0070479996502399445
+[Epoch 5, Batch 3] loss: 0.007
+Step 44: glaucoma_loss=0.027749426662921906, tc_loss=-8.103924074021052e-08, total_loss=0.02774934470653534
+[Epoch 5, Batch 4] loss: 0.028
+Step 45: glaucoma_loss=0.054923392832279205, tc_loss=-6.551959472744785e-08, total_loss=0.05492332577705383
+[Epoch 5, Batch 5] loss: 0.055
+Step 46: glaucoma_loss=0.07789935916662216, tc_loss=-5.997149514769262e-08, total_loss=0.07789929956197739
+[Epoch 5, Batch 6] loss: 0.078
+Step 47: glaucoma_loss=0.03814978152513504, tc_loss=-3.455023147580505e-08, total_loss=0.038149747997522354
+[Epoch 5, Batch 7] loss: 0.038
+Step 48: glaucoma_loss=0.009914083406329155, tc_loss=-5.9520260720091756e-08, total_loss=0.00991402380168438
+[Epoch 5, Batch 8] loss: 0.010
+Step 49: glaucoma_loss=0.1118093803524971, tc_loss=-5.9289379805704814e-08, total_loss=0.11180932074785233
+[Epoch 5, Batch 9] loss: 0.112
+Step 50: glaucoma_loss=0.07715830206871033, tc_loss=-3.997715509740374e-08, total_loss=0.07715826481580734
+[Epoch 5, Batch 10] loss: 0.077
+Step 51: glaucoma_loss=0.025640560314059258, tc_loss=-5.356970973480202e-08, total_loss=0.02564050629734993
+[Epoch 6, Batch 1] loss: 0.026
+Step 52: glaucoma_loss=0.02108473889529705, tc_loss=-8.094293661997655e-08, total_loss=0.021084658801555634
+[Epoch 6, Batch 2] loss: 0.021
+Step 53: glaucoma_loss=0.03216240927577019, tc_loss=-6.407931323337834e-08, total_loss=0.032162345945835114
+[Epoch 6, Batch 3] loss: 0.032
+Step 54: glaucoma_loss=0.041216734796762466, tc_loss=-7.206037935247878e-08, total_loss=0.041216664016246796
+[Epoch 6, Batch 4] loss: 0.041
+Step 55: glaucoma_loss=0.02589692547917366, tc_loss=-6.691597036478924e-08, total_loss=0.025896858423948288
+[Epoch 6, Batch 5] loss: 0.026
+Step 56: glaucoma_loss=0.013220932334661484, tc_loss=-7.095804903656244e-08, total_loss=0.013220861554145813
+[Epoch 6, Batch 6] loss: 0.013
+Step 57: glaucoma_loss=0.02035815268754959, tc_loss=-2.895518491641269e-08, total_loss=0.020358122885227203
+[Epoch 6, Batch 7] loss: 0.020
+Step 58: glaucoma_loss=0.036049969494342804, tc_loss=-7.407643920487317e-08, total_loss=0.036049894988536835
+[Epoch 6, Batch 8] loss: 0.036
+Step 59: glaucoma_loss=0.03584395721554756, tc_loss=-9.399765303896858e-08, total_loss=0.0358438640832901
+[Epoch 6, Batch 9] loss: 0.036
+Step 60: glaucoma_loss=0.019077714532613754, tc_loss=-7.999981335160556e-08, total_loss=0.019077634438872337
+[Epoch 6, Batch 10] loss: 0.019
+Step 61: glaucoma_loss=0.009685024619102478, tc_loss=-6.524089712911518e-08, total_loss=0.009684959426522255
+[Epoch 7, Batch 1] loss: 0.010
+Step 62: glaucoma_loss=0.020081575959920883, tc_loss=-4.124416648210172e-08, total_loss=0.0200815349817276
+[Epoch 7, Batch 2] loss: 0.020
+Step 63: glaucoma_loss=0.03730056807398796, tc_loss=-7.461907785000222e-08, total_loss=0.03730049356818199
+[Epoch 7, Batch 3] loss: 0.037
+Step 64: glaucoma_loss=0.022769425064325333, tc_loss=-9.119739843299613e-08, total_loss=0.02276933379471302
+[Epoch 7, Batch 4] loss: 0.023
+Step 65: glaucoma_loss=0.01904735155403614, tc_loss=-6.982008926570415e-08, total_loss=0.01904728263616562
+[Epoch 7, Batch 5] loss: 0.019
+Step 66: glaucoma_loss=0.014849231578409672, tc_loss=-5.0471874146751366e-08, total_loss=0.014849181286990643
+[Epoch 7, Batch 6] loss: 0.015
+Step 67: glaucoma_loss=0.03971773386001587, tc_loss=-7.25433210391202e-08, total_loss=0.0397176630795002
+[Epoch 7, Batch 7] loss: 0.040
+Step 68: glaucoma_loss=0.030419260263442993, tc_loss=-8.011087402337581e-08, total_loss=0.030419180169701576
+[Epoch 7, Batch 8] loss: 0.030
+Step 69: glaucoma_loss=0.017483701929450035, tc_loss=-9.375941658618104e-08, total_loss=0.017483608797192574
+[Epoch 7, Batch 9] loss: 0.017
+Step 70: glaucoma_loss=0.0029935811180621386, tc_loss=-5.045441184847732e-08, total_loss=0.0029935305938124657
+[Epoch 7, Batch 10] loss: 0.003
+Step 71: glaucoma_loss=0.0028162419330328703, tc_loss=-3.084828676946927e-08, total_loss=0.002816211199387908
+[Epoch 8, Batch 1] loss: 0.003
+Step 72: glaucoma_loss=0.005225504748523235, tc_loss=-6.147827207314549e-08, total_loss=0.005225443281233311
+[Epoch 8, Batch 2] loss: 0.005
+Step 73: glaucoma_loss=0.026810016483068466, tc_loss=-5.214624252403155e-08, total_loss=0.026809964329004288
+[Epoch 8, Batch 3] loss: 0.027
+Step 74: glaucoma_loss=0.004931537434458733, tc_loss=-8.123914767566022e-08, total_loss=0.004931456409394741
+[Epoch 8, Batch 4] loss: 0.005
+Step 75: glaucoma_loss=0.0031346732284873724, tc_loss=-4.986431463294139e-08, total_loss=0.0031346234027296305
+[Epoch 8, Batch 5] loss: 0.003
+Step 76: glaucoma_loss=0.035927969962358475, tc_loss=-9.321393008576706e-08, total_loss=0.03592787683010101
+[Epoch 8, Batch 6] loss: 0.036
+Step 77: glaucoma_loss=0.006231419276446104, tc_loss=-9.070084274753754e-08, total_loss=0.006231328472495079
+[Epoch 8, Batch 7] loss: 0.006
+Step 78: glaucoma_loss=0.0037255515344440937, tc_loss=-5.2915686410415224e-08, total_loss=0.0037254986818879843
+[Epoch 8, Batch 8] loss: 0.004
+Step 79: glaucoma_loss=0.016128472983837128, tc_loss=-9.82767005552887e-08, total_loss=0.01612837426364422
+[Epoch 8, Batch 9] loss: 0.016
+Step 80: glaucoma_loss=0.08458901941776276, tc_loss=-1.1147617442475167e-07, total_loss=0.0845889076590538
+[Epoch 8, Batch 10] loss: 0.085
+Step 81: glaucoma_loss=0.009175187908113003, tc_loss=-7.395365173579194e-08, total_loss=0.009175114333629608
+[Epoch 9, Batch 1] loss: 0.009
+Step 82: glaucoma_loss=0.007115159649401903, tc_loss=-7.283208560693311e-08, total_loss=0.007115087006241083
+[Epoch 9, Batch 2] loss: 0.007
+Step 83: glaucoma_loss=0.049684517085552216, tc_loss=-5.564829166360142e-08, total_loss=0.04968446120619774
+[Epoch 9, Batch 3] loss: 0.050
+Step 84: glaucoma_loss=0.006872043013572693, tc_loss=-8.291589779219067e-08, total_loss=0.006871960125863552
+[Epoch 9, Batch 4] loss: 0.007
+Step 85: glaucoma_loss=0.03270680084824562, tc_loss=-6.892130386404461e-08, total_loss=0.03270673006772995
+[Epoch 9, Batch 5] loss: 0.033
+Step 86: glaucoma_loss=0.01696222648024559, tc_loss=-8.045727213357168e-08, total_loss=0.016962146386504173
+[Epoch 9, Batch 6] loss: 0.017
+Step 87: glaucoma_loss=0.01466395054012537, tc_loss=-6.683242190774764e-08, total_loss=0.014663883484899998
+[Epoch 9, Batch 7] loss: 0.015
+Step 88: glaucoma_loss=0.02124573290348053, tc_loss=-8.66323205173103e-08, total_loss=0.021245645359158516
+[Epoch 9, Batch 8] loss: 0.021
+Step 89: glaucoma_loss=0.005629039369523525, tc_loss=-8.38597770780325e-08, total_loss=0.00562895555049181
+[Epoch 9, Batch 9] loss: 0.006
+Step 90: glaucoma_loss=0.013817920349538326, tc_loss=-6.108559205131315e-08, total_loss=0.013817858882248402
+[Epoch 9, Batch 10] loss: 0.014
+Step 91: glaucoma_loss=0.011558013036847115, tc_loss=-8.061446692408937e-08, total_loss=0.011557932011783123
+[Epoch 10, Batch 1] loss: 0.012
+Step 92: glaucoma_loss=0.0019201344111934304, tc_loss=-5.4056579301686726e-08, total_loss=0.0019200803944841027
+[Epoch 10, Batch 2] loss: 0.002
+Step 93: glaucoma_loss=0.005757984705269337, tc_loss=-9.350772529614915e-08, total_loss=0.005757891107350588
+[Epoch 10, Batch 3] loss: 0.006
+Step 94: glaucoma_loss=0.017624979838728905, tc_loss=-6.192707360241912e-08, total_loss=0.01762491837143898
+[Epoch 10, Batch 4] loss: 0.018
+Step 95: glaucoma_loss=0.005724684335291386, tc_loss=-6.324182209027641e-08, total_loss=0.005724621005356312
+[Epoch 10, Batch 5] loss: 0.006
+Step 96: glaucoma_loss=0.012341022491455078, tc_loss=-7.262832468768465e-08, total_loss=0.012340949848294258
+[Epoch 10, Batch 6] loss: 0.012
+Step 97: glaucoma_loss=0.028975460678339005, tc_loss=-7.348667168116664e-08, total_loss=0.028975388035178185
+[Epoch 10, Batch 7] loss: 0.029
+Step 98: glaucoma_loss=0.009468314237892628, tc_loss=-7.52300195472344e-08, total_loss=0.009468238800764084
+[Epoch 10, Batch 8] loss: 0.009
+Step 99: glaucoma_loss=0.02721988596022129, tc_loss=-1.0111166375281756e-07, total_loss=0.027219785377383232
+[Epoch 10, Batch 9] loss: 0.027
+Step 100: glaucoma_loss=0.023971645161509514, tc_loss=-6.885029506520368e-08, total_loss=0.023971576243638992
+[Epoch 10, Batch 10] loss: 0.024
+glaucoma accuracy: 70.00%
+glaucoma macro F1/Dice: 0.631
+glaucoma confusion matrix:
+[[9 1 0]
+ [0 2 3]
+ [0 2 3]]
+Memory allocated:  24.970109462738037
+
+--- Fold 5/5 ---
+Step 1: glaucoma_loss=0.5586780309677124, tc_loss=-2.156560185540002e-07, total_loss=0.5586777925491333
+[Epoch 1, Batch 1] loss: 0.559
+Step 2: glaucoma_loss=1.9637774229049683, tc_loss=-1.247250338565209e-07, total_loss=1.9637773036956787
+[Epoch 1, Batch 2] loss: 1.964
+Step 3: glaucoma_loss=0.3363887369632721, tc_loss=-2.1257587832224092e-07, total_loss=0.3363885283470154
+[Epoch 1, Batch 3] loss: 0.336
+Step 4: glaucoma_loss=0.6040161848068237, tc_loss=-1.3191381640353938e-07, total_loss=0.6040160655975342
+[Epoch 1, Batch 4] loss: 0.604
+Step 5: glaucoma_loss=0.6012709140777588, tc_loss=-1.0187075076828479e-07, total_loss=0.6012707948684692
+[Epoch 1, Batch 5] loss: 0.601
+Step 6: glaucoma_loss=0.18684452772140503, tc_loss=-9.837094694375992e-08, total_loss=0.18684442341327667
+[Epoch 1, Batch 6] loss: 0.187
+Step 7: glaucoma_loss=0.18165186047554016, tc_loss=-9.458606200496434e-08, total_loss=0.181651771068573
+[Epoch 1, Batch 7] loss: 0.182
+Step 8: glaucoma_loss=0.10761009156703949, tc_loss=-1.6446267636638368e-07, total_loss=0.10760992765426636
+[Epoch 1, Batch 8] loss: 0.108
+Step 9: glaucoma_loss=0.44319260120391846, tc_loss=-1.322010348303593e-07, total_loss=0.4431924819946289
+[Epoch 1, Batch 9] loss: 0.443
+Step 10: glaucoma_loss=0.25836580991744995, tc_loss=-1.5414411791425664e-07, total_loss=0.258365660905838
+[Epoch 1, Batch 10] loss: 0.258
+Step 11: glaucoma_loss=0.3304603099822998, tc_loss=-1.507567390035547e-07, total_loss=0.33046016097068787
+[Epoch 2, Batch 1] loss: 0.330
+Step 12: glaucoma_loss=0.11025726795196533, tc_loss=-1.2026652029817342e-07, total_loss=0.11025714874267578
+[Epoch 2, Batch 2] loss: 0.110
+Step 13: glaucoma_loss=0.3802589178085327, tc_loss=-7.162128667914658e-08, total_loss=0.38025885820388794
+[Epoch 2, Batch 3] loss: 0.380
+Step 14: glaucoma_loss=0.05617862939834595, tc_loss=-1.0105882211064455e-07, total_loss=0.05617852881550789
+[Epoch 2, Batch 4] loss: 0.056
+Step 15: glaucoma_loss=0.06830918043851852, tc_loss=-1.1820541203633184e-07, total_loss=0.06830906122922897
+[Epoch 2, Batch 5] loss: 0.068
+Step 16: glaucoma_loss=0.28257185220718384, tc_loss=-8.165152962646972e-08, total_loss=0.2825717628002167
+[Epoch 2, Batch 6] loss: 0.283
+Step 17: glaucoma_loss=0.3304404616355896, tc_loss=-1.093732407753123e-07, total_loss=0.33044034242630005
+[Epoch 2, Batch 7] loss: 0.330
+Step 18: glaucoma_loss=0.2318153977394104, tc_loss=-6.666028866675333e-08, total_loss=0.23181533813476562
+[Epoch 2, Batch 8] loss: 0.232
+Step 19: glaucoma_loss=0.32236164808273315, tc_loss=-6.924283297848888e-08, total_loss=0.3223615884780884
+[Epoch 2, Batch 9] loss: 0.322
+Step 20: glaucoma_loss=0.1289864033460617, tc_loss=-6.249381954148704e-08, total_loss=0.12898634374141693
+[Epoch 2, Batch 10] loss: 0.129
+Step 21: glaucoma_loss=0.08710908889770508, tc_loss=-6.182619927130872e-08, total_loss=0.0871090292930603
+[Epoch 3, Batch 1] loss: 0.087
+Step 22: glaucoma_loss=0.07810472697019577, tc_loss=-7.282242222572677e-08, total_loss=0.0781046524643898
+[Epoch 3, Batch 2] loss: 0.078
+Step 23: glaucoma_loss=0.2109450250864029, tc_loss=-4.9433623416916816e-08, total_loss=0.2109449803829193
+[Epoch 3, Batch 3] loss: 0.211
+Step 24: glaucoma_loss=0.2172149121761322, tc_loss=-3.9245884408956046e-08, total_loss=0.21721486747264862
+[Epoch 3, Batch 4] loss: 0.217
+Step 25: glaucoma_loss=0.1834740936756134, tc_loss=-6.817566600147984e-08, total_loss=0.18347401916980743
+[Epoch 3, Batch 5] loss: 0.183
+Step 26: glaucoma_loss=0.1279582977294922, tc_loss=-1.1092229215137195e-07, total_loss=0.12795819342136383
+[Epoch 3, Batch 6] loss: 0.128
+Step 27: glaucoma_loss=0.06930170953273773, tc_loss=-5.076872753306816e-08, total_loss=0.06930165737867355
+[Epoch 3, Batch 7] loss: 0.069
+Step 28: glaucoma_loss=0.13731271028518677, tc_loss=-6.542280743815354e-08, total_loss=0.137312650680542
+[Epoch 3, Batch 8] loss: 0.137
+Step 29: glaucoma_loss=0.13752976059913635, tc_loss=-4.644780347007327e-08, total_loss=0.13752971589565277
+[Epoch 3, Batch 9] loss: 0.138
+Step 30: glaucoma_loss=0.0750352218747139, tc_loss=-6.255608013816527e-08, total_loss=0.07503516227006912
+[Epoch 3, Batch 10] loss: 0.075
+Step 31: glaucoma_loss=0.0031455729622393847, tc_loss=-8.224028533732054e-08, total_loss=0.003145490773022175
+[Epoch 4, Batch 1] loss: 0.003
+Step 32: glaucoma_loss=0.08489424735307693, tc_loss=-5.943857104284689e-08, total_loss=0.08489418774843216
+[Epoch 4, Batch 2] loss: 0.085
+Step 33: glaucoma_loss=0.144485205411911, tc_loss=-4.009951908301446e-08, total_loss=0.14448516070842743
+[Epoch 4, Batch 3] loss: 0.144
+Step 34: glaucoma_loss=0.032532185316085815, tc_loss=-7.473202572327865e-08, total_loss=0.032532110810279846
+[Epoch 4, Batch 4] loss: 0.033
+Step 35: glaucoma_loss=0.07462766766548157, tc_loss=-5.434538365989284e-08, total_loss=0.07462761551141739
+[Epoch 4, Batch 5] loss: 0.075
+Step 36: glaucoma_loss=0.06123420223593712, tc_loss=-6.656305231445004e-08, total_loss=0.061234135180711746
+[Epoch 4, Batch 6] loss: 0.061
+Step 37: glaucoma_loss=0.04851248860359192, tc_loss=-4.0643442389409756e-08, total_loss=0.048512447625398636
+[Epoch 4, Batch 7] loss: 0.049
+Step 38: glaucoma_loss=0.032791364938020706, tc_loss=-6.360676820804657e-08, total_loss=0.03279130160808563
+[Epoch 4, Batch 8] loss: 0.033
+Step 39: glaucoma_loss=0.12495623528957367, tc_loss=-4.604033279065334e-08, total_loss=0.12495619058609009
+[Epoch 4, Batch 9] loss: 0.125
+Step 40: glaucoma_loss=0.06681894510984421, tc_loss=-5.212822884459456e-08, total_loss=0.06681889295578003
+[Epoch 4, Batch 10] loss: 0.067
+Step 41: glaucoma_loss=0.03420349210500717, tc_loss=-1.608451896117913e-08, total_loss=0.03420347720384598
+[Epoch 5, Batch 1] loss: 0.034
+Step 42: glaucoma_loss=0.09281915426254272, tc_loss=-3.5982640156362325e-08, total_loss=0.09281911700963974
+[Epoch 5, Batch 2] loss: 0.093
+Step 43: glaucoma_loss=0.049665652215480804, tc_loss=-4.585785973176826e-08, total_loss=0.04966560751199722
+[Epoch 5, Batch 3] loss: 0.050
+Step 44: glaucoma_loss=0.10885658115148544, tc_loss=-3.55925834583104e-08, total_loss=0.10885654389858246
+[Epoch 5, Batch 4] loss: 0.109
+Step 45: glaucoma_loss=0.025457026436924934, tc_loss=-3.818443872205535e-08, total_loss=0.0254569873213768
+[Epoch 5, Batch 5] loss: 0.025
+Step 46: glaucoma_loss=0.03190948814153671, tc_loss=-3.9296875797845136e-08, total_loss=0.03190944716334343
+[Epoch 5, Batch 6] loss: 0.032
+Step 47: glaucoma_loss=0.010338917374610901, tc_loss=-6.993243459874066e-08, total_loss=0.010338847525417805
+[Epoch 5, Batch 7] loss: 0.010
+Step 48: glaucoma_loss=0.09395997226238251, tc_loss=-6.528241556225113e-08, total_loss=0.09395990520715714
+[Epoch 5, Batch 8] loss: 0.094
+Step 49: glaucoma_loss=0.05149591714143753, tc_loss=-6.900798439346545e-08, total_loss=0.05149584636092186
+[Epoch 5, Batch 9] loss: 0.051
+Step 50: glaucoma_loss=0.017058812081813812, tc_loss=-4.248633445058658e-08, total_loss=0.01705876924097538
+[Epoch 5, Batch 10] loss: 0.017
+Step 51: glaucoma_loss=0.16465651988983154, tc_loss=-5.048181037636823e-08, total_loss=0.16465647518634796
+[Epoch 6, Batch 1] loss: 0.165
+Step 52: glaucoma_loss=0.018039856106042862, tc_loss=-9.177715583064128e-08, total_loss=0.01803976483643055
+[Epoch 6, Batch 2] loss: 0.018
+Step 53: glaucoma_loss=0.031030472368001938, tc_loss=-6.137265131656023e-08, total_loss=0.031030410900712013
+[Epoch 6, Batch 3] loss: 0.031
+Step 54: glaucoma_loss=0.02236110344529152, tc_loss=-9.858663361228538e-08, total_loss=0.02236100472509861
+[Epoch 6, Batch 4] loss: 0.022
+Step 55: glaucoma_loss=0.03205143287777901, tc_loss=-5.083702490082942e-08, total_loss=0.03205138072371483
+[Epoch 6, Batch 5] loss: 0.032
+Step 56: glaucoma_loss=0.04523778706789017, tc_loss=-8.269284990092274e-08, total_loss=0.0452377051115036
+[Epoch 6, Batch 6] loss: 0.045
+Step 57: glaucoma_loss=0.01725165545940399, tc_loss=-8.333767596013787e-08, total_loss=0.017251571640372276
+[Epoch 6, Batch 7] loss: 0.017
+Step 58: glaucoma_loss=0.016198817640542984, tc_loss=-6.69946416564926e-08, total_loss=0.01619875058531761
+[Epoch 6, Batch 8] loss: 0.016
+Step 59: glaucoma_loss=0.036413367837667465, tc_loss=-7.381713658105582e-08, total_loss=0.036413293331861496
+[Epoch 6, Batch 9] loss: 0.036
+Step 60: glaucoma_loss=0.024410828948020935, tc_loss=-7.887938977546583e-08, total_loss=0.024410750716924667
+[Epoch 6, Batch 10] loss: 0.024
+Step 61: glaucoma_loss=0.026631373912096024, tc_loss=-6.368965728142939e-08, total_loss=0.02663131058216095
+[Epoch 7, Batch 1] loss: 0.027
+Step 62: glaucoma_loss=0.04166761413216591, tc_loss=-6.753814432158834e-08, total_loss=0.041667547076940536
+[Epoch 7, Batch 2] loss: 0.042
+Step 63: glaucoma_loss=0.0493076890707016, tc_loss=-5.665701223733777e-08, total_loss=0.04930763319134712
+[Epoch 7, Batch 3] loss: 0.049
+Step 64: glaucoma_loss=0.009928028099238873, tc_loss=-7.873819072301559e-08, total_loss=0.00992794893682003
+[Epoch 7, Batch 4] loss: 0.010
+Step 65: glaucoma_loss=0.022839248180389404, tc_loss=-7.317755716940156e-08, total_loss=0.022839175537228584
+[Epoch 7, Batch 5] loss: 0.023
+Step 66: glaucoma_loss=0.010065000504255295, tc_loss=-6.354977699629671e-08, total_loss=0.010064937174320221
+[Epoch 7, Batch 6] loss: 0.010
+Step 67: glaucoma_loss=0.016423728317022324, tc_loss=-7.940756745483669e-08, total_loss=0.016423648223280907
+[Epoch 7, Batch 7] loss: 0.016
+Step 68: glaucoma_loss=0.026362920179963112, tc_loss=-5.4890119827177845e-08, total_loss=0.026362866163253784
+[Epoch 7, Batch 8] loss: 0.026
+Step 69: glaucoma_loss=0.004836398642510176, tc_loss=-7.897566547399038e-08, total_loss=0.004836319480091333
+[Epoch 7, Batch 9] loss: 0.005
+Step 70: glaucoma_loss=0.030964713543653488, tc_loss=-8.728647458156048e-08, total_loss=0.030964625999331474
+[Epoch 7, Batch 10] loss: 0.031
+Step 71: glaucoma_loss=0.04757138341665268, tc_loss=-5.974451369183953e-08, total_loss=0.047571323812007904
+[Epoch 8, Batch 1] loss: 0.048
+Step 72: glaucoma_loss=0.029572244733572006, tc_loss=-7.739657803540467e-08, total_loss=0.02957216650247574
+[Epoch 8, Batch 2] loss: 0.030
+Step 73: glaucoma_loss=0.04025410860776901, tc_loss=-5.263874527372537e-08, total_loss=0.040254056453704834
+[Epoch 8, Batch 3] loss: 0.040
+Step 74: glaucoma_loss=0.021633177995681763, tc_loss=-3.9971467913346714e-08, total_loss=0.02163313888013363
+[Epoch 8, Batch 4] loss: 0.022
+Step 75: glaucoma_loss=0.01663310080766678, tc_loss=-1.0024464245361742e-07, total_loss=0.01663300022482872
+[Epoch 8, Batch 5] loss: 0.017
+Step 76: glaucoma_loss=0.006370121613144875, tc_loss=-1.0257766689392157e-07, total_loss=0.006370019167661667
+[Epoch 8, Batch 6] loss: 0.006
+Step 77: glaucoma_loss=0.008756943047046661, tc_loss=-7.028378377071932e-08, total_loss=0.008756873197853565
+[Epoch 8, Batch 7] loss: 0.009
+Step 78: glaucoma_loss=0.022153256461024284, tc_loss=-7.552947636213503e-08, total_loss=0.022153180092573166
+[Epoch 8, Batch 8] loss: 0.022
+Step 79: glaucoma_loss=0.005821872968226671, tc_loss=-8.324824420924415e-08, total_loss=0.005821789614856243
+[Epoch 8, Batch 9] loss: 0.006
+Step 80: glaucoma_loss=0.008298059925436974, tc_loss=-6.406762054211868e-08, total_loss=0.008297995664179325
+[Epoch 8, Batch 10] loss: 0.008
+Step 81: glaucoma_loss=0.02515939436852932, tc_loss=-6.945441555217258e-08, total_loss=0.025159325450658798
+[Epoch 9, Batch 1] loss: 0.025
+Step 82: glaucoma_loss=0.015558629296720028, tc_loss=-6.326720267679776e-08, total_loss=0.015558565966784954
+[Epoch 9, Batch 2] loss: 0.016
+Step 83: glaucoma_loss=0.014527935534715652, tc_loss=-6.431353085645242e-08, total_loss=0.014527871273458004
+[Epoch 9, Batch 3] loss: 0.015
+Step 84: glaucoma_loss=0.023001812398433685, tc_loss=-6.120640136941803e-08, total_loss=0.02300175093114376
+[Epoch 9, Batch 4] loss: 0.023
+Step 85: glaucoma_loss=0.011048609390854836, tc_loss=-9.790190915737185e-08, total_loss=0.011048511601984501
+[Epoch 9, Batch 5] loss: 0.011
+Step 86: glaucoma_loss=0.016538608819246292, tc_loss=-7.072936796248541e-08, total_loss=0.01653853803873062
+[Epoch 9, Batch 6] loss: 0.017
+Step 87: glaucoma_loss=0.024024520069360733, tc_loss=-7.408785904772231e-08, total_loss=0.024024445563554764
+[Epoch 9, Batch 7] loss: 0.024
+Step 88: glaucoma_loss=0.014906519092619419, tc_loss=-5.57345060769876e-08, total_loss=0.014906463213264942
+[Epoch 9, Batch 8] loss: 0.015
+Step 89: glaucoma_loss=0.01747208647429943, tc_loss=-1.1092633940279484e-07, total_loss=0.017471974715590477
+[Epoch 9, Batch 9] loss: 0.017
+Step 90: glaucoma_loss=0.017407376319169998, tc_loss=-5.426785492090858e-08, total_loss=0.01740732230246067
+[Epoch 9, Batch 10] loss: 0.017
+Step 91: glaucoma_loss=0.011528374627232552, tc_loss=-5.1777118414975125e-08, total_loss=0.011528322473168373
+[Epoch 10, Batch 1] loss: 0.012
+Step 92: glaucoma_loss=0.0036966579500585794, tc_loss=-8.963416462393071e-08, total_loss=0.0036965683102607727
+[Epoch 10, Batch 2] loss: 0.004
+Step 93: glaucoma_loss=0.022607959806919098, tc_loss=-6.528881613121484e-08, total_loss=0.022607894614338875
+[Epoch 10, Batch 3] loss: 0.023
+Step 94: glaucoma_loss=0.01341160386800766, tc_loss=-5.25870291312458e-08, total_loss=0.013411551713943481
+[Epoch 10, Batch 4] loss: 0.013
+Step 95: glaucoma_loss=0.0189051553606987, tc_loss=-7.47484193652781e-08, total_loss=0.01890508085489273
+[Epoch 10, Batch 5] loss: 0.019
+Step 96: glaucoma_loss=0.010047471150755882, tc_loss=-1.2099740160920193e-07, total_loss=0.010047350078821182
+[Epoch 10, Batch 6] loss: 0.010
+Step 97: glaucoma_loss=0.02640102244913578, tc_loss=-7.157046866268502e-08, total_loss=0.02640095166862011
+[Epoch 10, Batch 7] loss: 0.026
+Step 98: glaucoma_loss=0.012608103454113007, tc_loss=-5.497250299413281e-08, total_loss=0.012608048506081104
+[Epoch 10, Batch 8] loss: 0.013
+Step 99: glaucoma_loss=0.02732936665415764, tc_loss=-7.100303491824889e-08, total_loss=0.027329295873641968
+[Epoch 10, Batch 9] loss: 0.027
+Step 100: glaucoma_loss=0.009265282191336155, tc_loss=-7.101833716660622e-08, total_loss=0.009265211410820484
+[Epoch 10, Batch 10] loss: 0.009
+glaucoma accuracy: 75.00%
+glaucoma macro F1/Dice: 0.675
+glaucoma confusion matrix:
+[[10  0  0]
+ [ 2  3  1]
+ [ 0  2  2]]
+
+--- glaucoma five-fold validation summary ---
+Accuracy (%): 74.000 +/- 4.183
+Macro F1: 0.669 +/- 0.055
+Memory allocated:  29.350318431854248
+
+--- Fold 1/5 ---
+Focal loss: tensor(0.0047, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 1: segmentation_loss=0.004719904623925686, tc_loss=-7.026717980807007e-08, total_loss=0.004719834309071302
+[Epoch 1, Batch 1] loss: 0.005
+Focal loss: tensor(0.0566, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 2: segmentation_loss=0.05659349635243416, tc_loss=-6.867412594147027e-08, total_loss=0.056593429297208786
+[Epoch 1, Batch 2] loss: 0.057
+Focal loss: tensor(0.0170, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 3: segmentation_loss=0.016994591802358627, tc_loss=-6.52274536605546e-08, total_loss=0.016994526609778404
+[Epoch 1, Batch 3] loss: 0.017
+Focal loss: tensor(0.0186, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 4: segmentation_loss=0.018647149205207825, tc_loss=-4.828309556614841e-08, total_loss=0.018647100776433945
+[Epoch 1, Batch 4] loss: 0.019
+Focal loss: tensor(0.0121, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 5: segmentation_loss=0.012141999788582325, tc_loss=-7.697353225921689e-08, total_loss=0.012141922488808632
+[Epoch 1, Batch 5] loss: 0.012
+Focal loss: tensor(0.0124, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 6: segmentation_loss=0.012414435856044292, tc_loss=-4.7879888143143036e-08, total_loss=0.012414388358592987
+[Epoch 1, Batch 6] loss: 0.012
+Focal loss: tensor(0.0068, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 7: segmentation_loss=0.006767744198441505, tc_loss=-4.025163207188598e-08, total_loss=0.006767704151570797
+[Epoch 1, Batch 7] loss: 0.007
+Focal loss: tensor(0.0040, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 8: segmentation_loss=0.003987862262874842, tc_loss=-4.554114809707244e-08, total_loss=0.0039878166280686855
+[Epoch 1, Batch 8] loss: 0.004
+Focal loss: tensor(0.0052, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 9: segmentation_loss=0.005208742804825306, tc_loss=-3.743739114270284e-08, total_loss=0.005208705551922321
+[Epoch 1, Batch 9] loss: 0.005
+Focal loss: tensor(0.0051, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 10: segmentation_loss=0.00513869896531105, tc_loss=-3.912954298357363e-08, total_loss=0.0051386598497629166
+[Epoch 1, Batch 10] loss: 0.005
+Focal loss: tensor(0.0062, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 11: segmentation_loss=0.006199021823704243, tc_loss=-3.586408467981528e-08, total_loss=0.00619898596778512
+[Epoch 2, Batch 1] loss: 0.006
+Focal loss: tensor(0.0036, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 12: segmentation_loss=0.003620165167376399, tc_loss=-4.012465524283471e-08, total_loss=0.0036201251205056906
+[Epoch 2, Batch 2] loss: 0.004
+Focal loss: tensor(0.0048, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 13: segmentation_loss=0.004802139010280371, tc_loss=-6.391138640537974e-08, total_loss=0.0048020752146840096
+[Epoch 2, Batch 3] loss: 0.005
+Focal loss: tensor(0.0036, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 14: segmentation_loss=0.003566689556464553, tc_loss=-7.031263749013306e-08, total_loss=0.0035666192416101694
+[Epoch 2, Batch 4] loss: 0.004
+Focal loss: tensor(0.0041, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 15: segmentation_loss=0.0041276272386312485, tc_loss=-6.793958391426713e-08, total_loss=0.0041275592520833015
+[Epoch 2, Batch 5] loss: 0.004
+Focal loss: tensor(0.0042, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 16: segmentation_loss=0.00420991750434041, tc_loss=-7.054667321426677e-08, total_loss=0.004209847189486027
+[Epoch 2, Batch 6] loss: 0.004
+Focal loss: tensor(0.0042, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 17: segmentation_loss=0.004166475497186184, tc_loss=-6.813968411734095e-08, total_loss=0.004166407510638237
+[Epoch 2, Batch 7] loss: 0.004
+Focal loss: tensor(0.0033, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 18: segmentation_loss=0.0033309003338217735, tc_loss=-8.591742357566546e-08, total_loss=0.0033308144193142653
+[Epoch 2, Batch 8] loss: 0.003
+Focal loss: tensor(0.0035, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 19: segmentation_loss=0.003538950579240918, tc_loss=-9.171493502435625e-08, total_loss=0.0035388588439673185
+[Epoch 2, Batch 9] loss: 0.004
+Focal loss: tensor(0.0036, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 20: segmentation_loss=0.0036322427913546562, tc_loss=-1.0107819434779231e-07, total_loss=0.0036321417428553104
+[Epoch 2, Batch 10] loss: 0.004
+Focal loss: tensor(0.0035, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 21: segmentation_loss=0.0035452665761113167, tc_loss=-9.772734301805031e-08, total_loss=0.003545168787240982
+[Epoch 3, Batch 1] loss: 0.004
+Focal loss: tensor(0.0034, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 22: segmentation_loss=0.0034005604684352875, tc_loss=-1.3879750895284815e-07, total_loss=0.0034004217013716698
+[Epoch 3, Batch 2] loss: 0.003
+Focal loss: tensor(0.0037, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 23: segmentation_loss=0.003673747181892395, tc_loss=-1.4209106211637845e-07, total_loss=0.003673605155199766
+[Epoch 3, Batch 3] loss: 0.004
+Focal loss: tensor(0.0035, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 24: segmentation_loss=0.0034645115956664085, tc_loss=-1.6263199995592006e-07, total_loss=0.003464349079877138
+[Epoch 3, Batch 4] loss: 0.003
+Focal loss: tensor(0.0030, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 25: segmentation_loss=0.003024609060958028, tc_loss=-1.716202859824989e-07, total_loss=0.003024437464773655
+[Epoch 3, Batch 5] loss: 0.003
+Focal loss: tensor(0.0029, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 26: segmentation_loss=0.0029440505895763636, tc_loss=-1.8187460000262947e-07, total_loss=0.00294386874884367
+[Epoch 3, Batch 6] loss: 0.003
+Focal loss: tensor(0.0026, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 27: segmentation_loss=0.0026191207580268383, tc_loss=-1.9719454940059223e-07, total_loss=0.0026189235504716635
+[Epoch 3, Batch 7] loss: 0.003
+Focal loss: tensor(0.0031, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 28: segmentation_loss=0.003093245904892683, tc_loss=-2.1087557797727643e-07, total_loss=0.0030930349603295326
+[Epoch 3, Batch 8] loss: 0.003
+Focal loss: tensor(0.0025, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 29: segmentation_loss=0.002478849608451128, tc_loss=-2.5139956960629206e-07, total_loss=0.002478598151355982
+[Epoch 3, Batch 9] loss: 0.002
+Focal loss: tensor(0.0028, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 30: segmentation_loss=0.002801395021378994, tc_loss=-2.8848612600995697e-07, total_loss=0.002801106544211507
+[Epoch 3, Batch 10] loss: 0.003
+Focal loss: tensor(0.0024, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 31: segmentation_loss=0.002438256051391363, tc_loss=-3.036694124602946e-07, total_loss=0.0024379524402320385
+[Epoch 4, Batch 1] loss: 0.002
+Focal loss: tensor(0.0025, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 32: segmentation_loss=0.002457910683006048, tc_loss=-3.650087819551118e-07, total_loss=0.002457545604556799
+[Epoch 4, Batch 2] loss: 0.002
+Focal loss: tensor(0.0024, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 33: segmentation_loss=0.0023833471350371838, tc_loss=-3.8997777664917524e-07, total_loss=0.0023829571437090635
+[Epoch 4, Batch 3] loss: 0.002
+Focal loss: tensor(0.0020, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 34: segmentation_loss=0.002047555521130562, tc_loss=-4.2151114030275496e-07, total_loss=0.0020471340976655483
+[Epoch 4, Batch 4] loss: 0.002
+Focal loss: tensor(0.0025, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 35: segmentation_loss=0.002511863363906741, tc_loss=-4.7297394303313925e-07, total_loss=0.00251139048486948
+[Epoch 4, Batch 5] loss: 0.003
+Focal loss: tensor(0.0019, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 36: segmentation_loss=0.0019000053871423006, tc_loss=-5.291587513056584e-07, total_loss=0.0018994762795045972
+[Epoch 4, Batch 6] loss: 0.002
+Focal loss: tensor(0.0018, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 37: segmentation_loss=0.001788164721801877, tc_loss=-6.131412192189601e-07, total_loss=0.0017875515623018146
+[Epoch 4, Batch 7] loss: 0.002
+Focal loss: tensor(0.0018, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 38: segmentation_loss=0.0018307070713490248, tc_loss=-6.807686986576301e-07, total_loss=0.0018300262745469809
+[Epoch 4, Batch 8] loss: 0.002
+Focal loss: tensor(0.0015, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 39: segmentation_loss=0.00153840403072536, tc_loss=-7.718104825471529e-07, total_loss=0.0015376321971416473
+[Epoch 4, Batch 9] loss: 0.002
+Focal loss: tensor(0.0016, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 40: segmentation_loss=0.001608853810466826, tc_loss=-8.716064257896506e-07, total_loss=0.0016079822089523077
+[Epoch 4, Batch 10] loss: 0.002
+Focal loss: tensor(0.0014, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 41: segmentation_loss=0.0014119178522378206, tc_loss=-9.462290108785965e-07, total_loss=0.0014109716285020113
+[Epoch 5, Batch 1] loss: 0.001
+Focal loss: tensor(0.0014, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 42: segmentation_loss=0.0014477071817964315, tc_loss=-1.071878978109453e-06, total_loss=0.001446635345928371
+[Epoch 5, Batch 2] loss: 0.001
+Focal loss: tensor(0.0014, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 43: segmentation_loss=0.0014103655703365803, tc_loss=-1.1880914826178925e-06, total_loss=0.0014091774355620146
+[Epoch 5, Batch 3] loss: 0.001
+Focal loss: tensor(0.0014, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 44: segmentation_loss=0.0013613454066216946, tc_loss=-1.382377558911685e-06, total_loss=0.0013599629746749997
+[Epoch 5, Batch 4] loss: 0.001
+Focal loss: tensor(0.0013, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 45: segmentation_loss=0.0012750347377732396, tc_loss=-1.5061756130307914e-06, total_loss=0.0012735285563394427
+[Epoch 5, Batch 5] loss: 0.001
+Focal loss: tensor(0.0011, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 46: segmentation_loss=0.0010646109003573656, tc_loss=-1.7312788259005176e-06, total_loss=0.0010628795716911554
+[Epoch 5, Batch 6] loss: 0.001
+Focal loss: tensor(0.0009, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 47: segmentation_loss=0.000933270959649235, tc_loss=-1.92538027476985e-06, total_loss=0.0009313455666415393
+[Epoch 5, Batch 7] loss: 0.001
+Focal loss: tensor(0.0011, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 48: segmentation_loss=0.0010697037214413285, tc_loss=-2.144483914889861e-06, total_loss=0.0010675592347979546
+[Epoch 5, Batch 8] loss: 0.001
+Focal loss: tensor(0.0010, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 49: segmentation_loss=0.0009858481353148818, tc_loss=-2.4372784537263215e-06, total_loss=0.000983410864137113
+[Epoch 5, Batch 9] loss: 0.001
+Focal loss: tensor(0.0008, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 50: segmentation_loss=0.0008365999674424529, tc_loss=-2.681224395928439e-06, total_loss=0.0008339187479577959
+[Epoch 5, Batch 10] loss: 0.001
+Focal loss: tensor(0.0010, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 51: segmentation_loss=0.001018727314658463, tc_loss=-2.966819010907784e-06, total_loss=0.0010157604701817036
+[Epoch 6, Batch 1] loss: 0.001
+Focal loss: tensor(0.0008, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 52: segmentation_loss=0.0007909804699011147, tc_loss=-2.997240153490566e-06, total_loss=0.0007879832410253584
+[Epoch 6, Batch 2] loss: 0.001
+Focal loss: tensor(0.0009, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 53: segmentation_loss=0.0009253490716218948, tc_loss=-3.033306529687252e-06, total_loss=0.0009223157539963722
+[Epoch 6, Batch 3] loss: 0.001
+Focal loss: tensor(0.0010, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 54: segmentation_loss=0.0009515737765468657, tc_loss=-3.149602343910374e-06, total_loss=0.000948424160014838
+[Epoch 6, Batch 4] loss: 0.001
+Focal loss: tensor(0.0008, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 55: segmentation_loss=0.0008270444814115763, tc_loss=-3.1951069104252385e-06, total_loss=0.0008238493464887142
+[Epoch 6, Batch 5] loss: 0.001
+Focal loss: tensor(0.0009, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 56: segmentation_loss=0.0009382849675603211, tc_loss=-3.169152478221804e-06, total_loss=0.0009351157932542264
+[Epoch 6, Batch 6] loss: 0.001
+Focal loss: tensor(0.0007, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 57: segmentation_loss=0.0007310847868211567, tc_loss=-3.266737621743232e-06, total_loss=0.0007278180564753711
+[Epoch 6, Batch 7] loss: 0.001
+Focal loss: tensor(0.0009, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 58: segmentation_loss=0.0009483511676080525, tc_loss=-3.228099012630992e-06, total_loss=0.0009451230871491134
+[Epoch 6, Batch 8] loss: 0.001
+Focal loss: tensor(0.0009, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 59: segmentation_loss=0.000877809536177665, tc_loss=-3.2653511880198494e-06, total_loss=0.0008745442028157413
+[Epoch 6, Batch 9] loss: 0.001
+Focal loss: tensor(0.0008, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 60: segmentation_loss=0.0007625016733072698, tc_loss=-3.3934637031052264e-06, total_loss=0.0007591082248836756
+[Epoch 6, Batch 10] loss: 0.001
+Focal loss: tensor(0.0009, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 61: segmentation_loss=0.0009255748009309173, tc_loss=-3.41372870025225e-06, total_loss=0.0009221610962413251
+[Epoch 7, Batch 1] loss: 0.001
+Focal loss: tensor(0.0009, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 62: segmentation_loss=0.0009242255473509431, tc_loss=-3.489044320303947e-06, total_loss=0.0009207365219481289
+[Epoch 7, Batch 2] loss: 0.001
+Focal loss: tensor(0.0007, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 63: segmentation_loss=0.0007253822986967862, tc_loss=-3.5407530958764257e-06, total_loss=0.0007218415266834199
+[Epoch 7, Batch 3] loss: 0.001
+Focal loss: tensor(0.0010, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 64: segmentation_loss=0.000995058217085898, tc_loss=-3.594227382563986e-06, total_loss=0.0009914640104398131
+[Epoch 7, Batch 4] loss: 0.001
+Focal loss: tensor(0.0009, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 65: segmentation_loss=0.0009140318143181503, tc_loss=-3.584848309401423e-06, total_loss=0.0009104469791054726
+[Epoch 7, Batch 5] loss: 0.001
+Focal loss: tensor(0.0009, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 66: segmentation_loss=0.0009183603688143194, tc_loss=-3.69953595509287e-06, total_loss=0.0009146608063019812
+[Epoch 7, Batch 6] loss: 0.001
+Focal loss: tensor(0.0008, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 67: segmentation_loss=0.000783412775490433, tc_loss=-3.71696223737672e-06, total_loss=0.0007796958088874817
+[Epoch 7, Batch 7] loss: 0.001
+Focal loss: tensor(0.0007, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 68: segmentation_loss=0.0007167432340793312, tc_loss=-3.7439884181367236e-06, total_loss=0.000712999259121716
+[Epoch 7, Batch 8] loss: 0.001
+Focal loss: tensor(0.0008, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 69: segmentation_loss=0.0008053837809711695, tc_loss=-3.800862759817392e-06, total_loss=0.0008015829371288419
+[Epoch 7, Batch 9] loss: 0.001
+Focal loss: tensor(0.0008, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 70: segmentation_loss=0.0007503788219764829, tc_loss=-3.8018275517970324e-06, total_loss=0.0007465769886039197
+[Epoch 7, Batch 10] loss: 0.001
+Focal loss: tensor(0.0007, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 71: segmentation_loss=0.0006811922066845, tc_loss=-3.98118791054003e-06, total_loss=0.0006772110355086625
+[Epoch 8, Batch 1] loss: 0.001
+Focal loss: tensor(0.0008, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 72: segmentation_loss=0.0007509391871280968, tc_loss=-4.061848449055106e-06, total_loss=0.0007468773401342332
+[Epoch 8, Batch 2] loss: 0.001
+Focal loss: tensor(0.0008, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 73: segmentation_loss=0.000848510127980262, tc_loss=-4.024060763185844e-06, total_loss=0.0008444860577583313
+[Epoch 8, Batch 3] loss: 0.001
+Focal loss: tensor(0.0009, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 74: segmentation_loss=0.0008763425867073238, tc_loss=-4.115253977943212e-06, total_loss=0.0008722273050807416
+[Epoch 8, Batch 4] loss: 0.001
+Focal loss: tensor(0.0008, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 75: segmentation_loss=0.0007972022285684943, tc_loss=-4.200203693471849e-06, total_loss=0.0007930020219646394
+[Epoch 8, Batch 5] loss: 0.001
+Focal loss: tensor(0.0011, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 76: segmentation_loss=0.0010777449933812022, tc_loss=-4.174475179752335e-06, total_loss=0.001073570572771132
+[Epoch 8, Batch 6] loss: 0.001
+Focal loss: tensor(0.0009, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 77: segmentation_loss=0.0009133783169090748, tc_loss=-4.258346598362551e-06, total_loss=0.0009091199608519673
+[Epoch 8, Batch 7] loss: 0.001
+Focal loss: tensor(0.0008, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 78: segmentation_loss=0.0007954598404467106, tc_loss=-4.365585482446477e-06, total_loss=0.0007910942658782005
+[Epoch 8, Batch 8] loss: 0.001
+Focal loss: tensor(0.0008, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 79: segmentation_loss=0.0007785552297718823, tc_loss=-4.469553823582828e-06, total_loss=0.0007740856963209808
+[Epoch 8, Batch 9] loss: 0.001
+Focal loss: tensor(0.0007, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 80: segmentation_loss=0.0006942206528037786, tc_loss=-4.535185144050047e-06, total_loss=0.0006896854611113667
+[Epoch 8, Batch 10] loss: 0.001
+Focal loss: tensor(0.0009, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 81: segmentation_loss=0.0008947420865297318, tc_loss=-4.529800935415551e-06, total_loss=0.0008902123081497848
+[Epoch 9, Batch 1] loss: 0.001
+Focal loss: tensor(0.0008, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 82: segmentation_loss=0.0008221098687499762, tc_loss=-4.661940329242498e-06, total_loss=0.0008174479007720947
+[Epoch 9, Batch 2] loss: 0.001
+Focal loss: tensor(0.0007, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 83: segmentation_loss=0.0007393040577881038, tc_loss=-4.781053576152772e-06, total_loss=0.0007345229969359934
+[Epoch 9, Batch 3] loss: 0.001
+Focal loss: tensor(0.0009, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 84: segmentation_loss=0.0009022082667797804, tc_loss=-4.777779031428509e-06, total_loss=0.0008974304655566812
+[Epoch 9, Batch 4] loss: 0.001
+Focal loss: tensor(0.0008, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 85: segmentation_loss=0.0007577191572636366, tc_loss=-4.912159056402743e-06, total_loss=0.0007528070127591491
+[Epoch 9, Batch 5] loss: 0.001
+Focal loss: tensor(0.0008, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 86: segmentation_loss=0.0008018980734050274, tc_loss=-4.9325353757012635e-06, total_loss=0.0007969655562192202
+[Epoch 9, Batch 6] loss: 0.001
+Focal loss: tensor(0.0008, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 87: segmentation_loss=0.0008295397856272757, tc_loss=-4.988075306755491e-06, total_loss=0.000824551738332957
+[Epoch 9, Batch 7] loss: 0.001
+Focal loss: tensor(0.0007, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 88: segmentation_loss=0.0007127661374397576, tc_loss=-5.085035809315741e-06, total_loss=0.0007076811161823571
+[Epoch 9, Batch 8] loss: 0.001
+Focal loss: tensor(0.0006, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 89: segmentation_loss=0.0006323925917968154, tc_loss=-5.104895535623655e-06, total_loss=0.0006272877217270434
+[Epoch 9, Batch 9] loss: 0.001
+Focal loss: tensor(0.0009, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 90: segmentation_loss=0.0009025225881487131, tc_loss=-5.157117993803695e-06, total_loss=0.0008973654475994408
+[Epoch 9, Batch 10] loss: 0.001
+Focal loss: tensor(0.0009, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 91: segmentation_loss=0.000853974197525531, tc_loss=-5.23077542311512e-06, total_loss=0.0008487434242852032
+[Epoch 10, Batch 1] loss: 0.001
+Focal loss: tensor(0.0008, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 92: segmentation_loss=0.0008466191357001662, tc_loss=-5.383264942793176e-06, total_loss=0.0008412358583882451
+[Epoch 10, Batch 2] loss: 0.001
+Focal loss: tensor(0.0008, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 93: segmentation_loss=0.0007506447727791965, tc_loss=-5.4984531743684785e-06, total_loss=0.0007451463025063276
+[Epoch 10, Batch 3] loss: 0.001
+Focal loss: tensor(0.0008, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 94: segmentation_loss=0.000755088753066957, tc_loss=-5.590564251178876e-06, total_loss=0.000749498198274523
+[Epoch 10, Batch 4] loss: 0.001
+Focal loss: tensor(0.0007, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 95: segmentation_loss=0.0007175116334110498, tc_loss=-5.594469621428289e-06, total_loss=0.0007119171787053347
+[Epoch 10, Batch 5] loss: 0.001
+Focal loss: tensor(0.0007, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 96: segmentation_loss=0.0007046646205708385, tc_loss=-5.686959775630385e-06, total_loss=0.0006989776738919318
+[Epoch 10, Batch 6] loss: 0.001
+Focal loss: tensor(0.0008, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 97: segmentation_loss=0.0007655380759388208, tc_loss=-5.77219034312293e-06, total_loss=0.0007597659132443368
+[Epoch 10, Batch 7] loss: 0.001
+Focal loss: tensor(0.0008, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 98: segmentation_loss=0.0007799628656357527, tc_loss=-5.882568439119496e-06, total_loss=0.0007740802830085158
+[Epoch 10, Batch 8] loss: 0.001
+Focal loss: tensor(0.0008, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 99: segmentation_loss=0.0008228287333622575, tc_loss=-5.918391252635047e-06, total_loss=0.0008169103530235589
+[Epoch 10, Batch 9] loss: 0.001
+Focal loss: tensor(0.0008, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 100: segmentation_loss=0.0007760713342577219, tc_loss=-6.092592229833826e-06, total_loss=0.0007699787383899093
+[Epoch 10, Batch 10] loss: 0.001
+Segmentation Dice for class 0: 0.000
+Segmentation Dice for class 1: 0.347
+Segmentation Dice for class 2: 0.989
+segmentation accuracy: 97.59%
+segmentation macro F1/Dice: 0.446
+segmentation confusion matrix:
+[[     0   3158      0]
+ [     0   6432      4]
+ [     0  21025 972901]]
+Memory allocated:  29.350318431854248
+
+--- Fold 2/5 ---
+Focal loss: tensor(0.0083, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 1: segmentation_loss=0.008322376757860184, tc_loss=-1.2659047570195981e-07, total_loss=0.008322250097990036
+[Epoch 1, Batch 1] loss: 0.008
+Focal loss: tensor(0.0565, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 2: segmentation_loss=0.056459683924913406, tc_loss=-2.1796079181513052e-07, total_loss=0.0564594641327858
+[Epoch 1, Batch 2] loss: 0.056
+Focal loss: tensor(0.0128, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 3: segmentation_loss=0.012827686034142971, tc_loss=-1.5365067156380975e-07, total_loss=0.01282753236591816
+[Epoch 1, Batch 3] loss: 0.013
+Focal loss: tensor(0.0183, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 4: segmentation_loss=0.018336426466703415, tc_loss=-1.1952375871260302e-07, total_loss=0.018336307257413864
+[Epoch 1, Batch 4] loss: 0.018
+Focal loss: tensor(0.0139, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 5: segmentation_loss=0.01389728207141161, tc_loss=-7.573173661512556e-08, total_loss=0.013897206634283066
+[Epoch 1, Batch 5] loss: 0.014
+Focal loss: tensor(0.0091, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 6: segmentation_loss=0.009137197397649288, tc_loss=-1.044801365424064e-07, total_loss=0.009137093089520931
+[Epoch 1, Batch 6] loss: 0.009
+Focal loss: tensor(0.0096, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 7: segmentation_loss=0.009551995433866978, tc_loss=-8.758978538025986e-08, total_loss=0.009551907889544964
+[Epoch 1, Batch 7] loss: 0.010
+Focal loss: tensor(0.0078, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 8: segmentation_loss=0.007793401833623648, tc_loss=-9.040181225827837e-08, total_loss=0.00779331149533391
+[Epoch 1, Batch 8] loss: 0.008
+Focal loss: tensor(0.0064, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 9: segmentation_loss=0.006359267048537731, tc_loss=-1.0274134183418937e-07, total_loss=0.006359164137393236
+[Epoch 1, Batch 9] loss: 0.006
+Focal loss: tensor(0.0049, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 10: segmentation_loss=0.004864349961280823, tc_loss=-1.1392266969778575e-07, total_loss=0.004864235874265432
+[Epoch 1, Batch 10] loss: 0.005
+Focal loss: tensor(0.0057, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 11: segmentation_loss=0.005741466768085957, tc_loss=-1.2910192026538425e-07, total_loss=0.005741337779909372
+[Epoch 2, Batch 1] loss: 0.006
+Focal loss: tensor(0.0070, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 12: segmentation_loss=0.007032885681837797, tc_loss=-1.490665681558312e-07, total_loss=0.007032736670225859
+[Epoch 2, Batch 2] loss: 0.007
+Focal loss: tensor(0.0074, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 13: segmentation_loss=0.007423420902341604, tc_loss=-1.5576595160382568e-07, total_loss=0.007423264905810356
+[Epoch 2, Batch 3] loss: 0.007
+Focal loss: tensor(0.0058, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 14: segmentation_loss=0.005831959657371044, tc_loss=-1.7730294530338144e-07, total_loss=0.00583178224042058
+[Epoch 2, Batch 4] loss: 0.006
+Focal loss: tensor(0.0042, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 15: segmentation_loss=0.004229677375406027, tc_loss=-1.875793032013462e-07, total_loss=0.004229489713907242
+[Epoch 2, Batch 5] loss: 0.004
+Focal loss: tensor(0.0036, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 16: segmentation_loss=0.0036402177065610886, tc_loss=-2.0908018996124156e-07, total_loss=0.0036400086246430874
+[Epoch 2, Batch 6] loss: 0.004
+Focal loss: tensor(0.0037, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 17: segmentation_loss=0.0037084759678691626, tc_loss=-2.1341224964999128e-07, total_loss=0.003708262462168932
+[Epoch 2, Batch 7] loss: 0.004
+Focal loss: tensor(0.0047, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 18: segmentation_loss=0.004684742074459791, tc_loss=-2.309230694663711e-07, total_loss=0.0046845111064612865
+[Epoch 2, Batch 8] loss: 0.005
+Focal loss: tensor(0.0050, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 19: segmentation_loss=0.00500244926661253, tc_loss=-2.664359044501907e-07, total_loss=0.00500218290835619
+[Epoch 2, Batch 9] loss: 0.005
+Focal loss: tensor(0.0049, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 20: segmentation_loss=0.004863756708800793, tc_loss=-2.746473228398827e-07, total_loss=0.004863481968641281
+[Epoch 2, Batch 10] loss: 0.005
+Focal loss: tensor(0.0046, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 21: segmentation_loss=0.004578807391226292, tc_loss=-2.914789320129785e-07, total_loss=0.004578515887260437
+[Epoch 3, Batch 1] loss: 0.005
+Focal loss: tensor(0.0036, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 22: segmentation_loss=0.0035729503724724054, tc_loss=-3.5093707992928105e-07, total_loss=0.003572599496692419
+[Epoch 3, Batch 2] loss: 0.004
+Focal loss: tensor(0.0032, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 23: segmentation_loss=0.003163308370858431, tc_loss=-3.670443675218849e-07, total_loss=0.0031629414297640324
+[Epoch 3, Batch 3] loss: 0.003
+Focal loss: tensor(0.0038, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 24: segmentation_loss=0.0037992000579833984, tc_loss=-4.249705398251536e-07, total_loss=0.00379877514205873
+[Epoch 3, Batch 4] loss: 0.004
+Focal loss: tensor(0.0042, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 25: segmentation_loss=0.00415001017972827, tc_loss=-4.498670477914857e-07, total_loss=0.00414956035092473
+[Epoch 3, Batch 5] loss: 0.004
+Focal loss: tensor(0.0037, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 26: segmentation_loss=0.003720722859725356, tc_loss=-4.999891643819865e-07, total_loss=0.0037202229723334312
+[Epoch 3, Batch 6] loss: 0.004
+Focal loss: tensor(0.0037, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 27: segmentation_loss=0.003716266481205821, tc_loss=-5.532553586817813e-07, total_loss=0.0037157132755964994
+[Epoch 3, Batch 7] loss: 0.004
+Focal loss: tensor(0.0036, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 28: segmentation_loss=0.003581745782867074, tc_loss=-5.859566954313778e-07, total_loss=0.0035811597481369972
+[Epoch 3, Batch 8] loss: 0.004
+Focal loss: tensor(0.0037, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 29: segmentation_loss=0.0036637347657233477, tc_loss=-6.491222393378849e-07, total_loss=0.0036630856338888407
+[Epoch 3, Batch 9] loss: 0.004
+Focal loss: tensor(0.0032, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 30: segmentation_loss=0.003158306237310171, tc_loss=-7.262090548465494e-07, total_loss=0.0031575800385326147
+[Epoch 3, Batch 10] loss: 0.003
+Focal loss: tensor(0.0033, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 31: segmentation_loss=0.003272103378549218, tc_loss=-7.678698239033111e-07, total_loss=0.0032713355030864477
+[Epoch 4, Batch 1] loss: 0.003
+Focal loss: tensor(0.0034, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 32: segmentation_loss=0.003432328114286065, tc_loss=-8.524248187313788e-07, total_loss=0.0034314757212996483
+[Epoch 4, Batch 2] loss: 0.003
+Focal loss: tensor(0.0035, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 33: segmentation_loss=0.003549841232597828, tc_loss=-8.959198567026761e-07, total_loss=0.003548945300281048
+[Epoch 4, Batch 3] loss: 0.004
+Focal loss: tensor(0.0033, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 34: segmentation_loss=0.0032600276172161102, tc_loss=-1.0146710337721744e-06, total_loss=0.0032590129412710667
+[Epoch 4, Batch 4] loss: 0.003
+Focal loss: tensor(0.0035, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 35: segmentation_loss=0.003504327964037657, tc_loss=-1.1115789675386623e-06, total_loss=0.003503216430544853
+[Epoch 4, Batch 5] loss: 0.004
+Focal loss: tensor(0.0034, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 36: segmentation_loss=0.00344274565577507, tc_loss=-1.2048502867401113e-06, total_loss=0.0034415407571941614
+[Epoch 4, Batch 6] loss: 0.003
+Focal loss: tensor(0.0030, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 37: segmentation_loss=0.00300923571921885, tc_loss=-1.3314824172994123e-06, total_loss=0.0030079041607677937
+[Epoch 4, Batch 7] loss: 0.003
+Focal loss: tensor(0.0027, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 38: segmentation_loss=0.002686796011403203, tc_loss=-1.4491577530861833e-06, total_loss=0.0026853468734771013
+[Epoch 4, Batch 8] loss: 0.003
+Focal loss: tensor(0.0026, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 39: segmentation_loss=0.0026488066650927067, tc_loss=-1.5920424630166964e-06, total_loss=0.0026472145691514015
+[Epoch 4, Batch 9] loss: 0.003
+Focal loss: tensor(0.0026, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 40: segmentation_loss=0.0026236847043037415, tc_loss=-1.690572389634326e-06, total_loss=0.0026219941210001707
+[Epoch 4, Batch 10] loss: 0.003
+Focal loss: tensor(0.0028, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 41: segmentation_loss=0.0027519932482391596, tc_loss=-1.8708084098761902e-06, total_loss=0.0027501224540174007
+[Epoch 5, Batch 1] loss: 0.003
+Focal loss: tensor(0.0028, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 42: segmentation_loss=0.002785315038636327, tc_loss=-2.054421747743618e-06, total_loss=0.002783260541036725
+[Epoch 5, Batch 2] loss: 0.003
+Focal loss: tensor(0.0027, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 43: segmentation_loss=0.0026529734022915363, tc_loss=-2.2077552785049193e-06, total_loss=0.0026507657021284103
+[Epoch 5, Batch 3] loss: 0.003
+Focal loss: tensor(0.0029, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 44: segmentation_loss=0.0029028868302702904, tc_loss=-2.4738355932640843e-06, total_loss=0.002900413004681468
+[Epoch 5, Batch 4] loss: 0.003
+Focal loss: tensor(0.0023, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 45: segmentation_loss=0.00234701088629663, tc_loss=-2.706753366510384e-06, total_loss=0.0023443042300641537
+[Epoch 5, Batch 5] loss: 0.002
+Focal loss: tensor(0.0028, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 46: segmentation_loss=0.0028255684301257133, tc_loss=-2.9331771656870845e-06, total_loss=0.002822635229676962
+[Epoch 5, Batch 6] loss: 0.003
+Focal loss: tensor(0.0024, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 47: segmentation_loss=0.002387946704402566, tc_loss=-3.1996201869333164e-06, total_loss=0.0023847471456974745
+[Epoch 5, Batch 7] loss: 0.002
+Focal loss: tensor(0.0020, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 48: segmentation_loss=0.002047938294708729, tc_loss=-3.4879376471508294e-06, total_loss=0.00204445025883615
+[Epoch 5, Batch 8] loss: 0.002
+Focal loss: tensor(0.0022, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 49: segmentation_loss=0.0022495428565889597, tc_loss=-3.789084439631552e-06, total_loss=0.0022457537706941366
+[Epoch 5, Batch 9] loss: 0.002
+Focal loss: tensor(0.0021, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 50: segmentation_loss=0.0020853783935308456, tc_loss=-4.141972749494016e-06, total_loss=0.0020812363363802433
+[Epoch 5, Batch 10] loss: 0.002
+Focal loss: tensor(0.0022, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 51: segmentation_loss=0.002186593133956194, tc_loss=-4.519206049735658e-06, total_loss=0.0021820738911628723
+[Epoch 6, Batch 1] loss: 0.002
+Focal loss: tensor(0.0023, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 52: segmentation_loss=0.002250798512250185, tc_loss=-4.595884092850611e-06, total_loss=0.0022462026681751013
+[Epoch 6, Batch 2] loss: 0.002
+Focal loss: tensor(0.0019, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 53: segmentation_loss=0.0019491325365379453, tc_loss=-4.619729952537455e-06, total_loss=0.001944512827321887
+[Epoch 6, Batch 3] loss: 0.002
+Focal loss: tensor(0.0017, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 54: segmentation_loss=0.0017147910548374057, tc_loss=-4.6584456868004056e-06, total_loss=0.001710132579319179
+[Epoch 6, Batch 4] loss: 0.002
+Focal loss: tensor(0.0018, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 55: segmentation_loss=0.0017714924179017544, tc_loss=-4.700500721810386e-06, total_loss=0.0017667919164523482
+[Epoch 6, Batch 5] loss: 0.002
+Focal loss: tensor(0.0019, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 56: segmentation_loss=0.0019418495940044522, tc_loss=-4.742426608572714e-06, total_loss=0.0019371071830391884
+[Epoch 6, Batch 6] loss: 0.002
+Focal loss: tensor(0.0021, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 57: segmentation_loss=0.002075995085760951, tc_loss=-4.803344199899585e-06, total_loss=0.0020711917895823717
+[Epoch 6, Batch 7] loss: 0.002
+Focal loss: tensor(0.0020, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 58: segmentation_loss=0.0020109086763113737, tc_loss=-4.860815897700377e-06, total_loss=0.002006047870963812
+[Epoch 6, Batch 8] loss: 0.002
+Focal loss: tensor(0.0020, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 59: segmentation_loss=0.0019817850552499294, tc_loss=-4.885326416115277e-06, total_loss=0.001976899802684784
+[Epoch 6, Batch 9] loss: 0.002
+Focal loss: tensor(0.0018, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 60: segmentation_loss=0.0017876694910228252, tc_loss=-4.960092337569222e-06, total_loss=0.001782709383405745
+[Epoch 6, Batch 10] loss: 0.002
+Focal loss: tensor(0.0019, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 61: segmentation_loss=0.0019388329237699509, tc_loss=-4.9850335926748816e-06, total_loss=0.0019338479032739997
+[Epoch 7, Batch 1] loss: 0.002
+Focal loss: tensor(0.0018, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 62: segmentation_loss=0.0018115997081622481, tc_loss=-5.0748265493894e-06, total_loss=0.0018065249314531684
+[Epoch 7, Batch 2] loss: 0.002
+Focal loss: tensor(0.0017, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 63: segmentation_loss=0.0017375212628394365, tc_loss=-5.117787441122346e-06, total_loss=0.0017324035288766026
+[Epoch 7, Batch 3] loss: 0.002
+Focal loss: tensor(0.0017, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 64: segmentation_loss=0.0016694044461473823, tc_loss=-5.160616274224595e-06, total_loss=0.001664243871346116
+[Epoch 7, Batch 4] loss: 0.002
+Focal loss: tensor(0.0019, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 65: segmentation_loss=0.0018796809017658234, tc_loss=-5.238759695203044e-06, total_loss=0.0018744420958682895
+[Epoch 7, Batch 5] loss: 0.002
+Focal loss: tensor(0.0020, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 66: segmentation_loss=0.002011666540056467, tc_loss=-5.285841325530782e-06, total_loss=0.0020063805859535933
+[Epoch 7, Batch 6] loss: 0.002
+Focal loss: tensor(0.0016, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 67: segmentation_loss=0.001604057033546269, tc_loss=-5.3620897233486176e-06, total_loss=0.0015986949438229203
+[Epoch 7, Batch 7] loss: 0.002
+Focal loss: tensor(0.0020, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 68: segmentation_loss=0.0019526322139427066, tc_loss=-5.457979568745941e-06, total_loss=0.0019471741979941726
+[Epoch 7, Batch 8] loss: 0.002
+Focal loss: tensor(0.0019, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 69: segmentation_loss=0.0019261830020695925, tc_loss=-5.48003226867877e-06, total_loss=0.0019207029836252332
+[Epoch 7, Batch 9] loss: 0.002
+Focal loss: tensor(0.0016, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 70: segmentation_loss=0.001589038991369307, tc_loss=-5.541583959711716e-06, total_loss=0.0015834973892197013
+[Epoch 7, Batch 10] loss: 0.002
+Focal loss: tensor(0.0016, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 71: segmentation_loss=0.0015690738800913095, tc_loss=-5.582778612733819e-06, total_loss=0.001563491066917777
+[Epoch 8, Batch 1] loss: 0.002
+Focal loss: tensor(0.0017, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 72: segmentation_loss=0.0017496845684945583, tc_loss=-5.681748734787107e-06, total_loss=0.001744002802297473
+[Epoch 8, Batch 2] loss: 0.002
+Focal loss: tensor(0.0018, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 73: segmentation_loss=0.0017943655839189887, tc_loss=-5.763483568443917e-06, total_loss=0.0017886020941659808
+[Epoch 8, Batch 3] loss: 0.002
+Focal loss: tensor(0.0017, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 74: segmentation_loss=0.0017083019483834505, tc_loss=-5.798100755782798e-06, total_loss=0.00170250388327986
+[Epoch 8, Batch 4] loss: 0.002
+Focal loss: tensor(0.0018, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 75: segmentation_loss=0.0017987785395234823, tc_loss=-5.864264676347375e-06, total_loss=0.0017929142341017723
+[Epoch 8, Batch 5] loss: 0.002
+Focal loss: tensor(0.0014, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 76: segmentation_loss=0.0013928443659096956, tc_loss=-5.952756328042597e-06, total_loss=0.0013868915848433971
+[Epoch 8, Batch 6] loss: 0.001
+Focal loss: tensor(0.0018, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 77: segmentation_loss=0.001821122015826404, tc_loss=-6.014336395310239e-06, total_loss=0.0018151076510548592
+[Epoch 8, Batch 7] loss: 0.002
+Focal loss: tensor(0.0014, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 78: segmentation_loss=0.0014076734660193324, tc_loss=-6.0462531109806155e-06, total_loss=0.001401627203449607
+[Epoch 8, Batch 8] loss: 0.001
+Focal loss: tensor(0.0018, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 79: segmentation_loss=0.0017789395060390234, tc_loss=-6.121165642980487e-06, total_loss=0.0017728183884173632
+[Epoch 8, Batch 9] loss: 0.002
+Focal loss: tensor(0.0019, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 80: segmentation_loss=0.0018620186019688845, tc_loss=-6.267157004913315e-06, total_loss=0.0018557514995336533
+[Epoch 8, Batch 10] loss: 0.002
+Focal loss: tensor(0.0015, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 81: segmentation_loss=0.0015118928859010339, tc_loss=-6.31116345175542e-06, total_loss=0.001505581778474152
+[Epoch 9, Batch 1] loss: 0.002
+Focal loss: tensor(0.0017, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 82: segmentation_loss=0.001705603557638824, tc_loss=-6.375287921400741e-06, total_loss=0.0016992283053696156
+[Epoch 9, Batch 2] loss: 0.002
+Focal loss: tensor(0.0018, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 83: segmentation_loss=0.0017522150883451104, tc_loss=-6.468076026067138e-06, total_loss=0.001745747053064406
+[Epoch 9, Batch 3] loss: 0.002
+Focal loss: tensor(0.0017, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 84: segmentation_loss=0.001706457114778459, tc_loss=-6.578716420335695e-06, total_loss=0.0016998783685266972
+[Epoch 9, Batch 4] loss: 0.002
+Focal loss: tensor(0.0014, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 85: segmentation_loss=0.0013671210035681725, tc_loss=-6.632310396526009e-06, total_loss=0.0013604887062683702
+[Epoch 9, Batch 5] loss: 0.001
+Focal loss: tensor(0.0015, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 86: segmentation_loss=0.0014695917489007115, tc_loss=-6.67738713673316e-06, total_loss=0.0014629143988713622
+[Epoch 9, Batch 6] loss: 0.001
+Focal loss: tensor(0.0013, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 87: segmentation_loss=0.0013397813308984041, tc_loss=-6.743426638422534e-06, total_loss=0.001333037856966257
+[Epoch 9, Batch 7] loss: 0.001
+Focal loss: tensor(0.0015, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 88: segmentation_loss=0.0015208194963634014, tc_loss=-6.89127846271731e-06, total_loss=0.0015139281749725342
+[Epoch 9, Batch 8] loss: 0.002
+Focal loss: tensor(0.0017, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 89: segmentation_loss=0.0016584277618676424, tc_loss=-6.931187090231106e-06, total_loss=0.0016514966264367104
+[Epoch 9, Batch 9] loss: 0.002
+Focal loss: tensor(0.0015, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 90: segmentation_loss=0.001488272799178958, tc_loss=-7.019862096058205e-06, total_loss=0.0014812529552727938
+[Epoch 9, Batch 10] loss: 0.001
+Focal loss: tensor(0.0014, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 91: segmentation_loss=0.0013664247235283256, tc_loss=-7.136695057852194e-06, total_loss=0.0013592879986390471
+[Epoch 10, Batch 1] loss: 0.001
+Focal loss: tensor(0.0015, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 92: segmentation_loss=0.001542465528473258, tc_loss=-7.1917980676516896e-06, total_loss=0.0015352737391367555
+[Epoch 10, Batch 2] loss: 0.002
+Focal loss: tensor(0.0013, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 93: segmentation_loss=0.0013198625529184937, tc_loss=-7.2808485128916805e-06, total_loss=0.0013125817058607936
+[Epoch 10, Batch 3] loss: 0.001
+Focal loss: tensor(0.0015, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 94: segmentation_loss=0.0014693920966237783, tc_loss=-7.413601269945503e-06, total_loss=0.0014619785360991955
+[Epoch 10, Batch 4] loss: 0.001
+Focal loss: tensor(0.0015, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 95: segmentation_loss=0.0014926379080861807, tc_loss=-7.513488526456058e-06, total_loss=0.0014851244632154703
+[Epoch 10, Batch 5] loss: 0.001
+Focal loss: tensor(0.0014, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 96: segmentation_loss=0.0014480252284556627, tc_loss=-7.5148564064875245e-06, total_loss=0.0014405103866010904
+[Epoch 10, Batch 6] loss: 0.001
+Focal loss: tensor(0.0015, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 97: segmentation_loss=0.0014536550734192133, tc_loss=-7.643838034709916e-06, total_loss=0.0014460112433880568
+[Epoch 10, Batch 7] loss: 0.001
+Focal loss: tensor(0.0015, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 98: segmentation_loss=0.0014785709790885448, tc_loss=-7.774830737616868e-06, total_loss=0.001470796181820333
+[Epoch 10, Batch 8] loss: 0.001
+Focal loss: tensor(0.0014, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 99: segmentation_loss=0.0013629948953166604, tc_loss=-7.840849866624921e-06, total_loss=0.0013551540905609727
+[Epoch 10, Batch 9] loss: 0.001
+Focal loss: tensor(0.0013, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 100: segmentation_loss=0.0013270858908072114, tc_loss=-7.902158540673555e-06, total_loss=0.0013191837351769209
+[Epoch 10, Batch 10] loss: 0.001
+Segmentation Dice for class 0: 0.000
+Segmentation Dice for class 1: 0.279
+Segmentation Dice for class 2: 0.985
+segmentation accuracy: 96.81%
+segmentation macro F1/Dice: 0.421
+segmentation confusion matrix:
+[[     0   3106      2]
+ [     0   6191    195]
+ [     0  28728 965298]]
+Memory allocated:  29.350318431854248
+
+--- Fold 3/5 ---
+Focal loss: tensor(0.0049, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 1: segmentation_loss=0.004875591490417719, tc_loss=-1.125262315326836e-07, total_loss=0.00487547880038619
+[Epoch 1, Batch 1] loss: 0.005
+Focal loss: tensor(0.0452, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 2: segmentation_loss=0.04515428841114044, tc_loss=-1.4428520671572188e-07, total_loss=0.0451541431248188
+[Epoch 1, Batch 2] loss: 0.045
+Focal loss: tensor(0.0306, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 3: segmentation_loss=0.030589615926146507, tc_loss=-1.0035639661509777e-07, total_loss=0.03058951534330845
+[Epoch 1, Batch 3] loss: 0.031
+Focal loss: tensor(0.0061, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 4: segmentation_loss=0.006097175646573305, tc_loss=-1.022964397634496e-07, total_loss=0.006097073201090097
+[Epoch 1, Batch 4] loss: 0.006
+Focal loss: tensor(0.0145, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 5: segmentation_loss=0.014536953531205654, tc_loss=-6.189121677380172e-08, total_loss=0.01453689206391573
+[Epoch 1, Batch 5] loss: 0.015
+Focal loss: tensor(0.0125, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 6: segmentation_loss=0.012510045431554317, tc_loss=-5.598703864961863e-08, total_loss=0.01250998955219984
+[Epoch 1, Batch 6] loss: 0.013
+Focal loss: tensor(0.0069, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 7: segmentation_loss=0.006881064269691706, tc_loss=-3.696597445923544e-08, total_loss=0.006881027482450008
+[Epoch 1, Batch 7] loss: 0.007
+Focal loss: tensor(0.0073, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 8: segmentation_loss=0.007295144256204367, tc_loss=-4.918840659229318e-08, total_loss=0.007295094896107912
+[Epoch 1, Batch 8] loss: 0.007
+Focal loss: tensor(0.0045, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 9: segmentation_loss=0.004476857837289572, tc_loss=-4.4585760861082235e-08, total_loss=0.00447681313380599
+[Epoch 1, Batch 9] loss: 0.004
+Focal loss: tensor(0.0044, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 10: segmentation_loss=0.004399378318339586, tc_loss=-6.579560931641027e-08, total_loss=0.004399312660098076
+[Epoch 1, Batch 10] loss: 0.004
+Focal loss: tensor(0.0059, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 11: segmentation_loss=0.005894169211387634, tc_loss=-7.089365681167693e-08, total_loss=0.0058940984308719635
+[Epoch 2, Batch 1] loss: 0.006
+Focal loss: tensor(0.0054, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 12: segmentation_loss=0.005438612774014473, tc_loss=-1.0300509529770352e-07, total_loss=0.005438509862869978
+[Epoch 2, Batch 2] loss: 0.005
+Focal loss: tensor(0.0037, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 13: segmentation_loss=0.0037224702537059784, tc_loss=-1.0246086503684638e-07, total_loss=0.0037223678082227707
+[Epoch 2, Batch 3] loss: 0.004
+Focal loss: tensor(0.0033, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 14: segmentation_loss=0.0032700682058930397, tc_loss=-1.254753897228511e-07, total_loss=0.0032699427101761103
+[Epoch 2, Batch 4] loss: 0.003
+Focal loss: tensor(0.0046, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 15: segmentation_loss=0.004558254033327103, tc_loss=-1.1391205134714255e-07, total_loss=0.004558139946311712
+[Epoch 2, Batch 5] loss: 0.005
+Focal loss: tensor(0.0041, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 16: segmentation_loss=0.004078093450516462, tc_loss=-1.5864749229876908e-07, total_loss=0.00407793466001749
+[Epoch 2, Batch 6] loss: 0.004
+Focal loss: tensor(0.0045, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 17: segmentation_loss=0.004473452921956778, tc_loss=-1.7790736137612841e-07, total_loss=0.004473275039345026
+[Epoch 2, Batch 7] loss: 0.004
+Focal loss: tensor(0.0042, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 18: segmentation_loss=0.004178564064204693, tc_loss=-1.9228029941587012e-07, total_loss=0.004178371746093035
+[Epoch 2, Batch 8] loss: 0.004
+Focal loss: tensor(0.0041, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 19: segmentation_loss=0.004141406621783972, tc_loss=-2.3902125576569235e-07, total_loss=0.004141167737543583
+[Epoch 2, Batch 9] loss: 0.004
+Focal loss: tensor(0.0033, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 20: segmentation_loss=0.0033448298927396536, tc_loss=-2.2584172256756574e-07, total_loss=0.0033446040470153093
+[Epoch 2, Batch 10] loss: 0.003
+Focal loss: tensor(0.0037, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 21: segmentation_loss=0.0036628269590437412, tc_loss=-2.8385834411892573e-07, total_loss=0.003662543138489127
+[Epoch 3, Batch 1] loss: 0.004
+Focal loss: tensor(0.0043, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 22: segmentation_loss=0.004268623422831297, tc_loss=-3.075903805438429e-07, total_loss=0.0042683156207203865
+[Epoch 3, Batch 2] loss: 0.004
+Focal loss: tensor(0.0042, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 23: segmentation_loss=0.004158374387770891, tc_loss=-3.5612761166703423e-07, total_loss=0.004158018156886101
+[Epoch 3, Batch 3] loss: 0.004
+Focal loss: tensor(0.0040, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 24: segmentation_loss=0.003958099987357855, tc_loss=-3.703757784023765e-07, total_loss=0.003957729786634445
+[Epoch 3, Batch 4] loss: 0.004
+Focal loss: tensor(0.0033, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 25: segmentation_loss=0.003308607265353203, tc_loss=-4.2775864130817357e-07, total_loss=0.0033081795554608107
+[Epoch 3, Batch 5] loss: 0.003
+Focal loss: tensor(0.0035, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 26: segmentation_loss=0.0034844244364649057, tc_loss=-4.922387233818882e-07, total_loss=0.0034839322324842215
+[Epoch 3, Batch 6] loss: 0.003
+Focal loss: tensor(0.0034, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 27: segmentation_loss=0.0033715416211634874, tc_loss=-5.771844826085726e-07, total_loss=0.0033709644339978695
+[Epoch 3, Batch 7] loss: 0.003
+Focal loss: tensor(0.0038, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 28: segmentation_loss=0.0038137994706630707, tc_loss=-6.641735126322601e-07, total_loss=0.003813135204836726
+[Epoch 3, Batch 8] loss: 0.004
+Focal loss: tensor(0.0033, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 29: segmentation_loss=0.0032667750492691994, tc_loss=-6.737271178280935e-07, total_loss=0.003266101237386465
+[Epoch 3, Batch 9] loss: 0.003
+Focal loss: tensor(0.0028, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 30: segmentation_loss=0.002808456774801016, tc_loss=-7.942256161186379e-07, total_loss=0.0028076625894755125
+[Epoch 3, Batch 10] loss: 0.003
+Focal loss: tensor(0.0034, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 31: segmentation_loss=0.0034030976239591837, tc_loss=-8.829195394355338e-07, total_loss=0.0034022147301584482
+[Epoch 4, Batch 1] loss: 0.003
+Focal loss: tensor(0.0034, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 32: segmentation_loss=0.003367267083376646, tc_loss=-1.0324158211005851e-06, total_loss=0.003366234712302685
+[Epoch 4, Batch 2] loss: 0.003
+Focal loss: tensor(0.0033, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 33: segmentation_loss=0.0033011059276759624, tc_loss=-1.1233480108785443e-06, total_loss=0.0032999825198203325
+[Epoch 4, Batch 3] loss: 0.003
+Focal loss: tensor(0.0031, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 34: segmentation_loss=0.0030951842200011015, tc_loss=-1.2292137398617343e-06, total_loss=0.0030939551070332527
+[Epoch 4, Batch 4] loss: 0.003
+Focal loss: tensor(0.0033, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 35: segmentation_loss=0.0032552361954003572, tc_loss=-1.3917857359047049e-06, total_loss=0.0032538443338125944
+[Epoch 4, Batch 5] loss: 0.003
+Focal loss: tensor(0.0034, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 36: segmentation_loss=0.0033502622973173857, tc_loss=-1.525316110928543e-06, total_loss=0.003348737023770809
+[Epoch 4, Batch 6] loss: 0.003
+Focal loss: tensor(0.0030, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 37: segmentation_loss=0.0029788315296173096, tc_loss=-1.7186142940772699e-06, total_loss=0.0029771130066365004
+[Epoch 4, Batch 7] loss: 0.003
+Focal loss: tensor(0.0031, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 38: segmentation_loss=0.003069311613216996, tc_loss=-1.9179547962266953e-06, total_loss=0.0030673935543745756
+[Epoch 4, Batch 8] loss: 0.003
+Focal loss: tensor(0.0028, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 39: segmentation_loss=0.002789343474432826, tc_loss=-2.1149098756723106e-06, total_loss=0.002787228673696518
+[Epoch 4, Batch 9] loss: 0.003
+Focal loss: tensor(0.0028, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 40: segmentation_loss=0.0028182805981487036, tc_loss=-2.4165987269952897e-06, total_loss=0.00281586404889822
+[Epoch 4, Batch 10] loss: 0.003
+Focal loss: tensor(0.0033, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 41: segmentation_loss=0.003278455464169383, tc_loss=-2.704743928916287e-06, total_loss=0.003275750670582056
+[Epoch 5, Batch 1] loss: 0.003
+Focal loss: tensor(0.0030, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 42: segmentation_loss=0.0029562050476670265, tc_loss=-3.0183135095285254e-06, total_loss=0.0029531866312026978
+[Epoch 5, Batch 2] loss: 0.003
+Focal loss: tensor(0.0029, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 43: segmentation_loss=0.0029489081352949142, tc_loss=-3.3071552024921403e-06, total_loss=0.0029456010088324547
+[Epoch 5, Batch 3] loss: 0.003
+Focal loss: tensor(0.0026, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 44: segmentation_loss=0.002553879050537944, tc_loss=-3.714845297508873e-06, total_loss=0.0025501642376184464
+[Epoch 5, Batch 4] loss: 0.003
+Focal loss: tensor(0.0029, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 45: segmentation_loss=0.002921522129327059, tc_loss=-4.1873197915265335e-06, total_loss=0.0029173349030315876
+[Epoch 5, Batch 5] loss: 0.003
+Focal loss: tensor(0.0028, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 46: segmentation_loss=0.002761370036751032, tc_loss=-4.5755630708299576e-06, total_loss=0.002756794448941946
+[Epoch 5, Batch 6] loss: 0.003
+Focal loss: tensor(0.0025, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 47: segmentation_loss=0.0024950194638222456, tc_loss=-4.970857116859406e-06, total_loss=0.0024900485295802355
+[Epoch 5, Batch 7] loss: 0.002
+Focal loss: tensor(0.0024, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 48: segmentation_loss=0.002386724576354027, tc_loss=-5.655546556226909e-06, total_loss=0.0023810691200196743
+[Epoch 5, Batch 8] loss: 0.002
+Focal loss: tensor(0.0028, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 49: segmentation_loss=0.0027829171158373356, tc_loss=-6.32015144219622e-06, total_loss=0.0027765969280153513
+[Epoch 5, Batch 9] loss: 0.003
+Focal loss: tensor(0.0022, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 50: segmentation_loss=0.0021981254685670137, tc_loss=-6.921891326783225e-06, total_loss=0.002191203646361828
+[Epoch 5, Batch 10] loss: 0.002
+Focal loss: tensor(0.0022, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 51: segmentation_loss=0.0022061390336602926, tc_loss=-7.712422666372732e-06, total_loss=0.002198426518589258
+[Epoch 6, Batch 1] loss: 0.002
+Focal loss: tensor(0.0025, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 52: segmentation_loss=0.002514988649636507, tc_loss=-7.831351831555367e-06, total_loss=0.002507157390937209
+[Epoch 6, Batch 2] loss: 0.003
+Focal loss: tensor(0.0023, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 53: segmentation_loss=0.0023015490733087063, tc_loss=-7.815998105797917e-06, total_loss=0.0022937331814318895
+[Epoch 6, Batch 3] loss: 0.002
+Focal loss: tensor(0.0022, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 54: segmentation_loss=0.002193829510360956, tc_loss=-7.799995364621281e-06, total_loss=0.002186029450967908
+[Epoch 6, Batch 4] loss: 0.002
+Focal loss: tensor(0.0027, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 55: segmentation_loss=0.0026831089053303003, tc_loss=-8.05599702289328e-06, total_loss=0.0026750529650598764
+[Epoch 6, Batch 5] loss: 0.003
+Focal loss: tensor(0.0023, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 56: segmentation_loss=0.0023003574460744858, tc_loss=-8.126100146910175e-06, total_loss=0.002292231423780322
+[Epoch 6, Batch 6] loss: 0.002
+Focal loss: tensor(0.0024, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 57: segmentation_loss=0.0024090877268463373, tc_loss=-8.17740583443083e-06, total_loss=0.002400910248979926
+[Epoch 6, Batch 7] loss: 0.002
+Focal loss: tensor(0.0024, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 58: segmentation_loss=0.002449567662551999, tc_loss=-8.40998618514277e-06, total_loss=0.0024411575868725777
+[Epoch 6, Batch 8] loss: 0.002
+Focal loss: tensor(0.0025, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 59: segmentation_loss=0.0024885169696062803, tc_loss=-8.525334123987705e-06, total_loss=0.0024799916427582502
+[Epoch 6, Batch 9] loss: 0.002
+Focal loss: tensor(0.0023, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 60: segmentation_loss=0.002290289383381605, tc_loss=-8.539749251212924e-06, total_loss=0.0022817496210336685
+[Epoch 6, Batch 10] loss: 0.002
+Focal loss: tensor(0.0025, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 61: segmentation_loss=0.002482116222381592, tc_loss=-8.648764924146235e-06, total_loss=0.002473467495292425
+[Epoch 7, Batch 1] loss: 0.002
+Focal loss: tensor(0.0022, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 62: segmentation_loss=0.002172197913751006, tc_loss=-8.768853876972572e-06, total_loss=0.002163429046049714
+[Epoch 7, Batch 2] loss: 0.002
+Focal loss: tensor(0.0023, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 63: segmentation_loss=0.00229856139048934, tc_loss=-8.844062540447339e-06, total_loss=0.0022897173184901476
+[Epoch 7, Batch 3] loss: 0.002
+Focal loss: tensor(0.0023, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 64: segmentation_loss=0.002250256948173046, tc_loss=-9.126400982495397e-06, total_loss=0.0022411304526031017
+[Epoch 7, Batch 4] loss: 0.002
+Focal loss: tensor(0.0023, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 65: segmentation_loss=0.0023258610162883997, tc_loss=-9.076562128029763e-06, total_loss=0.0023167843464761972
+[Epoch 7, Batch 5] loss: 0.002
+Focal loss: tensor(0.0021, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 66: segmentation_loss=0.0021305587142705917, tc_loss=-9.146513184532523e-06, total_loss=0.002121412195265293
+[Epoch 7, Batch 6] loss: 0.002
+Focal loss: tensor(0.0022, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 67: segmentation_loss=0.0022431404795497656, tc_loss=-9.43841296248138e-06, total_loss=0.002233701990917325
+[Epoch 7, Batch 7] loss: 0.002
+Focal loss: tensor(0.0023, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 68: segmentation_loss=0.002263785805553198, tc_loss=-9.518369915895164e-06, total_loss=0.002254267456009984
+[Epoch 7, Batch 8] loss: 0.002
+Focal loss: tensor(0.0022, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 69: segmentation_loss=0.002205595374107361, tc_loss=-9.466677147429438e-06, total_loss=0.002196128712967038
+[Epoch 7, Batch 9] loss: 0.002
+Focal loss: tensor(0.0028, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 70: segmentation_loss=0.0027728592976927757, tc_loss=-9.84060679911636e-06, total_loss=0.002763018710538745
+[Epoch 7, Batch 10] loss: 0.003
+Focal loss: tensor(0.0023, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 71: segmentation_loss=0.002343985717743635, tc_loss=-1.001580822048709e-05, total_loss=0.002333969809114933
+[Epoch 8, Batch 1] loss: 0.002
+Focal loss: tensor(0.0022, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 72: segmentation_loss=0.0021710770670324564, tc_loss=-1.0001742339227349e-05, total_loss=0.002161075361073017
+[Epoch 8, Batch 2] loss: 0.002
+Focal loss: tensor(0.0024, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 73: segmentation_loss=0.0023840151261538267, tc_loss=-1.0126887354999781e-05, total_loss=0.0023738881573081017
+[Epoch 8, Batch 3] loss: 0.002
+Focal loss: tensor(0.0022, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 74: segmentation_loss=0.0021888657938688993, tc_loss=-1.0218399984296413e-05, total_loss=0.0021786473225802183
+[Epoch 8, Batch 4] loss: 0.002
+Focal loss: tensor(0.0024, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 75: segmentation_loss=0.0023717128206044436, tc_loss=-1.0412762640044094e-05, total_loss=0.002361300168558955
+[Epoch 8, Batch 5] loss: 0.002
+Focal loss: tensor(0.0021, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 76: segmentation_loss=0.0021190333645790815, tc_loss=-1.0480952914804222e-05, total_loss=0.0021085524931550026
+[Epoch 8, Batch 6] loss: 0.002
+Focal loss: tensor(0.0022, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 77: segmentation_loss=0.0021970965899527073, tc_loss=-1.067457487806678e-05, total_loss=0.0021864220034331083
+[Epoch 8, Batch 7] loss: 0.002
+Focal loss: tensor(0.0023, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 78: segmentation_loss=0.002332227537408471, tc_loss=-1.095034822355956e-05, total_loss=0.002321277279406786
+[Epoch 8, Batch 8] loss: 0.002
+Focal loss: tensor(0.0023, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 79: segmentation_loss=0.0022625604178756475, tc_loss=-1.1125954188173637e-05, total_loss=0.0022514343727380037
+[Epoch 8, Batch 9] loss: 0.002
+Focal loss: tensor(0.0021, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 80: segmentation_loss=0.002087952336296439, tc_loss=-1.1226769129280002e-05, total_loss=0.0020767254754900932
+[Epoch 8, Batch 10] loss: 0.002
+Focal loss: tensor(0.0024, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 81: segmentation_loss=0.0024003866128623486, tc_loss=-1.143112313002348e-05, total_loss=0.002388955559581518
+[Epoch 9, Batch 1] loss: 0.002
+Focal loss: tensor(0.0022, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 82: segmentation_loss=0.0021544229239225388, tc_loss=-1.148176525020972e-05, total_loss=0.002142941113561392
+[Epoch 9, Batch 2] loss: 0.002
+Focal loss: tensor(0.0021, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 83: segmentation_loss=0.0021169427782297134, tc_loss=-1.1710652324836701e-05, total_loss=0.0021052320953458548
+[Epoch 9, Batch 3] loss: 0.002
+Focal loss: tensor(0.0022, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 84: segmentation_loss=0.0021569442469626665, tc_loss=-1.1914234346477316e-05, total_loss=0.0021450300700962543
+[Epoch 9, Batch 4] loss: 0.002
+Focal loss: tensor(0.0020, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 85: segmentation_loss=0.0020299917086958885, tc_loss=-1.1840806109830737e-05, total_loss=0.0020181508734822273
+[Epoch 9, Batch 5] loss: 0.002
+Focal loss: tensor(0.0020, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 86: segmentation_loss=0.001994313206523657, tc_loss=-1.2134549615439028e-05, total_loss=0.001982178771868348
+[Epoch 9, Batch 6] loss: 0.002
+Focal loss: tensor(0.0020, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 87: segmentation_loss=0.002022848231717944, tc_loss=-1.2396278907544912e-05, total_loss=0.002010451862588525
+[Epoch 9, Batch 7] loss: 0.002
+Focal loss: tensor(0.0023, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 88: segmentation_loss=0.002342747990041971, tc_loss=-1.2423816951923073e-05, total_loss=0.0023303241468966007
+[Epoch 9, Batch 8] loss: 0.002
+Focal loss: tensor(0.0021, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 89: segmentation_loss=0.00206179590895772, tc_loss=-1.268552296096459e-05, total_loss=0.0020491103641688824
+[Epoch 9, Batch 9] loss: 0.002
+Focal loss: tensor(0.0024, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 90: segmentation_loss=0.0023778469767421484, tc_loss=-1.2774566130246967e-05, total_loss=0.002365072490647435
+[Epoch 9, Batch 10] loss: 0.002
+Focal loss: tensor(0.0023, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 91: segmentation_loss=0.0022719791159033775, tc_loss=-1.2926507042720915e-05, total_loss=0.0022590525913983583
+[Epoch 10, Batch 1] loss: 0.002
+Focal loss: tensor(0.0023, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 92: segmentation_loss=0.0022504255175590515, tc_loss=-1.3218274398241192e-05, total_loss=0.002237207256257534
+[Epoch 10, Batch 2] loss: 0.002
+Focal loss: tensor(0.0019, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 93: segmentation_loss=0.0019366833148524165, tc_loss=-1.3279219274409115e-05, total_loss=0.0019234040519222617
+[Epoch 10, Batch 3] loss: 0.002
+Focal loss: tensor(0.0022, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 94: segmentation_loss=0.002158195013180375, tc_loss=-1.364456256851554e-05, total_loss=0.0021445504389703274
+[Epoch 10, Batch 4] loss: 0.002
+Focal loss: tensor(0.0021, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 95: segmentation_loss=0.002084958367049694, tc_loss=-1.380885223625228e-05, total_loss=0.0020711494144052267
+[Epoch 10, Batch 5] loss: 0.002
+Focal loss: tensor(0.0019, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 96: segmentation_loss=0.0018783222185447812, tc_loss=-1.3843399938195945e-05, total_loss=0.001864478806965053
+[Epoch 10, Batch 6] loss: 0.002
+Focal loss: tensor(0.0022, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 97: segmentation_loss=0.0022257547825574875, tc_loss=-1.427138486178592e-05, total_loss=0.0022114834282547235
+[Epoch 10, Batch 7] loss: 0.002
+Focal loss: tensor(0.0021, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 98: segmentation_loss=0.002119258511811495, tc_loss=-1.4424079563468696e-05, total_loss=0.002104834420606494
+[Epoch 10, Batch 8] loss: 0.002
+Focal loss: tensor(0.0018, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 99: segmentation_loss=0.0018256716430187225, tc_loss=-1.4444599219132215e-05, total_loss=0.0018112270627170801
+[Epoch 10, Batch 9] loss: 0.002
+Focal loss: tensor(0.0021, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 100: segmentation_loss=0.0020765287335962057, tc_loss=-1.4753913274034859e-05, total_loss=0.0020617747213691473
+[Epoch 10, Batch 10] loss: 0.002
+Segmentation Dice for class 0: 0.000
+Segmentation Dice for class 1: 0.228
+Segmentation Dice for class 2: 0.977
+segmentation accuracy: 95.27%
+segmentation macro F1/Dice: 0.402
+segmentation confusion matrix:
+[[     0   3124      0]
+ [     0   6999    171]
+ [     0  44201 949025]]
+Memory allocated:  29.350318431854248
+
+--- Fold 4/5 ---
+Focal loss: tensor(0.0053, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 1: segmentation_loss=0.005316893104463816, tc_loss=-1.0317955911887111e-07, total_loss=0.005316789727658033
+[Epoch 1, Batch 1] loss: 0.005
+Focal loss: tensor(0.0346, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 2: segmentation_loss=0.03455423191189766, tc_loss=-9.536946663502022e-08, total_loss=0.0345541350543499
+[Epoch 1, Batch 2] loss: 0.035
+Focal loss: tensor(0.0300, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 3: segmentation_loss=0.030018294230103493, tc_loss=-9.68426320469007e-08, total_loss=0.030018197372555733
+[Epoch 1, Batch 3] loss: 0.030
+Focal loss: tensor(0.0188, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 4: segmentation_loss=0.01884908229112625, tc_loss=-1.1263348369539018e-07, total_loss=0.018848970532417297
+[Epoch 1, Batch 4] loss: 0.019
+Focal loss: tensor(0.0048, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 5: segmentation_loss=0.004831416066735983, tc_loss=-8.40930852064048e-08, total_loss=0.00483133178204298
+[Epoch 1, Batch 5] loss: 0.005
+Focal loss: tensor(0.0111, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 6: segmentation_loss=0.01107651088386774, tc_loss=-7.199861329354462e-08, total_loss=0.011076439172029495
+[Epoch 1, Batch 6] loss: 0.011
+Focal loss: tensor(0.0073, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 7: segmentation_loss=0.0072564310394227505, tc_loss=-7.643537287549407e-08, total_loss=0.007256354670971632
+[Epoch 1, Batch 7] loss: 0.007
+Focal loss: tensor(0.0044, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 8: segmentation_loss=0.004421936348080635, tc_loss=-1.2508243116826633e-07, total_loss=0.004421811085194349
+[Epoch 1, Batch 8] loss: 0.004
+Focal loss: tensor(0.0062, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 9: segmentation_loss=0.0062277307733893394, tc_loss=-1.4340275811264291e-07, total_loss=0.006227587349712849
+[Epoch 1, Batch 9] loss: 0.006
+Focal loss: tensor(0.0063, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 10: segmentation_loss=0.006287047173827887, tc_loss=-1.3336252777662593e-07, total_loss=0.006286913994699717
+[Epoch 1, Batch 10] loss: 0.006
+Focal loss: tensor(0.0038, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 11: segmentation_loss=0.003760565770789981, tc_loss=-1.4068566542846383e-07, total_loss=0.003760425141081214
+[Epoch 2, Batch 1] loss: 0.004
+Focal loss: tensor(0.0040, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 12: segmentation_loss=0.003982692491263151, tc_loss=-1.628269387765613e-07, total_loss=0.0039825295098125935
+[Epoch 2, Batch 2] loss: 0.004
+Focal loss: tensor(0.0039, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 13: segmentation_loss=0.003942587412893772, tc_loss=-1.5543795370831506e-07, total_loss=0.003942431882023811
+[Epoch 2, Batch 3] loss: 0.004
+Focal loss: tensor(0.0049, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 14: segmentation_loss=0.004872916266322136, tc_loss=-1.515367898718978e-07, total_loss=0.004872764926403761
+[Epoch 2, Batch 4] loss: 0.005
+Focal loss: tensor(0.0041, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 15: segmentation_loss=0.004123396705836058, tc_loss=-1.593834667801275e-07, total_loss=0.004123237449675798
+[Epoch 2, Batch 5] loss: 0.004
+Focal loss: tensor(0.0037, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 16: segmentation_loss=0.003674623789265752, tc_loss=-1.9916155906685163e-07, total_loss=0.0036744247190654278
+[Epoch 2, Batch 6] loss: 0.004
+Focal loss: tensor(0.0036, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 17: segmentation_loss=0.0035765361972153187, tc_loss=-1.972494146684767e-07, total_loss=0.003576338989660144
+[Epoch 2, Batch 7] loss: 0.004
+Focal loss: tensor(0.0040, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 18: segmentation_loss=0.004049965180456638, tc_loss=-2.391208226981689e-07, total_loss=0.004049725830554962
+[Epoch 2, Batch 8] loss: 0.004
+Focal loss: tensor(0.0034, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 19: segmentation_loss=0.0033543105237185955, tc_loss=-2.7229564238950846e-07, total_loss=0.0033540381118655205
+[Epoch 2, Batch 9] loss: 0.003
+Focal loss: tensor(0.0041, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 20: segmentation_loss=0.004066790919750929, tc_loss=-3.132550091322628e-07, total_loss=0.004066477529704571
+[Epoch 2, Batch 10] loss: 0.004
+Focal loss: tensor(0.0034, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 21: segmentation_loss=0.0034439414739608765, tc_loss=-3.5551663586375075e-07, total_loss=0.003443585941568017
+[Epoch 3, Batch 1] loss: 0.003
+Focal loss: tensor(0.0032, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 22: segmentation_loss=0.003159583080559969, tc_loss=-3.7937479646643624e-07, total_loss=0.003159203799441457
+[Epoch 3, Batch 2] loss: 0.003
+Focal loss: tensor(0.0033, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 23: segmentation_loss=0.0032611796632409096, tc_loss=-4.47518232249422e-07, total_loss=0.003260732162743807
+[Epoch 3, Batch 3] loss: 0.003
+Focal loss: tensor(0.0035, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 24: segmentation_loss=0.0035241548903286457, tc_loss=-5.162310571904527e-07, total_loss=0.003523638704791665
+[Epoch 3, Batch 4] loss: 0.004
+Focal loss: tensor(0.0036, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 25: segmentation_loss=0.0035575381480157375, tc_loss=-5.882658115297091e-07, total_loss=0.003556949784979224
+[Epoch 3, Batch 5] loss: 0.004
+Focal loss: tensor(0.0033, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 26: segmentation_loss=0.0032613042276352644, tc_loss=-6.548320016008802e-07, total_loss=0.0032606495078653097
+[Epoch 3, Batch 6] loss: 0.003
+Focal loss: tensor(0.0026, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 27: segmentation_loss=0.002628442831337452, tc_loss=-7.398664820357226e-07, total_loss=0.00262770289555192
+[Epoch 3, Batch 7] loss: 0.003
+Focal loss: tensor(0.0031, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 28: segmentation_loss=0.0031487983651459217, tc_loss=-8.725417501409539e-07, total_loss=0.003147925715893507
+[Epoch 3, Batch 8] loss: 0.003
+Focal loss: tensor(0.0022, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 29: segmentation_loss=0.0022021038457751274, tc_loss=-9.803321518120357e-07, total_loss=0.0022011236287653446
+[Epoch 3, Batch 9] loss: 0.002
+Focal loss: tensor(0.0029, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 30: segmentation_loss=0.002902654930949211, tc_loss=-1.0922572073468473e-06, total_loss=0.002901562722399831
+[Epoch 3, Batch 10] loss: 0.003
+Focal loss: tensor(0.0031, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 31: segmentation_loss=0.0030809068121016026, tc_loss=-1.262568730453495e-06, total_loss=0.0030796441715210676
+[Epoch 4, Batch 1] loss: 0.003
+Focal loss: tensor(0.0026, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 32: segmentation_loss=0.0026180457789450884, tc_loss=-1.3949337699159515e-06, total_loss=0.002616650890558958
+[Epoch 4, Batch 2] loss: 0.003
+Focal loss: tensor(0.0030, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 33: segmentation_loss=0.003013464156538248, tc_loss=-1.5835605154279621e-06, total_loss=0.003011880675330758
+[Epoch 4, Batch 3] loss: 0.003
+Focal loss: tensor(0.0024, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 34: segmentation_loss=0.002363533014431596, tc_loss=-1.8549650121713058e-06, total_loss=0.0023616780526936054
+[Epoch 4, Batch 4] loss: 0.002
+Focal loss: tensor(0.0027, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 35: segmentation_loss=0.0026800932828336954, tc_loss=-2.023263368755579e-06, total_loss=0.0026780699845403433
+[Epoch 4, Batch 5] loss: 0.003
+Focal loss: tensor(0.0026, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 36: segmentation_loss=0.002644359366968274, tc_loss=-2.3438884454662912e-06, total_loss=0.0026420154608786106
+[Epoch 4, Batch 6] loss: 0.003
+Focal loss: tensor(0.0023, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 37: segmentation_loss=0.002311806892976165, tc_loss=-2.6040714146802204e-06, total_loss=0.00230920291505754
+[Epoch 4, Batch 7] loss: 0.002
+Focal loss: tensor(0.0025, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 38: segmentation_loss=0.0024791904725134373, tc_loss=-2.945821688626893e-06, total_loss=0.0024762446992099285
+[Epoch 4, Batch 8] loss: 0.002
+Focal loss: tensor(0.0024, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 39: segmentation_loss=0.0024479276034981012, tc_loss=-3.338101669214666e-06, total_loss=0.0024445895105600357
+[Epoch 4, Batch 9] loss: 0.002
+Focal loss: tensor(0.0025, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 40: segmentation_loss=0.002461791504174471, tc_loss=-3.6589786759577692e-06, total_loss=0.0024581325706094503
+[Epoch 4, Batch 10] loss: 0.002
+Focal loss: tensor(0.0026, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 41: segmentation_loss=0.0025749574415385723, tc_loss=-4.146168794250116e-06, total_loss=0.002570811193436384
+[Epoch 5, Batch 1] loss: 0.003
+Focal loss: tensor(0.0021, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 42: segmentation_loss=0.0020638382993638515, tc_loss=-4.715357499662787e-06, total_loss=0.0020591230131685734
+[Epoch 5, Batch 2] loss: 0.002
+Focal loss: tensor(0.0022, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 43: segmentation_loss=0.0022045490331947803, tc_loss=-5.245345528237522e-06, total_loss=0.0021993035916239023
+[Epoch 5, Batch 3] loss: 0.002
+Focal loss: tensor(0.0021, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 44: segmentation_loss=0.002107442356646061, tc_loss=-5.84788213018328e-06, total_loss=0.0021015945822000504
+[Epoch 5, Batch 4] loss: 0.002
+Focal loss: tensor(0.0022, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 45: segmentation_loss=0.002236145781353116, tc_loss=-6.4104264311026785e-06, total_loss=0.002229735255241394
+[Epoch 5, Batch 5] loss: 0.002
+Focal loss: tensor(0.0019, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 46: segmentation_loss=0.001931290840730071, tc_loss=-7.244727748911828e-06, total_loss=0.0019240460824221373
+[Epoch 5, Batch 6] loss: 0.002
+Focal loss: tensor(0.0017, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 47: segmentation_loss=0.0017449737060815096, tc_loss=-8.070051262620838e-06, total_loss=0.0017369036795571446
+[Epoch 5, Batch 7] loss: 0.002
+Focal loss: tensor(0.0017, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 48: segmentation_loss=0.0016918536275625229, tc_loss=-8.90000883373432e-06, total_loss=0.0016829536762088537
+[Epoch 5, Batch 8] loss: 0.002
+Focal loss: tensor(0.0016, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 49: segmentation_loss=0.00156974617857486, tc_loss=-9.862703154794872e-06, total_loss=0.0015598834725096822
+[Epoch 5, Batch 9] loss: 0.002
+Focal loss: tensor(0.0015, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 50: segmentation_loss=0.0015007549664005637, tc_loss=-1.0926922550424934e-05, total_loss=0.001489827991463244
+[Epoch 5, Batch 10] loss: 0.001
+Focal loss: tensor(0.0013, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 51: segmentation_loss=0.0013267839094623923, tc_loss=-1.2221690849401058e-05, total_loss=0.0013145621633157134
+[Epoch 6, Batch 1] loss: 0.001
+Focal loss: tensor(0.0014, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 52: segmentation_loss=0.0014478862285614014, tc_loss=-1.215245865751058e-05, total_loss=0.0014357337495312095
+[Epoch 6, Batch 2] loss: 0.001
+Focal loss: tensor(0.0015, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 53: segmentation_loss=0.001531980698928237, tc_loss=-1.2377904204186053e-05, total_loss=0.0015196028398349881
+[Epoch 6, Batch 3] loss: 0.002
+Focal loss: tensor(0.0016, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 54: segmentation_loss=0.0016241364646703005, tc_loss=-1.2556450383272023e-05, total_loss=0.0016115800244733691
+[Epoch 6, Batch 4] loss: 0.002
+Focal loss: tensor(0.0019, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 55: segmentation_loss=0.0019395725103095174, tc_loss=-1.2756753130815924e-05, total_loss=0.0019268157193437219
+[Epoch 6, Batch 5] loss: 0.002
+Focal loss: tensor(0.0013, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 56: segmentation_loss=0.0013261265121400356, tc_loss=-1.2803588469978422e-05, total_loss=0.0013133229222148657
+[Epoch 6, Batch 6] loss: 0.001
+Focal loss: tensor(0.0014, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 57: segmentation_loss=0.0014151543145999312, tc_loss=-1.2950260133948178e-05, total_loss=0.0014022040413692594
+[Epoch 6, Batch 7] loss: 0.001
+Focal loss: tensor(0.0015, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 58: segmentation_loss=0.0015081370947882533, tc_loss=-1.3116272748447955e-05, total_loss=0.0014950208133086562
+[Epoch 6, Batch 8] loss: 0.001
+Focal loss: tensor(0.0014, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 59: segmentation_loss=0.0014155522221699357, tc_loss=-1.3383063196670265e-05, total_loss=0.0014021691167727113
+[Epoch 6, Batch 9] loss: 0.001
+Focal loss: tensor(0.0016, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 60: segmentation_loss=0.001587177743203938, tc_loss=-1.3276473328005523e-05, total_loss=0.001573901274241507
+[Epoch 6, Batch 10] loss: 0.002
+Focal loss: tensor(0.0013, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 61: segmentation_loss=0.0012644685339182615, tc_loss=-1.3682106509804727e-05, total_loss=0.0012507864739745855
+[Epoch 7, Batch 1] loss: 0.001
+Focal loss: tensor(0.0017, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 62: segmentation_loss=0.0017450005980208516, tc_loss=-1.3706850586459042e-05, total_loss=0.0017312937416136265
+[Epoch 7, Batch 2] loss: 0.002
+Focal loss: tensor(0.0014, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 63: segmentation_loss=0.0013781986199319363, tc_loss=-1.3887455861549825e-05, total_loss=0.0013643112033605576
+[Epoch 7, Batch 3] loss: 0.001
+Focal loss: tensor(0.0016, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 64: segmentation_loss=0.0015617427416145802, tc_loss=-1.410597178619355e-05, total_loss=0.0015476368134841323
+[Epoch 7, Batch 4] loss: 0.002
+Focal loss: tensor(0.0015, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 65: segmentation_loss=0.0015487308846786618, tc_loss=-1.4339492190629244e-05, total_loss=0.0015343914274126291
+[Epoch 7, Batch 5] loss: 0.002
+Focal loss: tensor(0.0013, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 66: segmentation_loss=0.0013169563608244061, tc_loss=-1.4418996579479426e-05, total_loss=0.0013025373918935657
+[Epoch 7, Batch 6] loss: 0.001
+Focal loss: tensor(0.0015, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 67: segmentation_loss=0.0014628805220127106, tc_loss=-1.44963720231317e-05, total_loss=0.0014483841368928552
+[Epoch 7, Batch 7] loss: 0.001
+Focal loss: tensor(0.0013, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 68: segmentation_loss=0.0012666293187066913, tc_loss=-1.4786611427552999e-05, total_loss=0.0012518427101895213
+[Epoch 7, Batch 8] loss: 0.001
+Focal loss: tensor(0.0013, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 69: segmentation_loss=0.0013204654678702354, tc_loss=-1.5068234642967583e-05, total_loss=0.0013053972506895661
+[Epoch 7, Batch 9] loss: 0.001
+Focal loss: tensor(0.0015, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 70: segmentation_loss=0.001526503823697567, tc_loss=-1.5148159582167865e-05, total_loss=0.0015113556291908026
+[Epoch 7, Batch 10] loss: 0.002
+Focal loss: tensor(0.0014, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 71: segmentation_loss=0.0014247432118281722, tc_loss=-1.5318446094170214e-05, total_loss=0.0014094248181208968
+[Epoch 8, Batch 1] loss: 0.001
+Focal loss: tensor(0.0014, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 72: segmentation_loss=0.0013641411205753684, tc_loss=-1.5638399054296316e-05, total_loss=0.0013485027011483908
+[Epoch 8, Batch 2] loss: 0.001
+Focal loss: tensor(0.0013, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 73: segmentation_loss=0.0012875179527327418, tc_loss=-1.5763573173899204e-05, total_loss=0.0012717543868348002
+[Epoch 8, Batch 3] loss: 0.001
+Focal loss: tensor(0.0017, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 74: segmentation_loss=0.001671898877248168, tc_loss=-1.583001867402345e-05, total_loss=0.0016560688382014632
+[Epoch 8, Batch 4] loss: 0.002
+Focal loss: tensor(0.0014, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 75: segmentation_loss=0.0014279246097430587, tc_loss=-1.6189756570383908e-05, total_loss=0.0014117348473519087
+[Epoch 8, Batch 5] loss: 0.001
+Focal loss: tensor(0.0012, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 76: segmentation_loss=0.0012293459149077535, tc_loss=-1.6438416787423195e-05, total_loss=0.0012129074893891811
+[Epoch 8, Batch 6] loss: 0.001
+Focal loss: tensor(0.0014, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 77: segmentation_loss=0.0013706316240131855, tc_loss=-1.6503583174198867e-05, total_loss=0.00135412800591439
+[Epoch 8, Batch 7] loss: 0.001
+Focal loss: tensor(0.0013, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 78: segmentation_loss=0.001252975082024932, tc_loss=-1.672632934059948e-05, total_loss=0.0012362487614154816
+[Epoch 8, Batch 8] loss: 0.001
+Focal loss: tensor(0.0013, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 79: segmentation_loss=0.0013310258509591222, tc_loss=-1.6857782611623406e-05, total_loss=0.0013141680974513292
+[Epoch 8, Batch 9] loss: 0.001
+Focal loss: tensor(0.0012, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 80: segmentation_loss=0.0012474805116653442, tc_loss=-1.7386996478307993e-05, total_loss=0.001230093534104526
+[Epoch 8, Batch 10] loss: 0.001
+Focal loss: tensor(0.0015, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 81: segmentation_loss=0.0014656434068456292, tc_loss=-1.7381046200171115e-05, total_loss=0.0014482623664662242
+[Epoch 9, Batch 1] loss: 0.001
+Focal loss: tensor(0.0015, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 82: segmentation_loss=0.0014802708756178617, tc_loss=-1.7439603107050063e-05, total_loss=0.0014628312783315778
+[Epoch 9, Batch 2] loss: 0.001
+Focal loss: tensor(0.0012, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 83: segmentation_loss=0.00124168221373111, tc_loss=-1.801376638468355e-05, total_loss=0.0012236684560775757
+[Epoch 9, Batch 3] loss: 0.001
+Focal loss: tensor(0.0012, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 84: segmentation_loss=0.0011888238368555903, tc_loss=-1.8273506429977716e-05, total_loss=0.00117055035661906
+[Epoch 9, Batch 4] loss: 0.001
+Focal loss: tensor(0.0014, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 85: segmentation_loss=0.0013958922354504466, tc_loss=-1.8179192556999625e-05, total_loss=0.0013777130516245961
+[Epoch 9, Batch 5] loss: 0.001
+Focal loss: tensor(0.0012, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 86: segmentation_loss=0.0012040018336847425, tc_loss=-1.8734436889644715e-05, total_loss=0.0011852673487737775
+[Epoch 9, Batch 6] loss: 0.001
+Focal loss: tensor(0.0012, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 87: segmentation_loss=0.0011665880447253585, tc_loss=-1.8762801482807847e-05, total_loss=0.0011478252708911896
+[Epoch 9, Batch 7] loss: 0.001
+Focal loss: tensor(0.0013, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 88: segmentation_loss=0.0012654316378757358, tc_loss=-1.8958895816467704e-05, total_loss=0.0012464727042242885
+[Epoch 9, Batch 8] loss: 0.001
+Focal loss: tensor(0.0014, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 89: segmentation_loss=0.0014253556728363037, tc_loss=-1.9025748770218343e-05, total_loss=0.0014063299167901278
+[Epoch 9, Batch 9] loss: 0.001
+Focal loss: tensor(0.0010, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 90: segmentation_loss=0.001010906184092164, tc_loss=-1.9204505952075125e-05, total_loss=0.0009917017305269837
+[Epoch 9, Batch 10] loss: 0.001
+Focal loss: tensor(0.0011, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 91: segmentation_loss=0.0011462997645139694, tc_loss=-1.976015773834661e-05, total_loss=0.0011265396606177092
+[Epoch 10, Batch 1] loss: 0.001
+Focal loss: tensor(0.0012, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 92: segmentation_loss=0.0011749002151191235, tc_loss=-1.99060479644686e-05, total_loss=0.0011549941264092922
+[Epoch 10, Batch 2] loss: 0.001
+Focal loss: tensor(0.0011, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 93: segmentation_loss=0.001068133395165205, tc_loss=-2.006770519074053e-05, total_loss=0.001048065721988678
+[Epoch 10, Batch 3] loss: 0.001
+Focal loss: tensor(0.0013, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 94: segmentation_loss=0.0013007489033043385, tc_loss=-2.042429114226252e-05, total_loss=0.0012803246499970555
+[Epoch 10, Batch 4] loss: 0.001
+Focal loss: tensor(0.0013, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 95: segmentation_loss=0.0012543073389679193, tc_loss=-2.0579283591359855e-05, total_loss=0.001233728020451963
+[Epoch 10, Batch 5] loss: 0.001
+Focal loss: tensor(0.0012, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 96: segmentation_loss=0.001211468130350113, tc_loss=-2.0928069716319442e-05, total_loss=0.001190540031529963
+[Epoch 10, Batch 6] loss: 0.001
+Focal loss: tensor(0.0011, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 97: segmentation_loss=0.001086863805539906, tc_loss=-2.1146444487385453e-05, total_loss=0.0010657173115760088
+[Epoch 10, Batch 7] loss: 0.001
+Focal loss: tensor(0.0013, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 98: segmentation_loss=0.0013378398725762963, tc_loss=-2.1320108498912307e-05, total_loss=0.0013165198033675551
+[Epoch 10, Batch 8] loss: 0.001
+Focal loss: tensor(0.0012, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 99: segmentation_loss=0.0012109088711440563, tc_loss=-2.1764141274616124e-05, total_loss=0.0011891446774825454
+[Epoch 10, Batch 9] loss: 0.001
+Focal loss: tensor(0.0013, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 100: segmentation_loss=0.0012586311204358935, tc_loss=-2.160847216146067e-05, total_loss=0.001237022690474987
+[Epoch 10, Batch 10] loss: 0.001
+Segmentation Dice for class 0: 0.290
+Segmentation Dice for class 1: 0.269
+Segmentation Dice for class 2: 0.984
+segmentation accuracy: 96.63%
+segmentation macro F1/Dice: 0.514
+segmentation confusion matrix:
+[[   584   2295    104]
+ [   364   6203    292]
+ [   101  30693 962884]]
+Memory allocated:  29.350318431854248
+
+--- Fold 5/5 ---
+Focal loss: tensor(0.0055, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 1: segmentation_loss=0.005537280347198248, tc_loss=-8.826503972159117e-08, total_loss=0.0055371918715536594
+[Epoch 1, Batch 1] loss: 0.006
+Focal loss: tensor(0.0651, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 2: segmentation_loss=0.06514672935009003, tc_loss=-6.700547601212748e-08, total_loss=0.06514666229486465
+[Epoch 1, Batch 2] loss: 0.065
+Focal loss: tensor(0.0130, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 3: segmentation_loss=0.012994758784770966, tc_loss=-4.2161883584412867e-08, total_loss=0.012994716875255108
+[Epoch 1, Batch 3] loss: 0.013
+Focal loss: tensor(0.0169, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 4: segmentation_loss=0.01691284030675888, tc_loss=-8.376924256481289e-08, total_loss=0.016912756487727165
+[Epoch 1, Batch 4] loss: 0.017
+Focal loss: tensor(0.0208, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 5: segmentation_loss=0.02081104926764965, tc_loss=-1.0060523436550284e-07, total_loss=0.020810948684811592
+[Epoch 1, Batch 5] loss: 0.021
+Focal loss: tensor(0.0114, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 6: segmentation_loss=0.011443362571299076, tc_loss=-1.1674937923089601e-07, total_loss=0.01144324615597725
+[Epoch 1, Batch 6] loss: 0.011
+Focal loss: tensor(0.0051, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 7: segmentation_loss=0.00511958310380578, tc_loss=-1.186805775432731e-07, total_loss=0.005119464360177517
+[Epoch 1, Batch 7] loss: 0.005
+Focal loss: tensor(0.0049, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 8: segmentation_loss=0.004935900215059519, tc_loss=-1.1239558261877391e-07, total_loss=0.004935787990689278
+[Epoch 1, Batch 8] loss: 0.005
+Focal loss: tensor(0.0064, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 9: segmentation_loss=0.006430476903915405, tc_loss=-9.050116318576329e-08, total_loss=0.006430386565625668
+[Epoch 1, Batch 9] loss: 0.006
+Focal loss: tensor(0.0075, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 10: segmentation_loss=0.0074693383648991585, tc_loss=-1.0506537364562974e-07, total_loss=0.007469233125448227
+[Epoch 1, Batch 10] loss: 0.007
+Focal loss: tensor(0.0044, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 11: segmentation_loss=0.0043953703716397285, tc_loss=-1.215265911014285e-07, total_loss=0.004395248834043741
+[Epoch 2, Batch 1] loss: 0.004
+Focal loss: tensor(0.0037, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 12: segmentation_loss=0.003688102588057518, tc_loss=-1.4323911727842643e-07, total_loss=0.003687959397211671
+[Epoch 2, Batch 2] loss: 0.004
+Focal loss: tensor(0.0048, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 13: segmentation_loss=0.00481670256704092, tc_loss=-1.7009701878123453e-07, total_loss=0.004816532600671053
+[Epoch 2, Batch 3] loss: 0.005
+Focal loss: tensor(0.0034, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 14: segmentation_loss=0.0034234020859003067, tc_loss=-1.471563678023813e-07, total_loss=0.0034232549369335175
+[Epoch 2, Batch 4] loss: 0.003
+Focal loss: tensor(0.0040, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 15: segmentation_loss=0.00397418113425374, tc_loss=-1.9786457414738836e-07, total_loss=0.0039739832282066345
+[Epoch 2, Batch 5] loss: 0.004
+Focal loss: tensor(0.0032, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 16: segmentation_loss=0.0032346113584935665, tc_loss=-2.2862677724333482e-07, total_loss=0.0032343827188014984
+[Epoch 2, Batch 6] loss: 0.003
+Focal loss: tensor(0.0035, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 17: segmentation_loss=0.003533490002155304, tc_loss=-2.3015809347270988e-07, total_loss=0.0035332597326487303
+[Epoch 2, Batch 7] loss: 0.004
+Focal loss: tensor(0.0034, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 18: segmentation_loss=0.003438185667619109, tc_loss=-2.379483703407459e-07, total_loss=0.003437947714701295
+[Epoch 2, Batch 8] loss: 0.003
+Focal loss: tensor(0.0042, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 19: segmentation_loss=0.0042386832647025585, tc_loss=-2.6344500838604293e-07, total_loss=0.004238419700413942
+[Epoch 2, Batch 9] loss: 0.004
+Focal loss: tensor(0.0031, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 20: segmentation_loss=0.003125478746369481, tc_loss=-2.9880661713832527e-07, total_loss=0.003125180024653673
+[Epoch 2, Batch 10] loss: 0.003
+Focal loss: tensor(0.0035, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 21: segmentation_loss=0.0034853070974349976, tc_loss=-3.3903900202858496e-07, total_loss=0.0034849680960178375
+[Epoch 3, Batch 1] loss: 0.003
+Focal loss: tensor(0.0031, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 22: segmentation_loss=0.0031307751778513193, tc_loss=-3.474459390417906e-07, total_loss=0.0031304277945309877
+[Epoch 3, Batch 2] loss: 0.003
+Focal loss: tensor(0.0029, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 23: segmentation_loss=0.0028522848151624203, tc_loss=-3.9259239201783205e-07, total_loss=0.00285189226269722
+[Epoch 3, Batch 3] loss: 0.003
+Focal loss: tensor(0.0027, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 24: segmentation_loss=0.0026524444110691547, tc_loss=-4.0692334550840316e-07, total_loss=0.0026520374231040478
+[Epoch 3, Batch 4] loss: 0.003
+Focal loss: tensor(0.0028, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 25: segmentation_loss=0.002770904917269945, tc_loss=-4.686396096076351e-07, total_loss=0.00277043622918427
+[Epoch 3, Batch 5] loss: 0.003
+Focal loss: tensor(0.0028, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 26: segmentation_loss=0.0027732986491173506, tc_loss=-5.483677341544536e-07, total_loss=0.0027727503329515457
+[Epoch 3, Batch 6] loss: 0.003
+Focal loss: tensor(0.0025, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 27: segmentation_loss=0.002537603722885251, tc_loss=-5.398043413151754e-07, total_loss=0.0025370640214532614
+[Epoch 3, Batch 7] loss: 0.003
+Focal loss: tensor(0.0025, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 28: segmentation_loss=0.002464711433276534, tc_loss=-6.280705747485627e-07, total_loss=0.002464083256199956
+[Epoch 3, Batch 8] loss: 0.002
+Focal loss: tensor(0.0021, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 29: segmentation_loss=0.0021328150760382414, tc_loss=-6.935645615158137e-07, total_loss=0.0021321214735507965
+[Epoch 3, Batch 9] loss: 0.002
+Focal loss: tensor(0.0021, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 30: segmentation_loss=0.0021004085429012775, tc_loss=-7.463386737072142e-07, total_loss=0.0020996620878577232
+[Epoch 3, Batch 10] loss: 0.002
+Focal loss: tensor(0.0021, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 31: segmentation_loss=0.0020831783767789602, tc_loss=-8.32722980703693e-07, total_loss=0.0020823455415666103
+[Epoch 4, Batch 1] loss: 0.002
+Focal loss: tensor(0.0021, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 32: segmentation_loss=0.0021398444660007954, tc_loss=-9.128913916356397e-07, total_loss=0.0021389315370470285
+[Epoch 4, Batch 2] loss: 0.002
+Focal loss: tensor(0.0019, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 33: segmentation_loss=0.0018978508887812495, tc_loss=-9.707708159112372e-07, total_loss=0.0018968801014125347
+[Epoch 4, Batch 3] loss: 0.002
+Focal loss: tensor(0.0019, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 34: segmentation_loss=0.0018552097026258707, tc_loss=-1.1062090379709843e-06, total_loss=0.0018541035242378712
+[Epoch 4, Batch 4] loss: 0.002
+Focal loss: tensor(0.0019, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 35: segmentation_loss=0.0018634585430845618, tc_loss=-1.2300004527787678e-06, total_loss=0.0018622284987941384
+[Epoch 4, Batch 5] loss: 0.002
+Focal loss: tensor(0.0015, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 36: segmentation_loss=0.0015053140232339501, tc_loss=-1.2938655345351437e-06, total_loss=0.0015040201833471656
+[Epoch 4, Batch 6] loss: 0.002
+Focal loss: tensor(0.0015, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 37: segmentation_loss=0.0014522961573675275, tc_loss=-1.5268265997292475e-06, total_loss=0.0014507693704217672
+[Epoch 4, Batch 7] loss: 0.001
+Focal loss: tensor(0.0014, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 38: segmentation_loss=0.0014128426555544138, tc_loss=-1.6514066373929382e-06, total_loss=0.0014111913042142987
+[Epoch 4, Batch 8] loss: 0.001
+Focal loss: tensor(0.0013, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 39: segmentation_loss=0.001275721238926053, tc_loss=-1.8361602997174487e-06, total_loss=0.0012738851364701986
+[Epoch 4, Batch 9] loss: 0.001
+Focal loss: tensor(0.0017, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 40: segmentation_loss=0.0017056456999853253, tc_loss=-1.9471575797069817e-06, total_loss=0.001703698537312448
+[Epoch 4, Batch 10] loss: 0.002
+Focal loss: tensor(0.0011, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 41: segmentation_loss=0.0010676579549908638, tc_loss=-2.149590727640316e-06, total_loss=0.0010655083460733294
+[Epoch 5, Batch 1] loss: 0.001
+Focal loss: tensor(0.0012, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 42: segmentation_loss=0.0011605934705585241, tc_loss=-2.4170327378669755e-06, total_loss=0.0011581764556467533
+[Epoch 5, Batch 2] loss: 0.001
+Focal loss: tensor(0.0010, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 43: segmentation_loss=0.0009877517586573958, tc_loss=-2.6864905521506444e-06, total_loss=0.0009850652422755957
+[Epoch 5, Batch 3] loss: 0.001
+Focal loss: tensor(0.0011, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 44: segmentation_loss=0.0011352699948474765, tc_loss=-2.9583370633190498e-06, total_loss=0.0011323116486892104
+[Epoch 5, Batch 4] loss: 0.001
+Focal loss: tensor(0.0010, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 45: segmentation_loss=0.0009801583364605904, tc_loss=-3.271192690590397e-06, total_loss=0.0009768871823325753
+[Epoch 5, Batch 5] loss: 0.001
+Focal loss: tensor(0.0010, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 46: segmentation_loss=0.0010163183324038982, tc_loss=-3.6647055821958933e-06, total_loss=0.0010126535780727863
+[Epoch 5, Batch 6] loss: 0.001
+Focal loss: tensor(0.0008, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 47: segmentation_loss=0.0007977805798873305, tc_loss=-4.04173624701798e-06, total_loss=0.000793738872744143
+[Epoch 5, Batch 7] loss: 0.001
+Focal loss: tensor(0.0009, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 48: segmentation_loss=0.0009244972025044262, tc_loss=-4.308489587856457e-06, total_loss=0.0009201887296512723
+[Epoch 5, Batch 8] loss: 0.001
+Focal loss: tensor(0.0009, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 49: segmentation_loss=0.0009322351543232799, tc_loss=-4.677978722611442e-06, total_loss=0.0009275571792386472
+[Epoch 5, Batch 9] loss: 0.001
+Focal loss: tensor(0.0008, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 50: segmentation_loss=0.0007656065281480551, tc_loss=-5.473956116475165e-06, total_loss=0.0007601325633004308
+[Epoch 5, Batch 10] loss: 0.001
+Focal loss: tensor(0.0008, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 51: segmentation_loss=0.0007858329336158931, tc_loss=-5.857126961927861e-06, total_loss=0.0007799757877364755
+[Epoch 6, Batch 1] loss: 0.001
+Focal loss: tensor(0.0009, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 52: segmentation_loss=0.0009127709199674428, tc_loss=-5.846627027494833e-06, total_loss=0.0009069243096746504
+[Epoch 6, Batch 2] loss: 0.001
+Focal loss: tensor(0.0008, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 53: segmentation_loss=0.0008009630255401134, tc_loss=-6.023556488798932e-06, total_loss=0.0007949394639581442
+[Epoch 6, Batch 3] loss: 0.001
+Focal loss: tensor(0.0009, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 54: segmentation_loss=0.0008894044440239668, tc_loss=-6.1570506659336395e-06, total_loss=0.000883247412275523
+[Epoch 6, Batch 4] loss: 0.001
+Focal loss: tensor(0.0007, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 55: segmentation_loss=0.0006829885533079505, tc_loss=-6.004686292726547e-06, total_loss=0.0006769838510081172
+[Epoch 6, Batch 5] loss: 0.001
+Focal loss: tensor(0.0008, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 56: segmentation_loss=0.0007709864294156432, tc_loss=-6.203804514370859e-06, total_loss=0.0007647825987078249
+[Epoch 6, Batch 6] loss: 0.001
+Focal loss: tensor(0.0009, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 57: segmentation_loss=0.0008889251621440053, tc_loss=-6.091561590437778e-06, total_loss=0.0008828336140140891
+[Epoch 6, Batch 7] loss: 0.001
+Focal loss: tensor(0.0007, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 58: segmentation_loss=0.0006708160508424044, tc_loss=-6.260984810069204e-06, total_loss=0.0006645550602115691
+[Epoch 6, Batch 8] loss: 0.001
+Focal loss: tensor(0.0008, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 59: segmentation_loss=0.0007943916134536266, tc_loss=-6.3929714087862525e-06, total_loss=0.0007879986660555005
+[Epoch 6, Batch 9] loss: 0.001
+Focal loss: tensor(0.0007, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 60: segmentation_loss=0.0006592313875444233, tc_loss=-6.4894833485595885e-06, total_loss=0.0006527419318445027
+[Epoch 6, Batch 10] loss: 0.001
+Focal loss: tensor(0.0007, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 61: segmentation_loss=0.0006509500672109425, tc_loss=-6.563279748661444e-06, total_loss=0.0006443868041969836
+[Epoch 7, Batch 1] loss: 0.001
+Focal loss: tensor(0.0007, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 62: segmentation_loss=0.0006756658549420536, tc_loss=-6.5253530920017516e-06, total_loss=0.0006691404851153493
+[Epoch 7, Batch 2] loss: 0.001
+Focal loss: tensor(0.0007, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 63: segmentation_loss=0.0007315010880120099, tc_loss=-6.688358553219587e-06, total_loss=0.0007248127367347479
+[Epoch 7, Batch 3] loss: 0.001
+Focal loss: tensor(0.0009, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 64: segmentation_loss=0.0009044360485859215, tc_loss=-6.759809912182391e-06, total_loss=0.0008976762183010578
+[Epoch 7, Batch 4] loss: 0.001
+Focal loss: tensor(0.0008, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 65: segmentation_loss=0.0007580994279123843, tc_loss=-6.847317126812414e-06, total_loss=0.0007512521115131676
+[Epoch 7, Batch 5] loss: 0.001
+Focal loss: tensor(0.0009, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 66: segmentation_loss=0.0008691001567058265, tc_loss=-6.943294283701108e-06, total_loss=0.0008621568558737636
+[Epoch 7, Batch 6] loss: 0.001
+Focal loss: tensor(0.0008, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 67: segmentation_loss=0.0008447296568192542, tc_loss=-6.929462688276545e-06, total_loss=0.0008378002094104886
+[Epoch 7, Batch 7] loss: 0.001
+Focal loss: tensor(0.0007, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 68: segmentation_loss=0.0006764432764612138, tc_loss=-7.119944348232821e-06, total_loss=0.0006693233153782785
+[Epoch 7, Batch 8] loss: 0.001
+Focal loss: tensor(0.0008, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 69: segmentation_loss=0.0007647461025044322, tc_loss=-7.274125528056175e-06, total_loss=0.0007574719493277371
+[Epoch 7, Batch 9] loss: 0.001
+Focal loss: tensor(0.0008, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 70: segmentation_loss=0.0008147232583723962, tc_loss=-7.279028795892373e-06, total_loss=0.0008074442157521844
+[Epoch 7, Batch 10] loss: 0.001
+Focal loss: tensor(0.0008, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 71: segmentation_loss=0.0008028977899812162, tc_loss=-7.135745545383543e-06, total_loss=0.0007957620546221733
+[Epoch 8, Batch 1] loss: 0.001
+Focal loss: tensor(0.0007, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 72: segmentation_loss=0.0007005395600572228, tc_loss=-7.522277883253992e-06, total_loss=0.0006930172676220536
+[Epoch 8, Batch 2] loss: 0.001
+Focal loss: tensor(0.0008, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 73: segmentation_loss=0.000839008018374443, tc_loss=-7.656670641154051e-06, total_loss=0.0008313513244502246
+[Epoch 8, Batch 3] loss: 0.001
+Focal loss: tensor(0.0007, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 74: segmentation_loss=0.0006614444428123534, tc_loss=-7.778928556945175e-06, total_loss=0.0006536655128002167
+[Epoch 8, Batch 4] loss: 0.001
+Focal loss: tensor(0.0007, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 75: segmentation_loss=0.0007423647330142558, tc_loss=-7.749040378257632e-06, total_loss=0.0007346157217398286
+[Epoch 8, Batch 5] loss: 0.001
+Focal loss: tensor(0.0008, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 76: segmentation_loss=0.0008120529819279909, tc_loss=-7.79417168814689e-06, total_loss=0.0008042588015086949
+[Epoch 8, Batch 6] loss: 0.001
+Focal loss: tensor(0.0008, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 77: segmentation_loss=0.0008033033227548003, tc_loss=-8.062123379204423e-06, total_loss=0.0007952412124723196
+[Epoch 8, Batch 7] loss: 0.001
+Focal loss: tensor(0.0007, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 78: segmentation_loss=0.0007488733972422779, tc_loss=-8.150346548063681e-06, total_loss=0.0007407230441458523
+[Epoch 8, Batch 8] loss: 0.001
+Focal loss: tensor(0.0007, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 79: segmentation_loss=0.0007444630609825253, tc_loss=-8.082804561126977e-06, total_loss=0.0007363802287727594
+[Epoch 8, Batch 9] loss: 0.001
+Focal loss: tensor(0.0007, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 80: segmentation_loss=0.000697234645485878, tc_loss=-8.275602158391849e-06, total_loss=0.0006889590295031667
+[Epoch 8, Batch 10] loss: 0.001
+Focal loss: tensor(0.0009, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 81: segmentation_loss=0.0009316602372564375, tc_loss=-8.242865442298353e-06, total_loss=0.0009234173921868205
+[Epoch 9, Batch 1] loss: 0.001
+Focal loss: tensor(0.0007, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 82: segmentation_loss=0.0007356733549386263, tc_loss=-8.417986828135327e-06, total_loss=0.0007272553630173206
+[Epoch 9, Batch 2] loss: 0.001
+Focal loss: tensor(0.0008, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 83: segmentation_loss=0.0007720287539996207, tc_loss=-8.77430138643831e-06, total_loss=0.0007632544729858637
+[Epoch 9, Batch 3] loss: 0.001
+Focal loss: tensor(0.0007, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 84: segmentation_loss=0.0006665235268883407, tc_loss=-8.848465222399682e-06, total_loss=0.00065767508931458
+[Epoch 9, Batch 4] loss: 0.001
+Focal loss: tensor(0.0007, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 85: segmentation_loss=0.0006964289932511747, tc_loss=-8.808595157461242e-06, total_loss=0.0006876203697174788
+[Epoch 9, Batch 5] loss: 0.001
+Focal loss: tensor(0.0007, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 86: segmentation_loss=0.0007171670440584421, tc_loss=-9.035051334649324e-06, total_loss=0.0007081319927237928
+[Epoch 9, Batch 6] loss: 0.001
+Focal loss: tensor(0.0007, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 87: segmentation_loss=0.0006631211144849658, tc_loss=-9.249850700143725e-06, total_loss=0.0006538712768815458
+[Epoch 9, Batch 7] loss: 0.001
+Focal loss: tensor(0.0008, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 88: segmentation_loss=0.0008011817699298263, tc_loss=-9.195640450343491e-06, total_loss=0.0007919861236587167
+[Epoch 9, Batch 8] loss: 0.001
+Focal loss: tensor(0.0007, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 89: segmentation_loss=0.000729324237909168, tc_loss=-8.989217167254538e-06, total_loss=0.0007203349960036576
+[Epoch 9, Batch 9] loss: 0.001
+Focal loss: tensor(0.0007, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 90: segmentation_loss=0.0007104067481122911, tc_loss=-9.490351658314466e-06, total_loss=0.0007009163964539766
+[Epoch 9, Batch 10] loss: 0.001
+Focal loss: tensor(0.0008, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 91: segmentation_loss=0.0008109755581244826, tc_loss=-9.721533569972963e-06, total_loss=0.0008012540056370199
+[Epoch 10, Batch 1] loss: 0.001
+Focal loss: tensor(0.0009, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 92: segmentation_loss=0.0008508657338097692, tc_loss=-9.726256394060329e-06, total_loss=0.0008411394665017724
+[Epoch 10, Batch 2] loss: 0.001
+Focal loss: tensor(0.0007, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 93: segmentation_loss=0.0006739699165336788, tc_loss=-9.822695574257523e-06, total_loss=0.0006641471991315484
+[Epoch 10, Batch 3] loss: 0.001
+Focal loss: tensor(0.0007, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 94: segmentation_loss=0.0006678187637589872, tc_loss=-1.0012831626227126e-05, total_loss=0.0006578059401363134
+[Epoch 10, Batch 4] loss: 0.001
+Focal loss: tensor(0.0007, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 95: segmentation_loss=0.0007285306928679347, tc_loss=-1.0096342157339679e-05, total_loss=0.0007184343412518501
+[Epoch 10, Batch 5] loss: 0.001
+Focal loss: tensor(0.0007, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 96: segmentation_loss=0.000707404047716409, tc_loss=-1.0125420521944763e-05, total_loss=0.0006972786504775286
+[Epoch 10, Batch 6] loss: 0.001
+Focal loss: tensor(0.0007, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 97: segmentation_loss=0.0006834731320850551, tc_loss=-1.0245352314086631e-05, total_loss=0.0006732277688570321
+[Epoch 10, Batch 7] loss: 0.001
+Focal loss: tensor(0.0007, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 98: segmentation_loss=0.000703166879247874, tc_loss=-1.0616297367960215e-05, total_loss=0.0006925505585968494
+[Epoch 10, Batch 8] loss: 0.001
+Focal loss: tensor(0.0008, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 99: segmentation_loss=0.0007627172162756324, tc_loss=-1.060203358065337e-05, total_loss=0.0007521151565015316
+[Epoch 10, Batch 9] loss: 0.001
+Focal loss: tensor(0.0007, device='cuda:0', grad_fn=<MeanBackward0>)
+Step 100: segmentation_loss=0.0006814959924668074, tc_loss=-1.0750399087555707e-05, total_loss=0.0006707456195726991
+[Epoch 10, Batch 10] loss: 0.001
+Segmentation Dice for class 0: 0.285
+Segmentation Dice for class 1: 0.360
+Segmentation Dice for class 2: 0.990
+segmentation accuracy: 97.84%
+segmentation macro F1/Dice: 0.545
+segmentation confusion matrix:
+[[   602   2567      0]
+ [   348   6064    191]
+ [   106  18469 975173]]
+
+--- segmentation five-fold validation summary ---
+Accuracy (%): 96.826 +/- 1.010
+Macro Dice: 0.466 +/- 0.062
+Allocated: 0.02 GB | Reserved: 32.67 GB | Peak: 29.35 GB
